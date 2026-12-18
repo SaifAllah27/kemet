@@ -1,0 +1,1244 @@
+{
+  "dahab": {
+    "hero": "home/u61",
+    "cover": "home/u60",
+    "alt": "A kite above the water and mountains of Dahab",
+    "coverAlt": "The shoreline north of Dahab",
+    "accent": "sinai-copper",
+    "headline": "Between the reef and the ridge",
+    "story": "Watch a kite move across the bay and the scale of the mountains comes into focus. A short journey inland changes the view from open water to the narrow rock walls of Wadi Qnai.",
+    "activities": [
+      [
+        "A morning on the coast",
+        "Follow the changing colour of the water from shore. For a closer look at the reef, ask a licensed local operator about conditions and suitable sites."
+      ],
+      [
+        "An afternoon in the mountains",
+        "Ask a local guide about a valley walk or a climbing session in Wadi Qnai. Choose the terrain together before heading out."
+      ]
+    ],
+    "notes": [
+      [
+        "Suggested stay",
+        "Two or three days, with a separate morning for the mountains."
+      ],
+      [
+        "Weather and transport",
+        "Check wind and heat before setting out. Arrange a local transfer for the valley and agree on a return time."
+      ],
+      [
+        "Access and expenses",
+        "Confirm protected-area access and fees locally. Ask whether guiding, equipment and transport are included."
+      ]
+    ],
+    "source": "https://www.experienceegypt.eg/en/City/33/dahab"
+  },
+  "siwa": {
+    "hero": "home/u53",
+    "cover": "siwa-960",
+    "alt": "Siwa seen through an opening in the rock",
+    "coverAlt": "Rock formations above Siwa Oasis",
+    "accent": "desert-olive",
+    "headline": "An oasis in layers",
+    "story": "From the settlement at Aghurmi, the eye follows a patchwork of palms to the pale edges of the lakes. Move between the ruins and the shore to see how close the desert sits to cultivated ground.",
+    "activities": [
+      [
+        "Read the old landscape",
+        "Explore the story of the oracle at Aghurmi with a local guide, then look back across the oasis."
+      ],
+      [
+        "Follow the evening light",
+        "Choose a public viewpoint overlooking Lake Siwa. Allow time to watch the sky change colour above the palms."
+      ]
+    ],
+    "notes": [
+      [
+        "Suggested stay",
+        "Two full days, plus time for the overland journey."
+      ],
+      [
+        "Getting around",
+        "Plan for a road journey via Marsa Matrouh. Arrange local transport between the town, Aghurmi and the lake."
+      ],
+      [
+        "Season and access",
+        "In hot months, plan exposed stops early. Check site hours and admission locally, and arrange any desert excursions with a licensed operator."
+      ]
+    ],
+    "source": "https://www.experienceegypt.eg/en/city/15/siwa-oasis"
+  },
+  "luxor": {
+    "hero": "home/u37",
+    "cover": "luxor-960",
+    "alt": "Hot air balloons over Luxor at sunrise",
+    "coverAlt": "Carved columns at Karnak",
+    "accent": "nile-reed",
+    "headline": "A city facing the river",
+    "story": "At Karnak, rows of carved columns break the light into narrow bands. Farther south, Luxor Temple tells the other half of a story that once brought a procession through the city.",
+    "activities": [
+      [
+        "Walk through the temples",
+        "Compare the huge ceremonial spaces at Karnak with the enclosed courtyards of Luxor Temple. Leave a break between the two."
+      ],
+      [
+        "Spend an evening by the Nile",
+        "Follow the east-bank waterfront or ask about a felucca outing. Agree on the time, route and fare before leaving."
+      ]
+    ],
+    "notes": [
+      [
+        "Suggested stay",
+        "Two or three days. Give each major temple its own visit."
+      ],
+      [
+        "Time and transport",
+        "In warmer months, favour morning visits. Allow for transport between the two sites and check the last admission time."
+      ],
+      [
+        "Tickets and expenses",
+        "Budget separately for admission, transport and a guide. Check the Ministry listings for your visitor category and current fees."
+      ]
+    ],
+    "source": "https://www.experienceegypt.eg/en/City/22/luxor-"
+  },
+  "sharm-el-sheikh": {
+    "hero": "field/sharm-el-sheikh",
+    "cover": "field/sharm-mosque",
+    "alt": "Sailing boats along the Sharm El Sheikh waterfront",
+    "coverAlt": "Al Sahaba Mosque, Sharm El Sheikh",
+    "accent": "sinai-copper",
+    "headline": "Two edges of Sinai",
+    "story": "Leave time between the busy promenade and the protected headlands south of town.",
+    "activities": [
+      [
+        "Bay colour journal",
+        "Make a three-colour sketch of Naama’s shallows from land."
+      ],
+      [
+        "Reef ecology talk",
+        "Ask how the reserve protects coral from contact and boat traffic."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Arrange protected-area access with a licensed guide. Check weather, permits and return transport before departure."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sharm_El_Sheikh"
+  },
+  "nuweiba": {
+    "hero": "field/nuweiba",
+    "cover": "atlas/nuweiba",
+    "alt": "Rocky shore framed by the mountains of Nuweiba",
+    "coverAlt": "Nuweiba · regional view",
+    "accent": "sinai-copper",
+    "headline": "Beyond the beach",
+    "story": "The change from sea to mountain happens quickly here. Plan the inland visit separately.",
+    "activities": [
+      [
+        "Tarabin tea break",
+        "Ask a local host about tea preparation on the coast."
+      ],
+      [
+        "Sinai rock textures",
+        "Compare smooth rock surfaces and fractured edges with a guide."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Arrange protected-area access with a licensed guide. Check weather, permits and return transport before departure."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nuweiba"
+  },
+  "taba": {
+    "hero": "atlas/taba",
+    "cover": "field/taba-1",
+    "alt": "The sheltered waters of Fjord Bay near Taba",
+    "coverAlt": "Pharaoh’s Island",
+    "accent": "sinai-copper",
+    "headline": "An island in sight",
+    "story": "A small island and its towers give a sense of scale to the surrounding mountains.",
+    "activities": [
+      [
+        "Fortress sketch",
+        "Draw the towers as a silhouette from the mainland where allowed."
+      ],
+      [
+        "A quiet hour by the gulf",
+        "Listen for the rhythm of waves over stones at a permitted beach."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Arrange protected-area access with a licensed guide. Check weather, permits and return transport before departure."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Taba,_Egypt"
+  },
+  "saint-catherine": {
+    "hero": "atlas/saint-catherine",
+    "cover": "home/00",
+    "alt": "Stone walls of Saint Catherine’s Monastery",
+    "coverAlt": "Saint Catherine · regional view",
+    "accent": "sinai-copper",
+    "headline": "Stone and silence",
+    "story": "The monastery and the summit have separate access arrangements. Check both before travelling.",
+    "activities": [
+      [
+        "Monastic art reading",
+        "Ask a specialist about the monastery’s collection of icons."
+      ],
+      [
+        "Mountain names",
+        "Learn local place names and their meanings from a mountain guide."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Arrange protected-area access with a licensed guide. Check weather, permits and return transport before departure."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Saint_Catherine,_Egypt"
+  },
+  "hurghada": {
+    "hero": "field/hurghada",
+    "cover": "home/u10",
+    "alt": "Aerial view along the Hurghada corniche",
+    "coverAlt": "Hurghada · regional view",
+    "accent": "red-aqua",
+    "headline": "A city facing the islands",
+    "story": "Start on the mainland to get a sense of the distances before choosing an island outing.",
+    "activities": [
+      [
+        "Island wildlife watch",
+        "Observe seabirds at a distance with a licensed guide."
+      ],
+      [
+        "Red Sea fish kitchen",
+        "Ask a waterfront cook how the catch of the day is prepared."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hurghada"
+  },
+  "el-gouna": {
+    "hero": "field/el-gouna",
+    "cover": "atlas/el-gouna",
+    "alt": "Terracotta buildings beside the lagoons of El Gouna",
+    "coverAlt": "El Gouna · regional view",
+    "accent": "red-aqua",
+    "headline": "Between the lagoons",
+    "story": "A change of pace separates the open marina from the sheltered square downtown.",
+    "activities": [
+      [
+        "Marina architecture",
+        "Sketch the rhythm of arches and balconies along the quay."
+      ],
+      [
+        "Local flavours in Tamr Henna",
+        "Ask a café about a seasonal juice and where its fruit comes from."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/El_Gouna"
+  },
+  "marsa-alam": {
+    "hero": "atlas/marsa-alam",
+    "cover": "atlas/marsa-alam",
+    "alt": "A jetty on the Marsa Alam coast",
+    "coverAlt": "A jetty on the Marsa Alam coast",
+    "accent": "red-aqua",
+    "headline": "A coastline in detail",
+    "story": "Spend time at the water’s edge before asking about the marine habitats farther south.",
+    "activities": [
+      [
+        "Shoreline field notes",
+        "Record the shapes of shells without collecting them."
+      ],
+      [
+        "Marine mammal briefing",
+        "Ask a marine specialist about respectful wildlife observation around Samadai."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Marsa_Alam"
+  },
+  "safaga": {
+    "hero": "field/safaga",
+    "cover": "atlas/safaga",
+    "alt": "Safaga with desert mountains beyond the town",
+    "coverAlt": "Safaga · regional view",
+    "accent": "red-aqua",
+    "headline": "Where the bay turns",
+    "story": "Look north towards Abu Soma for a different perspective on the water around Safaga.",
+    "activities": [
+      [
+        "Island panorama",
+        "Compose a wide coastal landscape from land away from port facilities."
+      ],
+      [
+        "Wind on the bay",
+        "Ask a local instructor how wind direction changes the surface of the bay."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Safaga"
+  },
+  "el-quseir": {
+    "hero": "atlas/el-quseir",
+    "cover": "field/el-quseir",
+    "alt": "Waves curling into a bay at El Quseir",
+    "coverAlt": "El Quseir · regional view",
+    "accent": "red-aqua",
+    "headline": "Layers of a trading town",
+    "story": "The historic streets and the older port site are distinct stops separated by a coastal drive.",
+    "activities": [
+      [
+        "Port town stories",
+        "Ask a resident about the old caravan trade across the mountains."
+      ],
+      [
+        "Ancient cargo study",
+        "Learn what pottery fragments can reveal about maritime trade with a guide."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/El_Qoseir"
+  },
+  "alexandria": {
+    "hero": "home/u00",
+    "cover": "home/u08",
+    "alt": "Qaitbay Citadel in the evening light",
+    "coverAlt": "Alexandria · regional view",
+    "accent": "med-blue",
+    "headline": "A harbour of ideas",
+    "story": "Visit the library and the citadel at opposite ends of a day on the Corniche.",
+    "activities": [
+      [
+        "Library exhibition visit",
+        "Choose a current exhibition from the library calendar before arriving."
+      ],
+      [
+        "Harbour sketch",
+        "Sketch the line of anchored fishing boats from the public waterfront."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Check seasonal hours, admission and private beach rules before setting out."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Alexandria"
+  },
+  "north-coast": {
+    "hero": "field/north-coast",
+    "cover": "atlas/north-coast",
+    "alt": "Beach chairs under a parasol at Marina",
+    "coverAlt": "North Coast (Sahel) · regional view",
+    "accent": "med-blue",
+    "headline": "At Marina’s waterline",
+    "story": "The coast stretches well beyond this point. Choose one stretch and check private access rules.",
+    "activities": [
+      [
+        "Marina evening stroll",
+        "Take a slow walk along an open stretch of the harbour before dinner."
+      ],
+      [
+        "Sahel beach day",
+        "Arrange beach access in advance and leave an afternoon free by the water."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Check seasonal hours, admission and private beach rules before setting out."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Northern_coast_of_Egypt"
+  },
+  "marsa-matrouh": {
+    "hero": "field/marsa-matrouh",
+    "cover": "atlas/marsa-matrouh",
+    "alt": "The curve of the beach at Marsa Matrouh",
+    "coverAlt": "Marsa Matrouh · regional view",
+    "accent": "med-blue",
+    "headline": "Shades of blue",
+    "story": "Move from the town promenade to the opposite side of the bay for a different view of the city.",
+    "activities": [
+      [
+        "Matrouh seafront picnic",
+        "Pick up local olives for a picnic in an area where food is allowed."
+      ],
+      [
+        "Coastal history discussion",
+        "Ask a historian how Matrouh’s harbour shaped the wartime supply routes."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Check seasonal hours, admission and private beach rules before setting out."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Marsa_Matruh"
+  },
+  "el-alamein": {
+    "hero": "atlas/el-alamein",
+    "cover": "field/el-alamein",
+    "alt": "German war memorial at El Alamein",
+    "coverAlt": "El Alamein · regional view",
+    "accent": "med-blue",
+    "headline": "A landscape of memory",
+    "story": "Allow time to read individual stories alongside the broader history of the campaign.",
+    "activities": [
+      [
+        "Remembrance walk",
+        "Allow a quiet pause to reflect on the distances between the soldiers’ home countries."
+      ],
+      [
+        "Oral history session",
+        "Ask a guide how the war affected families on the coast."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Check seasonal hours, admission and private beach rules before setting out."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/El_Alamein"
+  },
+  "bahariya": {
+    "hero": "atlas/bahariya",
+    "cover": "atlas/bahariya",
+    "alt": "Palms below the ridge in Bahariya",
+    "coverAlt": "Palms below the ridge in Bahariya",
+    "accent": "desert-olive",
+    "headline": "Water under the sand",
+    "story": "Begin in Bawiti and ask a grower to explain the relationship between wells and orchards.",
+    "activities": [
+      [
+        "Bahariya date tasting",
+        "Ask a grower about differences between dried and fresh dates."
+      ],
+      [
+        "Irrigation field notes",
+        "Draw a simple diagram of an irrigation channel with a farmer’s permission."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bahariya_Oasis"
+  },
+  "farafra": {
+    "hero": "atlas/farafra",
+    "cover": "atlas/farafra",
+    "alt": "The courtyard of Badr’s Museum in Farafra",
+    "coverAlt": "The courtyard of Badr’s Museum in Farafra",
+    "accent": "desert-olive",
+    "headline": "Art made from the land",
+    "story": "Compare the materials of the old quarter with those used in Badr’s courtyard.",
+    "activities": [
+      [
+        "Desert sculpture sketchbook",
+        "Choose one sculpture and study its silhouette on paper where permitted."
+      ],
+      [
+        "Earthen building traditions",
+        "Ask a resident how older homes stay cool in summer."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Farafra,_Egypt"
+  },
+  "white-desert": {
+    "hero": "home/u24",
+    "cover": "home/u24",
+    "alt": "Vehicles beside chalk formations in the White Desert",
+    "coverAlt": "Vehicles beside chalk formations in the White Desert",
+    "accent": "desert-olive",
+    "headline": "Sculpted by wind",
+    "story": "The protected landscape changes character as the sun drops and shadows reveal small folds in the chalk.",
+    "activities": [
+      [
+        "White Desert photography",
+        "Frame a single chalk formation against clear sky from a permitted stop."
+      ],
+      [
+        "Erosion field lesson",
+        "Ask a naturalist why erosion narrows the base of some formations."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/White_Desert_National_Park"
+  },
+  "dakhla": {
+    "hero": "atlas/dakhla",
+    "cover": "field/dakhla",
+    "alt": "Dakhla’s fields below the escarpment",
+    "coverAlt": "Dakhla Oasis · regional view",
+    "accent": "desert-olive",
+    "headline": "A chain of villages",
+    "story": "Use Mut as a base to compare the centre of the oasis with its smaller farming communities.",
+    "activities": [
+      [
+        "Mut market morning",
+        "Ask sellers which produce comes from the surrounding oasis farms."
+      ],
+      [
+        "Palm canopy study",
+        "With a host, observe the plants growing in the shade of palms."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dakhla_Oasis"
+  },
+  "kharga": {
+    "hero": "atlas/kharga",
+    "cover": "field/kharga",
+    "alt": "Temple of Hibis in Kharga",
+    "coverAlt": "Kharga Oasis · regional view",
+    "accent": "desert-olive",
+    "headline": "Brick beside stone",
+    "story": "Notice the shift from the carved stone of Hibis to the brick vaults at Bagawat.",
+    "activities": [
+      [
+        "Hibis relief reading",
+        "Ask an Egyptologist to identify one ritual scene and its figures."
+      ],
+      [
+        "Desert masonry study",
+        "Observe how builders used brick to span openings without disturbing the structures."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kharga_Oasis"
+  },
+  "aswan": {
+    "hero": "atlas/aswan",
+    "cover": "field/aswan-1",
+    "alt": "Sailboats between islands at Aswan",
+    "coverAlt": "Elephantine Island",
+    "accent": "nile-reed",
+    "headline": "Life between channels",
+    "story": "Separate boat journeys reveal the difference between an inhabited island and a temple sanctuary.",
+    "activities": [
+      [
+        "Nubian hospitality",
+        "Arrange tea with a willing island host and ask about local vocabulary."
+      ],
+      [
+        "Island rescue story",
+        "Ask how the temples were dismantled and rebuilt on Agilkia."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Aswan"
+  },
+  "abu-simbel": {
+    "hero": "atlas/abu-simbel",
+    "cover": "atlas/abu-simbel",
+    "alt": "The two rock-cut temples at Abu Simbel",
+    "coverAlt": "The two rock-cut temples at Abu Simbel",
+    "accent": "nile-reed",
+    "headline": "Temples on the move",
+    "story": "Set aside time for the smaller temple as well as the monumental façade of Ramesses.",
+    "activities": [
+      [
+        "Sun alignment discussion",
+        "Ask how light reaches the sanctuary at particular times of year."
+      ],
+      [
+        "Royal portrait study",
+        "Compare crowns and symbols in the smaller temple with a guide."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Abu_Simbel"
+  },
+  "qena": {
+    "hero": "atlas/qena",
+    "cover": "field/qena-1",
+    "alt": "A minaret among the palms in Qena",
+    "coverAlt": "Dendera temple complex",
+    "accent": "nile-reed",
+    "headline": "Across the bend",
+    "story": "Arrange a transfer between town and temple rather than estimating travel time from the river view.",
+    "activities": [
+      [
+        "Dendera sky motifs",
+        "Pick out recurring stars and celestial symbols above the columns."
+      ],
+      [
+        "Qena pottery traditions",
+        "Ask a local seller how porous clay water jars are made."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Qena"
+  },
+  "minya": {
+    "hero": "atlas/minya",
+    "cover": "field/minya",
+    "alt": "The Nile beside the reeds of Minya",
+    "coverAlt": "Minya · regional view",
+    "accent": "nile-reed",
+    "headline": "From shore to cliff",
+    "story": "The riverfront is a natural starting point for discovering the city’s streets on foot.",
+    "activities": [
+      [
+        "East bank watercolour",
+        "Try a quick watercolour of the reflected cliffs from the promenade."
+      ],
+      [
+        "Minya street history",
+        "Ask a guide about the names of the streets near the river."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Minya,_Egypt"
+  },
+  "sohag": {
+    "hero": "field/sohag",
+    "cover": "atlas/sohag",
+    "alt": "Sohag seen from across the Nile",
+    "coverAlt": "Sohag · regional view",
+    "accent": "nile-reed",
+    "headline": "Two colours of stone",
+    "story": "Both monasteries are places of worship. Local schedules shape the order of a visit.",
+    "activities": [
+      [
+        "Coptic architectural vocabulary",
+        "Learn to identify the nave and sanctuary with a local specialist."
+      ],
+      [
+        "Painted pattern study",
+        "Follow a repeated painted motif with your eyes without using flash."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sohag"
+  },
+  "assiut": {
+    "hero": "atlas/assiut",
+    "cover": "atlas/assiut",
+    "alt": "The entrance to Assiut University",
+    "coverAlt": "The entrance to Assiut University",
+    "accent": "nile-reed",
+    "headline": "A city in motion",
+    "story": "Compare the elaborate details of the old palace with the open space along the Nile.",
+    "activities": [
+      [
+        "Assiut textile stories",
+        "Ask a local craft seller about the metal thread used in telli fabrics."
+      ],
+      [
+        "Nile island birdwatch",
+        "Bring binoculars to a permitted riverside stop to look for wading birds."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Asyut"
+  },
+  "giza": {
+    "hero": "field/giza",
+    "cover": "atlas/giza",
+    "alt": "Boats beneath the towers of Giza’s corniche",
+    "coverAlt": "Giza · regional view",
+    "accent": "cairo-clay",
+    "headline": "The plateau in profile",
+    "story": "Approach the pyramids and the Sphinx as parts of one landscape with different viewing areas.",
+    "activities": [
+      [
+        "Plateau geology",
+        "Ask about the different origins of the building and casing stones."
+      ],
+      [
+        "Sphinx conservation",
+        "Discuss the effects of wind and past restoration on the monument."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Check current entry rules and separate tickets. Allow time for traffic between stops."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Giza"
+  },
+  "saqqara": {
+    "hero": "visits/saqqara",
+    "cover": "field/saqqara-2",
+    "alt": "Visitors at the stone entrance in Saqqara",
+    "coverAlt": "Pyramid of Unas",
+    "accent": "cairo-clay",
+    "headline": "Steps in stone",
+    "story": "Compare the monumental outline of Djoser’s complex with the quieter remains at Unas.",
+    "activities": [
+      [
+        "Djoser courtyard study",
+        "Ask how the festival courts were used in the royal complex."
+      ],
+      [
+        "Unas inscription reading",
+        "Ask a guide to explain a short passage using a reproduction."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Check current entry rules and separate tickets. Allow time for traffic between stops."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Saqqara"
+  },
+  "dahshur": {
+    "hero": "atlas/dahshur",
+    "cover": "field/dahshur",
+    "alt": "The Bent Pyramid at Dahshur",
+    "coverAlt": "Dahshur · regional view",
+    "accent": "cairo-clay",
+    "headline": "A study in slopes",
+    "story": "Seeing both structures on the same visit makes the difference in their angles easier to read.",
+    "activities": [
+      [
+        "Angles of Sneferu",
+        "Draw the profile of the Bent Pyramid from a designated viewpoint."
+      ],
+      [
+        "Stone and light",
+        "Watch the colour of the exposed blocks change in angled light."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Check current entry rules and separate tickets. Allow time for traffic between stops."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dahshur"
+  },
+  "tunis-village": {
+    "hero": "atlas/tunis-village",
+    "cover": "atlas/tunis-village",
+    "alt": "Cultivated plots in Tunis Village",
+    "coverAlt": "Cultivated plots in Tunis Village",
+    "accent": "fayoum-lake",
+    "headline": "From clay to line",
+    "story": "Pair time at a potter’s wheel with an afternoon of drawing and satire.",
+    "activities": [
+      [
+        "Clay workshop",
+        "Arrange a hands-on clay session and ask about firing and collection times."
+      ],
+      [
+        "Visual storytelling",
+        "Try drawing an everyday village scene in a few expressive strokes."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Confirm studio visits or reserve permits ahead. Follow local guides and keep to designated areas."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tunis,_Faiyum_Governorate"
+  },
+  "wadi-el-rayan": {
+    "hero": "atlas/wadi-el-rayan",
+    "cover": "atlas/wadi-el-rayan",
+    "alt": "Lakes beyond the rocks of Wadi El Rayan",
+    "coverAlt": "Lakes beyond the rocks of Wadi El Rayan",
+    "accent": "fayoum-lake",
+    "headline": "Water in the desert",
+    "story": "Change perspective between the water’s edge and the view towards the surrounding hills.",
+    "activities": [
+      [
+        "Lake birdwatch",
+        "Bring binoculars and observe from designated areas away from nesting sites."
+      ],
+      [
+        "Fayoum landscape sketch",
+        "Use the lake horizon as a reference for the stepped profile of the hill."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Confirm studio visits or reserve permits ahead. Follow local guides and keep to designated areas."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Wadi_El_Rayan"
+  },
+  "wadi-el-hitan": {
+    "hero": "visits/wadi-el-hitan",
+    "cover": "field/wadi-el-hitan",
+    "alt": "The fossil valley and surrounding hills",
+    "coverAlt": "Wadi El Hitan · regional view",
+    "accent": "fayoum-lake",
+    "headline": "When the desert was sea",
+    "story": "The valley is a protected fossil landscape. Its marked trail is part of the conservation effort.",
+    "activities": [
+      [
+        "Whale evolution discussion",
+        "Ask an interpreter why the hind limbs of ancient whales matter."
+      ],
+      [
+        "Fossil field notebook",
+        "Make a visual record of fossil shapes on paper, leaving all finds untouched."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Confirm guided access with the reserve. Stay on marked paths and leave fossils untouched."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Wadi_al_Hitan"
+  },
+  "rosetta": {
+    "hero": "atlas/rosetta",
+    "cover": "field/rosetta",
+    "alt": "Rooftops and a mosque in Rosetta",
+    "coverAlt": "Rosetta · regional view",
+    "accent": "delta-leaf",
+    "headline": "A town written in brick",
+    "story": "Start among the historic houses before following the river north to the fort.",
+    "activities": [
+      [
+        "Rashid brick patterns",
+        "Sketch a repeating brick pattern from a historic façade."
+      ],
+      [
+        "Three scripts of Rosetta",
+        "Compare the scripts on a reproduction of the stone with a guide."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Confirm local access and ask before photographing people, workshops or places of worship."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rosetta"
+  },
+  "damietta": {
+    "hero": "atlas/damietta",
+    "cover": "field/damietta",
+    "alt": "Al Bahr Mosque reflected in the water at Damietta",
+    "coverAlt": "Damietta · regional view",
+    "accent": "delta-leaf",
+    "headline": "From workshop to estuary",
+    "story": "Leave time for the short journey from the craft districts to the open coast at Ras El Bar.",
+    "activities": [
+      [
+        "Damietta sweets",
+        "Ask a confectioner about the layers of a local meshabbek."
+      ],
+      [
+        "Two waters walk",
+        "Listen to the change from river sounds to surf on the public walk."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Confirm local access and ask before photographing people, workshops or places of worship."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Damietta"
+  },
+  "burullus": {
+    "hero": "atlas/burullus",
+    "cover": "atlas/burullus",
+    "alt": "A boatman on Lake Burullus",
+    "coverAlt": "A boatman on Lake Burullus",
+    "accent": "delta-leaf",
+    "headline": "Between salt and fresh water",
+    "story": "Start in the fishing town and ask where the inlet can be viewed without disturbing wildlife.",
+    "activities": [
+      [
+        "Boat painting stories",
+        "Ask a boat owner about the colours and names used on fishing boats."
+      ],
+      [
+        "Lagoon birds",
+        "Watch waterbirds from a permitted mainland stop without approaching the reeds."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Confirm local access and ask before photographing people, workshops or places of worship."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Lake_Burullus"
+  },
+  "port-said": {
+    "hero": "atlas/port-said",
+    "cover": "atlas/port-said",
+    "alt": "Gulls over the Port Said waterfront",
+    "coverAlt": "Gulls over the Port Said waterfront",
+    "accent": "suez-slate",
+    "headline": "Windows on a port",
+    "story": "Look above street level for the architectural details that distinguish the older quarters.",
+    "activities": [
+      [
+        "Canal city heritage",
+        "Ask about the concrete construction of the historic lighthouse."
+      ],
+      [
+        "Port Said music",
+        "Ask a local cultural centre about public performances of the simsimiyya."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Use public areas only. Confirm access and photography rules locally and avoid restricted port facilities."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Port_Said"
+  },
+  "ismailia": {
+    "hero": "atlas/ismailia",
+    "cover": "field/ismailia",
+    "alt": "Ismailia seen from the canal",
+    "coverAlt": "Ismailia · regional view",
+    "accent": "suez-slate",
+    "headline": "A lake on the canal",
+    "story": "Pair an indoor collection with an unhurried look at the water that shaped the city.",
+    "activities": [
+      [
+        "Museum object journal",
+        "Choose one object and record its material and original use."
+      ],
+      [
+        "Ismailia garden pause",
+        "Ask about open gardens near the lake for an afternoon in the shade."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Use public areas only. Confirm access and photography rules locally and avoid restricted port facilities."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ismailia"
+  },
+  "suez-city": {
+    "hero": "atlas/suez-city",
+    "cover": "atlas/suez-city",
+    "alt": "Twin minarets on the Suez waterfront",
+    "coverAlt": "Twin minarets on the Suez waterfront",
+    "accent": "suez-slate",
+    "headline": "At the canal’s southern end",
+    "story": "The bay is best understood alongside the stories and cooking of the people who live here.",
+    "activities": [
+      [
+        "Gulf geography",
+        "Use a regional map to trace how the Gulf of Suez joins the Red Sea."
+      ],
+      [
+        "Suez table",
+        "Ask about the accompaniments served with a local fish meal."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Use public areas only. Confirm access and photography rules locally and avoid restricted port facilities."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Suez"
+  },
+  "ain-sokhna": {
+    "hero": "atlas/ain-sokhna",
+    "cover": "atlas/ain-sokhna",
+    "alt": "Stepped buildings against the mountains of Ain Sokhna",
+    "coverAlt": "Stepped buildings against the mountains of Ain Sokhna",
+    "accent": "suez-slate",
+    "headline": "A break beside the gulf",
+    "story": "Plan around a single accessible beach. Many stretches of coast belong to private resorts.",
+    "activities": [
+      [
+        "Seaside reading",
+        "Set aside a shaded hour for a book at an accessible beach."
+      ],
+      [
+        "Escarpment colours",
+        "From the resort area study the changing shadows along the mountain ridge."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Use public areas only. Confirm access and photography rules locally and avoid restricted port facilities."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ain_Sokhna"
+  },
+  "cairo-city": {
+    "hero": "home/u40",
+    "cover": "home/u49",
+    "alt": "Cairo’s domes and minarets in the haze",
+    "coverAlt": "Cairo · regional view",
+    "accent": "cairo-clay",
+    "headline": "Through the lanes",
+    "story": "Give the market and the mosque their own time. The two stops lie in different quarters.",
+    "activities": [
+      [
+        "Market tea pause",
+        "Stop at a café and listen to the changing sounds of the lanes."
+      ],
+      [
+        "Geometric sketchbook",
+        "Sketch a detail from the stucco decoration with permission."
+      ]
+    ],
+    "notes": [
+      [
+        "Before you go",
+        "Check current entry rules and separate tickets. Allow time for traffic between stops."
+      ],
+      [
+        "Local arrangements",
+        "Confirm arrangements with the host before visiting. The map marks the general area, not a meeting point."
+      ]
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cairo"
+  }
+}

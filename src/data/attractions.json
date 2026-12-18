@@ -1,0 +1,3179 @@
+[
+  {
+    "id": "blue-hole",
+    "name": "Blue Hole",
+    "destinationId": "dahab",
+    "coordinates": [
+      34.53695,
+      28.57224
+    ],
+    "geoId": 7669164,
+    "description": "A marine sinkhole just off the Sinai coast north of Dahab. From the shore, the water changes abruptly from the pale reef edge to deep blue.",
+    "activity": "Take in the reef from shore and photograph the meeting of sea and mountains.",
+    "duration": "1–2 hours on shore",
+    "advice": "Check access and conservation fees locally. This is a shoreline visit. The marker does not identify a safe entry or dive route.",
+    "source": "https://www.experienceegypt.eg/en/City/33/dahab",
+    "photo": "field/blue-hole",
+    "caption": "Blue Hole",
+    "alt": "Blue Hole",
+    "priceRuleId": "blue-hole",
+    "specific": true
+  },
+  {
+    "id": "amun",
+    "name": "Temple of Amun",
+    "destinationId": "siwa",
+    "coordinates": [
+      25.54327,
+      29.20572
+    ],
+    "geoId": 12196745,
+    "description": "Near Aghurmi, the Temple of Amun is associated with the oracle consulted by Alexander the Great. The ruins look out across the oasis.",
+    "activity": "Ask a guide about the oracle and look for the contrast between the stone settlement and the palm groves.",
+    "duration": "45–60 minutes",
+    "advice": "Confirm entry and opening hours in town. Allow extra time for uneven ground and ask about step-free access before travelling.",
+    "source": "https://www.experienceegypt.eg/en/city/15/siwa-oasis",
+    "photo": "visits/amun",
+    "caption": "Temple of Amun",
+    "alt": "Carved stonework at the Temple of Amun in Siwa",
+    "priceRuleId": "amun",
+    "specific": true
+  },
+  {
+    "id": "karnak",
+    "name": "Karnak Temple Complex",
+    "destinationId": "luxor",
+    "coordinates": [
+      32.65695,
+      25.71894
+    ],
+    "geoId": 8259935,
+    "description": "North of Luxor, the precinct of Amun anchors a much larger group of temples. The Great Hypostyle Hall is a forest of monumental columns.",
+    "activity": "Compare the carvings on the columns and the shapes of their capitals. Take a guide for a closer reading of the inscriptions.",
+    "duration": "2–3 hours",
+    "advice": "Check which precincts your ticket covers. Allow time to walk between courtyards and check the official listing for current admission.",
+    "source": "https://egymonuments.gov.eg/archaeological-sites/karnak/",
+    "photo": "luxor-960",
+    "caption": "Karnak Temple Complex",
+    "alt": "Karnak Temple Complex",
+    "priceRuleId": "karnak",
+    "specific": true
+  },
+  {
+    "id": "wadi-qnai",
+    "name": "Wadi Qnai",
+    "destinationId": "dahab",
+    "coordinates": [
+      34.45954,
+      28.45408
+    ],
+    "geoId": 350462,
+    "description": "Southwest of Dahab, this desert valley is a base for guided rock climbing in the Sinai mountains.",
+    "activity": "Arrange a guided valley visit or ask a qualified climbing instructor about a suitable session.",
+    "duration": "Half a day",
+    "advice": "The point marks the valley, not a trailhead. Check local access, the weather and guide arrangements before leaving Dahab.",
+    "source": "https://desert-divers.com/tour/guided-rock-climbing/",
+    "photo": "visits/wadi-qnai",
+    "caption": "Wadi Qnai",
+    "alt": "Rock walls on the path through Wadi Qnai",
+    "priceRuleId": "wadi-qnai",
+    "specific": true
+  },
+  {
+    "id": "lake-siwa",
+    "name": "Lake Siwa",
+    "destinationId": "siwa",
+    "coordinates": [
+      25.45782,
+      29.21287
+    ],
+    "geoId": 347862,
+    "description": "Birket Siwa lies west of town. Near Fatnas, palms and the distant desert frame long views across the water.",
+    "activity": "Watch the sunset from a permitted shoreline viewpoint and photograph the silhouettes of the palms.",
+    "duration": "About 1 hour",
+    "advice": "The map point identifies the lake itself. Ask locally for a public viewpoint, arrange your return transport and confirm access before visiting.",
+    "source": "https://travel2egypt.org/guide/siwa-oasis/salt-lakes",
+    "photo": "visits/lake-siwa",
+    "caption": "Lake Siwa",
+    "alt": "Sunset on Lake Siwa from Fatnas Island",
+    "priceRuleId": null,
+    "specific": true
+  },
+  {
+    "id": "luxor-temple",
+    "name": "Luxor Temple",
+    "destinationId": "luxor",
+    "coordinates": [
+      32.63935,
+      25.7001
+    ],
+    "geoId": 8224875,
+    "description": "During the Opet festival, a procession carried images of Amun, Mut and Khonsu from Karnak to this temple in the heart of Luxor.",
+    "activity": "Follow the alignment of the gateways and colonnades and compare the scale of the courtyards with Karnak.",
+    "duration": "1–2 hours",
+    "advice": "Check current ticket categories and last admission with the Ministry before planning an evening visit.",
+    "source": "https://egymonuments.gov.eg/en/monuments/luxor-temple",
+    "photo": "u31",
+    "caption": "Luxor Temple",
+    "alt": "Luxor Temple",
+    "priceRuleId": "luxor-temple",
+    "specific": true
+  },
+  {
+    "id": "sharm-el-sheikh-1",
+    "name": "Naama Bay",
+    "destinationId": "sharm-el-sheikh",
+    "coordinates": [
+      34.332422,
+      27.910528
+    ],
+    "source": "https://en.wikipedia.org/wiki/Naama_Bay",
+    "description": "A sheltered curve of sand and seafront cafés in Sharm El Sheikh.",
+    "activity": "Follow the curve of the bay from the promenade and compare the changing colours of the shallows.",
+    "duration": "1–2 hours",
+    "advice": "Arrange protected-area access with a licensed guide. Check weather, permits and return transport before departure.",
+    "photo": "field/sharm-el-sheikh-1",
+    "caption": "Naama Bay",
+    "alt": "Naama Bay",
+    "priceRuleId": "sharm-el-sheikh-1",
+    "specific": true
+  },
+  {
+    "id": "sharm-el-sheikh-idea-1",
+    "name": "Bay colour journal",
+    "destinationId": "sharm-el-sheikh",
+    "coordinates": [
+      34.332422,
+      27.910528
+    ],
+    "source": "https://en.wikipedia.org/wiki/Naama_Bay",
+    "description": "Make a three-colour sketch of Naama’s shallows from land.",
+    "activity": "Make a three-colour sketch of Naama’s shallows from land.",
+    "duration": "45–60 minutes",
+    "advice": "Arrange protected-area access with a licensed guide. Check weather, permits and return transport before departure.",
+    "photo": "field/sharm-el-sheikh-1",
+    "caption": "Naama Bay",
+    "alt": "Naama Bay",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "sharm-el-sheikh-1",
+    "area": true
+  },
+  {
+    "id": "sharm-el-sheikh-2",
+    "name": "Ras Muhammad National Park",
+    "destinationId": "sharm-el-sheikh",
+    "coordinates": [
+      34.2097,
+      27.7694
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park",
+    "description": "A protected meeting point of coral reefs and desert headlands south of Sharm.",
+    "activity": "Ask a park guide to explain how the reef meets the desert at the southern tip of Sinai.",
+    "duration": "Half a day",
+    "advice": "Arrange protected-area access with a licensed guide. Check weather, permits and return transport before departure.",
+    "photo": "atlas/sharm-el-sheikh",
+    "caption": "Ras Muhammad National Park",
+    "alt": "Ras Muhammad National Park",
+    "priceRuleId": "sharm-el-sheikh-2",
+    "specific": true
+  },
+  {
+    "id": "sharm-el-sheikh-idea-2",
+    "name": "Reef ecology talk",
+    "destinationId": "sharm-el-sheikh",
+    "coordinates": [
+      34.2097,
+      27.7694
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park",
+    "description": "Ask how the reserve protects coral from contact and boat traffic.",
+    "activity": "Ask how the reserve protects coral from contact and boat traffic.",
+    "duration": "45–60 minutes",
+    "advice": "Arrange protected-area access with a licensed guide. Check weather, permits and return transport before departure.",
+    "photo": "atlas/sharm-el-sheikh",
+    "caption": "Ras Muhammad National Park",
+    "alt": "Ras Muhammad National Park",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "sharm-el-sheikh-2",
+    "area": true
+  },
+  {
+    "id": "nuweiba-1",
+    "name": "Tarabin coast study",
+    "destinationId": "nuweiba",
+    "coordinates": [
+      34.66412,
+      29.0545
+    ],
+    "source": "https://www.geonames.org/350891/",
+    "geoId": 350891,
+    "description": "The Tarabin area lies north of central Nuweiba, between the foothills and the gulf.",
+    "activity": "Frame the distant ridgeline from a permitted stretch of shore in the Tarabin area.",
+    "duration": "1–2 hours",
+    "advice": "Arrange protected-area access with a licensed guide. Check weather, permits and return transport before departure.",
+    "photo": "visits/nuweiba-1",
+    "caption": "Tarabin coast study",
+    "alt": "Tarabin’s shore below the Sinai mountains",
+    "priceRuleId": null,
+    "area": true,
+    "specific": true
+  },
+  {
+    "id": "nuweiba-idea-1",
+    "name": "Tarabin tea break",
+    "destinationId": "nuweiba",
+    "coordinates": [
+      34.66412,
+      29.0545
+    ],
+    "source": "https://www.geonames.org/350891/",
+    "description": "Ask a local host about tea preparation on the coast.",
+    "activity": "Ask a local host about tea preparation on the coast.",
+    "duration": "45–60 minutes",
+    "advice": "Arrange protected-area access with a licensed guide. Check weather, permits and return transport before departure.",
+    "photo": "visits/nuweiba-1",
+    "caption": "Tarabin coast study",
+    "alt": "Tarabin’s shore below the Sinai mountains",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "nuweiba-1",
+    "area": true,
+    "geoId": 350891
+  },
+  {
+    "id": "nuweiba-2",
+    "name": "El Washwashi spring area",
+    "destinationId": "nuweiba",
+    "coordinates": [
+      34.64558,
+      29.15944
+    ],
+    "source": "https://www.geonames.org/346323/",
+    "geoId": 346323,
+    "description": "A spring in rugged terrain north of Nuweiba. The map point does not mark a path or swimming area.",
+    "activity": "Ask a qualified local guide about the rock basin and how seasonal runoff shapes the valley.",
+    "duration": "Half a day",
+    "advice": "Check current weather, closures and permits with a qualified local guide before travelling. The point is not a trailhead.",
+    "photo": "visits/nuweiba-2",
+    "caption": "El Washwashi spring area",
+    "alt": "The rocky bed of Wadi Wishwashi",
+    "priceRuleId": null,
+    "specific": true
+  },
+  {
+    "id": "nuweiba-idea-2",
+    "name": "Sinai rock textures",
+    "destinationId": "nuweiba",
+    "coordinates": [
+      34.667,
+      29.033
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nuweiba",
+    "description": "Compare smooth rock surfaces and fractured edges with a guide.",
+    "activity": "Compare smooth rock surfaces and fractured edges with a guide.",
+    "duration": "45–60 minutes",
+    "advice": "Check current weather, closures and permits with a qualified local guide before travelling. The point is not a trailhead.",
+    "photo": "visits/nuweiba-idea-2",
+    "caption": "A camel in the Nuweiba desert",
+    "alt": "A camel in the Nuweiba desert",
+    "priceRuleId": null,
+    "experience": true,
+    "area": true
+  },
+  {
+    "id": "taba-1",
+    "name": "Pharaoh’s Island",
+    "destinationId": "taba",
+    "coordinates": [
+      34.85944,
+      29.46333
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pharaoh%27s_Island",
+    "description": "The island fortress stands just offshore in the Gulf of Aqaba.",
+    "activity": "Look for the line of the fortress walls against the sea from an approved viewpoint.",
+    "duration": "1–2 hours",
+    "advice": "Arrange protected-area access with a licensed guide. Check weather, permits and return transport before departure.",
+    "photo": "field/taba-1",
+    "caption": "Pharaoh’s Island",
+    "alt": "Pharaoh’s Island",
+    "priceRuleId": null,
+    "specific": true
+  },
+  {
+    "id": "taba-idea-1",
+    "name": "Fortress sketch",
+    "destinationId": "taba",
+    "coordinates": [
+      34.85944,
+      29.46333
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pharaoh%27s_Island",
+    "description": "Draw the towers as a silhouette from the mainland where allowed.",
+    "activity": "Draw the towers as a silhouette from the mainland where allowed.",
+    "duration": "45–60 minutes",
+    "advice": "Arrange protected-area access with a licensed guide. Check weather, permits and return transport before departure.",
+    "photo": "field/taba-1",
+    "caption": "Pharaoh’s Island",
+    "alt": "Pharaoh’s Island",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "taba-1",
+    "area": true
+  },
+  {
+    "id": "taba-2",
+    "name": "Taba bay study",
+    "destinationId": "taba",
+    "coordinates": [
+      34.89444,
+      29.49167
+    ],
+    "source": "https://en.wikipedia.org/wiki/Taba,_Egypt",
+    "description": "The gulf narrows towards its northern end beside Taba.",
+    "activity": "Compare the colours of the rocks and the water from a beach with confirmed access.",
+    "duration": "1–2 hours",
+    "advice": "Arrange protected-area access with a licensed guide. Check weather, permits and return transport before departure.",
+    "photo": "visits/taba-2",
+    "caption": "Taba bay study",
+    "alt": "Pebbles by the water at Taba",
+    "priceRuleId": null,
+    "area": true,
+    "specific": true
+  },
+  {
+    "id": "taba-idea-2",
+    "name": "A quiet hour by the gulf",
+    "destinationId": "taba",
+    "coordinates": [
+      34.89444,
+      29.49167
+    ],
+    "source": "https://en.wikipedia.org/wiki/Taba,_Egypt",
+    "description": "Listen for the rhythm of waves over stones at a permitted beach.",
+    "activity": "Listen for the rhythm of waves over stones at a permitted beach.",
+    "duration": "45–60 minutes",
+    "advice": "Arrange protected-area access with a licensed guide. Check weather, permits and return transport before departure.",
+    "photo": "visits/taba-2",
+    "caption": "Taba bay study",
+    "alt": "Pebbles by the water at Taba",
+    "priceRuleId": null,
+    "area": true,
+    "experience": true,
+    "anchorId": "taba-2"
+  },
+  {
+    "id": "saint-catherine-1",
+    "name": "Saint Catherine’s Monastery",
+    "destinationId": "saint-catherine",
+    "coordinates": [
+      33.97611,
+      28.55556
+    ],
+    "source": "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
+    "description": "A walled religious community at the foot of Mount Sinai.",
+    "activity": "Notice the contrast between the defensive walls and the peaks rising behind them.",
+    "duration": "1–2 hours",
+    "advice": "Arrange protected-area access with a licensed guide. Check weather, permits and return transport before departure.",
+    "photo": "visits/saint-catherine-1",
+    "caption": "Saint Catherine’s Monastery",
+    "alt": "The monastery enclosure among the granite slopes",
+    "priceRuleId": "saint-catherine-1",
+    "specific": true
+  },
+  {
+    "id": "saint-catherine-idea-1",
+    "name": "Monastic art reading",
+    "destinationId": "saint-catherine",
+    "coordinates": [
+      33.97611,
+      28.55556
+    ],
+    "source": "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
+    "description": "Ask a specialist about the monastery’s collection of icons.",
+    "activity": "Ask a specialist about the monastery’s collection of icons.",
+    "duration": "45–60 minutes",
+    "advice": "Arrange protected-area access with a licensed guide. Check weather, permits and return transport before departure.",
+    "photo": "visits/saint-catherine-1",
+    "caption": "Saint Catherine’s Monastery",
+    "alt": "The monastery enclosure among the granite slopes",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "saint-catherine-1",
+    "area": true
+  },
+  {
+    "id": "saint-catherine-2",
+    "name": "Mount Sinai",
+    "destinationId": "saint-catherine",
+    "coordinates": [
+      33.975417,
+      28.539417
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mount_Sinai",
+    "description": "A high pilgrimage mountain above the monastery. The point marks the summit only.",
+    "activity": "Discuss the mountain’s pilgrimage traditions and possible guided outings with a local mountain guide.",
+    "duration": "Allow a full day",
+    "advice": "Check current weather, closures and permits with a qualified local guide before travelling. The point is not a trailhead.",
+    "photo": "field/saint-catherine-2",
+    "caption": "Mount Sinai",
+    "alt": "Mount Sinai",
+    "priceRuleId": "saint-catherine-2",
+    "specific": true
+  },
+  {
+    "id": "saint-catherine-idea-2",
+    "name": "Mountain names",
+    "destinationId": "saint-catherine",
+    "coordinates": [
+      33.975417,
+      28.539417
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mount_Sinai",
+    "description": "Learn local place names and their meanings from a mountain guide.",
+    "activity": "Learn local place names and their meanings from a mountain guide.",
+    "duration": "45–60 minutes",
+    "advice": "Check current weather, closures and permits with a qualified local guide before travelling. The point is not a trailhead.",
+    "photo": "field/saint-catherine-2",
+    "caption": "Mount Sinai",
+    "alt": "Mount Sinai",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "saint-catherine-2",
+    "area": true
+  },
+  {
+    "id": "hurghada-1",
+    "name": "Giftun Islands",
+    "destinationId": "hurghada",
+    "coordinates": [
+      33.933,
+      27.217
+    ],
+    "source": "https://en.wikipedia.org/wiki/Giftun_Islands",
+    "description": "Offshore islands surrounded by coral habitats east of the city.",
+    "activity": "Ask a licensed operator about permitted island visits and reef conservation zones.",
+    "duration": "Half a day",
+    "advice": "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator.",
+    "photo": "field/hurghada-1",
+    "caption": "Giftun Islands",
+    "alt": "Giftun Islands",
+    "priceRuleId": "hurghada-1",
+    "specific": true
+  },
+  {
+    "id": "hurghada-idea-1",
+    "name": "Island wildlife watch",
+    "destinationId": "hurghada",
+    "coordinates": [
+      33.933,
+      27.217
+    ],
+    "source": "https://en.wikipedia.org/wiki/Giftun_Islands",
+    "description": "Observe seabirds at a distance with a licensed guide.",
+    "activity": "Observe seabirds at a distance with a licensed guide.",
+    "duration": "45–60 minutes",
+    "advice": "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator.",
+    "photo": "field/hurghada-1",
+    "caption": "Giftun Islands",
+    "alt": "Giftun Islands",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "hurghada-1",
+    "area": true
+  },
+  {
+    "id": "hurghada-2",
+    "name": "Hurghada waterfront",
+    "destinationId": "hurghada",
+    "coordinates": [
+      33.81167,
+      27.25778
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hurghada",
+    "description": "Hurghada’s waterfront brings fishing and leisure boats into the same view.",
+    "activity": "Spend an evening spotting the different kinds of boats along the public waterfront.",
+    "duration": "1–2 hours",
+    "advice": "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator.",
+    "photo": "field/hurghada-2",
+    "caption": "Hurghada waterfront",
+    "alt": "Hurghada waterfront",
+    "priceRuleId": "hurghada-2",
+    "area": true,
+    "specific": true
+  },
+  {
+    "id": "hurghada-idea-2",
+    "name": "Red Sea fish kitchen",
+    "destinationId": "hurghada",
+    "coordinates": [
+      33.81167,
+      27.25778
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hurghada",
+    "description": "Ask a waterfront cook how the catch of the day is prepared.",
+    "activity": "Ask a waterfront cook how the catch of the day is prepared.",
+    "duration": "45–60 minutes",
+    "advice": "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator.",
+    "photo": "field/hurghada-2",
+    "caption": "Hurghada waterfront",
+    "alt": "Hurghada waterfront",
+    "priceRuleId": null,
+    "area": true,
+    "experience": true,
+    "anchorId": "hurghada-2"
+  },
+  {
+    "id": "el-gouna-1",
+    "name": "Abu Tig Marina",
+    "destinationId": "el-gouna",
+    "coordinates": [
+      33.674448,
+      27.408052
+    ],
+    "source": "https://en.wikivoyage.org/wiki/El_Gouna",
+    "description": "A basin of yachts ringed by colourful buildings north of downtown.",
+    "activity": "Trace the reflections of masts and waterfront façades around the marina.",
+    "duration": "1–2 hours",
+    "advice": "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator.",
+    "photo": "atlas/el-gouna",
+    "caption": "Abu Tig Marina",
+    "alt": "Abu Tig Marina",
+    "priceRuleId": null,
+    "specific": true
+  },
+  {
+    "id": "el-gouna-idea-1",
+    "name": "Marina architecture",
+    "destinationId": "el-gouna",
+    "coordinates": [
+      33.674448,
+      27.408052
+    ],
+    "source": "https://en.wikivoyage.org/wiki/El_Gouna",
+    "description": "Sketch the rhythm of arches and balconies along the quay.",
+    "activity": "Sketch the rhythm of arches and balconies along the quay.",
+    "duration": "45–60 minutes",
+    "advice": "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator.",
+    "photo": "atlas/el-gouna",
+    "caption": "Abu Tig Marina",
+    "alt": "Abu Tig Marina",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "el-gouna-1",
+    "area": true
+  },
+  {
+    "id": "el-gouna-2",
+    "name": "Tamr Henna Square",
+    "destinationId": "el-gouna",
+    "coordinates": [
+      33.675252,
+      27.397201
+    ],
+    "source": "https://en.wikivoyage.org/wiki/El_Gouna",
+    "description": "A pedestrian meeting place in the heart of El Gouna.",
+    "activity": "Settle into the town centre for a café stop and a look at the shaded shopfronts.",
+    "duration": "1–2 hours",
+    "advice": "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator.",
+    "photo": "visits/el-gouna-2",
+    "caption": "Tamr Henna Square",
+    "alt": "Palms around Tamr Henna Square",
+    "priceRuleId": null,
+    "specific": true
+  },
+  {
+    "id": "el-gouna-idea-2",
+    "name": "Local flavours in Tamr Henna",
+    "destinationId": "el-gouna",
+    "coordinates": [
+      33.675252,
+      27.397201
+    ],
+    "source": "https://en.wikivoyage.org/wiki/El_Gouna",
+    "description": "Ask a café about a seasonal juice and where its fruit comes from.",
+    "activity": "Ask a café about a seasonal juice and where its fruit comes from.",
+    "duration": "45–60 minutes",
+    "advice": "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator.",
+    "photo": "visits/el-gouna-2",
+    "caption": "Tamr Henna Square",
+    "alt": "Palms around Tamr Henna Square",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "el-gouna-2",
+    "area": true
+  },
+  {
+    "id": "marsa-alam-1",
+    "name": "Marsa Alam town beach",
+    "destinationId": "marsa-alam",
+    "coordinates": [
+      34.899772,
+      25.068788
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Marsa_Alam",
+    "description": "The town shoreline offers a closer view of the Red Sea without an offshore journey.",
+    "activity": "Watch the shallows from shore and ask locally where beach access is currently permitted.",
+    "duration": "1–2 hours",
+    "advice": "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator.",
+    "photo": "visits/marsa-alam-1",
+    "caption": "Marsa Alam town beach",
+    "alt": "The waterfront in Marsa Alam town",
+    "priceRuleId": null,
+    "specific": true
+  },
+  {
+    "id": "marsa-alam-idea-1",
+    "name": "Shoreline field notes",
+    "destinationId": "marsa-alam",
+    "coordinates": [
+      34.899772,
+      25.068788
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Marsa_Alam",
+    "description": "Record the shapes of shells without collecting them.",
+    "activity": "Record the shapes of shells without collecting them.",
+    "duration": "45–60 minutes",
+    "advice": "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator.",
+    "photo": "visits/marsa-alam-1",
+    "caption": "Marsa Alam town beach",
+    "alt": "The waterfront in Marsa Alam town",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "marsa-alam-1",
+    "area": true
+  },
+  {
+    "id": "marsa-alam-2",
+    "name": "Samadai coastal inlet",
+    "destinationId": "marsa-alam",
+    "coordinates": [
+      34.92644,
+      25.01321
+    ],
+    "source": "https://www.geonames.org/349729/",
+    "geoId": 349729,
+    "description": "A coastal anchorage south of town, distinct from the offshore dive site.",
+    "activity": "Learn from a local marine guide how sheltered bays differ from offshore reefs.",
+    "duration": "1–2 hours",
+    "advice": "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator.",
+    "photo": "visits/marsa-alam-2",
+    "caption": "Regional view · Marsa Alam",
+    "alt": "Vegetable stall in Marsa Alam",
+    "priceRuleId": null
+  },
+  {
+    "id": "marsa-alam-idea-2",
+    "name": "Marine mammal briefing",
+    "destinationId": "marsa-alam",
+    "coordinates": [
+      34.92644,
+      25.01321
+    ],
+    "source": "https://www.geonames.org/349729/",
+    "description": "Ask a marine specialist about respectful wildlife observation around Samadai.",
+    "activity": "Ask a marine specialist about respectful wildlife observation around Samadai.",
+    "duration": "45–60 minutes",
+    "advice": "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator.",
+    "photo": "visits/marsa-alam-idea-2",
+    "caption": "Dugong in the waters off Marsa Alam",
+    "alt": "Dugong in the waters off Marsa Alam",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "marsa-alam-2",
+    "area": true,
+    "geoId": 349729
+  },
+  {
+    "id": "safaga-1",
+    "name": "Safaga Island",
+    "destinationId": "safaga",
+    "coordinates": [
+      33.98712,
+      26.74535
+    ],
+    "source": "https://www.geonames.org/349916/",
+    "geoId": 349916,
+    "description": "A low island just east of Safaga. The pin identifies the island viewed from land.",
+    "activity": "Look for the island’s low outline from a permitted shore viewpoint.",
+    "duration": "1–2 hours",
+    "advice": "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator.",
+    "photo": "visits/safaga-1",
+    "caption": "Regional view · Safaga",
+    "alt": "Boats off Safaga",
+    "priceRuleId": null
+  },
+  {
+    "id": "safaga-idea-1",
+    "name": "Island panorama",
+    "destinationId": "safaga",
+    "coordinates": [
+      33.98712,
+      26.74535
+    ],
+    "source": "https://www.geonames.org/349916/",
+    "description": "Compose a wide coastal landscape from land away from port facilities.",
+    "activity": "Compose a wide coastal landscape from land away from port facilities.",
+    "duration": "45–60 minutes",
+    "advice": "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator.",
+    "photo": "visits/safaga-idea-1",
+    "caption": "Middle Reef near Safaga",
+    "alt": "Middle Reef near Safaga",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "safaga-1",
+    "area": true,
+    "geoId": 349916
+  },
+  {
+    "id": "safaga-2",
+    "name": "Abu Soma Bay",
+    "destinationId": "safaga",
+    "coordinates": [
+      33.96667,
+      26.85
+    ],
+    "source": "https://www.geonames.org/350235/",
+    "geoId": 350235,
+    "description": "The coastline turns around Ras Abu Soma north of Safaga.",
+    "activity": "Compare the sheltered curve of the bay with the open water beyond the headland.",
+    "duration": "1–2 hours",
+    "advice": "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator.",
+    "photo": "visits/safaga-2",
+    "caption": "Abu Soma Bay",
+    "alt": "A jetty over the shallows of Soma Bay",
+    "priceRuleId": null,
+    "specific": true
+  },
+  {
+    "id": "safaga-idea-2",
+    "name": "Wind on the bay",
+    "destinationId": "safaga",
+    "coordinates": [
+      33.96667,
+      26.85
+    ],
+    "source": "https://www.geonames.org/350235/",
+    "description": "Ask a local instructor how wind direction changes the surface of the bay.",
+    "activity": "Ask a local instructor how wind direction changes the surface of the bay.",
+    "duration": "45–60 minutes",
+    "advice": "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator.",
+    "photo": "visits/safaga-2",
+    "caption": "Abu Soma Bay",
+    "alt": "A jetty over the shallows of Soma Bay",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "safaga-2",
+    "area": true,
+    "geoId": 350235
+  },
+  {
+    "id": "el-quseir-1",
+    "name": "Old Quseir streets",
+    "destinationId": "el-quseir",
+    "coordinates": [
+      34.28111,
+      26.10389
+    ],
+    "source": "https://en.wikipedia.org/wiki/El_Qoseir",
+    "description": "Wooden façades recall the port’s connections across the Red Sea.",
+    "activity": "Look for timber balconies and shaded doorways on a walk through the old town.",
+    "duration": "1–2 hours",
+    "advice": "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator.",
+    "photo": "visits/el-quseir-1",
+    "caption": "Old Quseir streets",
+    "alt": "A shaded street in El Quseir",
+    "priceRuleId": null,
+    "area": true,
+    "specific": true
+  },
+  {
+    "id": "el-quseir-idea-1",
+    "name": "Port town stories",
+    "destinationId": "el-quseir",
+    "coordinates": [
+      34.28111,
+      26.10389
+    ],
+    "source": "https://en.wikipedia.org/wiki/El_Qoseir",
+    "description": "Ask a resident about the old caravan trade across the mountains.",
+    "activity": "Ask a resident about the old caravan trade across the mountains.",
+    "duration": "45–60 minutes",
+    "advice": "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator.",
+    "photo": "visits/el-quseir-1",
+    "caption": "Old Quseir streets",
+    "alt": "A shaded street in El Quseir",
+    "priceRuleId": null,
+    "area": true,
+    "experience": true,
+    "anchorId": "el-quseir-1"
+  },
+  {
+    "id": "el-quseir-2",
+    "name": "Quseir al-Qadim",
+    "destinationId": "el-quseir",
+    "coordinates": [
+      34.25,
+      26.15
+    ],
+    "source": "https://www.geonames.org/360528/",
+    "geoId": 360528,
+    "description": "An archaeological port site north of the modern town.",
+    "activity": "Ask an archaeological guide about the trade links of the earlier port and whether visits are permitted.",
+    "duration": "1–2 hours",
+    "advice": "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator.",
+    "photo": "visits/el-quseir-2",
+    "caption": "Quseir al-Qadim",
+    "alt": "The ancient harbour site of Quseir al-Qadim",
+    "priceRuleId": null,
+    "specific": true
+  },
+  {
+    "id": "el-quseir-idea-2",
+    "name": "Ancient cargo study",
+    "destinationId": "el-quseir",
+    "coordinates": [
+      34.25,
+      26.15
+    ],
+    "source": "https://www.geonames.org/360528/",
+    "description": "Learn what pottery fragments can reveal about maritime trade with a guide.",
+    "activity": "Learn what pottery fragments can reveal about maritime trade with a guide.",
+    "duration": "45–60 minutes",
+    "advice": "Check beach access locally. Offshore points identify features only. Confirm conditions with a licensed operator.",
+    "photo": "visits/el-quseir-2",
+    "caption": "Quseir al-Qadim",
+    "alt": "The ancient harbour site of Quseir al-Qadim",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "el-quseir-2",
+    "area": true,
+    "geoId": 360528
+  },
+  {
+    "id": "alexandria-1",
+    "name": "Bibliotheca Alexandrina",
+    "destinationId": "alexandria",
+    "coordinates": [
+      29.90917,
+      31.20889
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bibliotheca_Alexandrina",
+    "description": "The library’s sloping roof faces the Mediterranean across the Corniche.",
+    "activity": "Study the carved scripts on the curved outer wall, then check the day’s exhibition programme.",
+    "duration": "1–2 hours",
+    "advice": "Check seasonal hours, admission and private beach rules before setting out.",
+    "photo": "field/alexandria-1",
+    "caption": "Bibliotheca Alexandrina",
+    "alt": "Bibliotheca Alexandrina",
+    "priceRuleId": "alexandria-1",
+    "specific": true
+  },
+  {
+    "id": "alexandria-idea-1",
+    "name": "Library exhibition visit",
+    "destinationId": "alexandria",
+    "coordinates": [
+      29.90917,
+      31.20889
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bibliotheca_Alexandrina",
+    "description": "Choose a current exhibition from the library calendar before arriving.",
+    "activity": "Choose a current exhibition from the library calendar before arriving.",
+    "duration": "45–60 minutes",
+    "advice": "Check seasonal hours, admission and private beach rules before setting out.",
+    "photo": "field/alexandria-1",
+    "caption": "Bibliotheca Alexandrina",
+    "alt": "Bibliotheca Alexandrina",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "alexandria-1",
+    "area": true
+  },
+  {
+    "id": "alexandria-2",
+    "name": "Citadel of Qaitbay",
+    "destinationId": "alexandria",
+    "coordinates": [
+      29.8852,
+      31.213
+    ],
+    "source": "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay",
+    "description": "A coastal fort on the site of Alexandria’s ancient lighthouse.",
+    "activity": "Read the shape of the Eastern Harbour from the seaward end of the waterfront.",
+    "duration": "1–2 hours",
+    "advice": "Check seasonal hours, admission and private beach rules before setting out.",
+    "photo": "field/alexandria-2",
+    "caption": "Citadel of Qaitbay",
+    "alt": "Citadel of Qaitbay",
+    "priceRuleId": "alexandria-2",
+    "specific": true
+  },
+  {
+    "id": "alexandria-idea-2",
+    "name": "Harbour sketch",
+    "destinationId": "alexandria",
+    "coordinates": [
+      29.8852,
+      31.213
+    ],
+    "source": "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay",
+    "description": "Sketch the line of anchored fishing boats from the public waterfront.",
+    "activity": "Sketch the line of anchored fishing boats from the public waterfront.",
+    "duration": "45–60 minutes",
+    "advice": "Check seasonal hours, admission and private beach rules before setting out.",
+    "photo": "field/alexandria-2",
+    "caption": "Citadel of Qaitbay",
+    "alt": "Citadel of Qaitbay",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "alexandria-2",
+    "area": true
+  },
+  {
+    "id": "north-coast-1",
+    "name": "Marina El Alamein harbour",
+    "destinationId": "north-coast",
+    "coordinates": [
+      29.005194,
+      30.826891
+    ],
+    "source": "https://en.wikivoyage.org/wiki/El_Alamein",
+    "description": "A sheltered yacht basin along the Marina development.",
+    "activity": "Compare the still water inside the yacht harbour with the exposed seafront.",
+    "duration": "1–2 hours",
+    "advice": "Check seasonal hours, admission and private beach rules before setting out.",
+    "photo": "visits/north-coast-1",
+    "caption": "Marina El Alamein harbour",
+    "alt": "Marina harbour and breakwaters",
+    "priceRuleId": null,
+    "specific": true
+  },
+  {
+    "id": "north-coast-idea-1",
+    "name": "Marina evening stroll",
+    "destinationId": "north-coast",
+    "coordinates": [
+      29.005194,
+      30.826891
+    ],
+    "source": "https://en.wikivoyage.org/wiki/El_Alamein",
+    "description": "Take a slow walk along an open stretch of the harbour before dinner.",
+    "activity": "Take a slow walk along an open stretch of the harbour before dinner.",
+    "duration": "45–60 minutes",
+    "advice": "Check seasonal hours, admission and private beach rules before setting out.",
+    "photo": "visits/north-coast-idea-1",
+    "caption": "Promenade in Porto Marina",
+    "alt": "Promenade in Porto Marina",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "north-coast-1",
+    "area": true
+  },
+  {
+    "id": "north-coast-2",
+    "name": "Marina coastal architecture",
+    "destinationId": "north-coast",
+    "coordinates": [
+      29.05,
+      30.817
+    ],
+    "source": "https://en.wikipedia.org/wiki/Marina,_Egypt",
+    "description": "The Marina district combines beaches, lagoons and seasonal homes.",
+    "activity": "Look at how the buildings and their terraces follow the water’s edge in Marina.",
+    "duration": "1–2 hours",
+    "advice": "Check seasonal hours, admission and private beach rules before setting out.",
+    "photo": "visits/north-coast-2",
+    "caption": "Marina coastal architecture",
+    "alt": "Limestone chalets in Marina",
+    "priceRuleId": null,
+    "area": true,
+    "specific": true
+  },
+  {
+    "id": "north-coast-idea-2",
+    "name": "Sahel beach day",
+    "destinationId": "north-coast",
+    "coordinates": [
+      29.05,
+      30.817
+    ],
+    "source": "https://en.wikipedia.org/wiki/Marina,_Egypt",
+    "description": "Arrange beach access in advance and leave an afternoon free by the water.",
+    "activity": "Arrange beach access in advance and leave an afternoon free by the water.",
+    "duration": "45–60 minutes",
+    "advice": "Check seasonal hours, admission and private beach rules before setting out.",
+    "photo": "field/north-coast",
+    "caption": "North Coast (Sahel) · regional view",
+    "alt": "North Coast (Sahel) · regional view",
+    "priceRuleId": null,
+    "area": true,
+    "experience": true
+  },
+  {
+    "id": "marsa-matrouh-1",
+    "name": "Matrouh lagoon views",
+    "destinationId": "marsa-matrouh",
+    "coordinates": [
+      27.217,
+      31.333
+    ],
+    "source": "https://en.wikipedia.org/wiki/Marsa_Matruh",
+    "description": "The sheltered water in front of town changes from pale turquoise to deeper blue.",
+    "activity": "Watch the bands of blue change as the light moves across the lagoon.",
+    "duration": "1–2 hours",
+    "advice": "Check seasonal hours, admission and private beach rules before setting out.",
+    "photo": "visits/marsa-matrouh-1",
+    "caption": "Matrouh lagoon views",
+    "alt": "The sheltered waterfront at Marsa Matrouh",
+    "priceRuleId": null,
+    "area": true,
+    "specific": true
+  },
+  {
+    "id": "marsa-matrouh-idea-1",
+    "name": "Matrouh seafront picnic",
+    "destinationId": "marsa-matrouh",
+    "coordinates": [
+      27.217,
+      31.333
+    ],
+    "source": "https://en.wikipedia.org/wiki/Marsa_Matruh",
+    "description": "Pick up local olives for a picnic in an area where food is allowed.",
+    "activity": "Pick up local olives for a picnic in an area where food is allowed.",
+    "duration": "45–60 minutes",
+    "advice": "Check seasonal hours, admission and private beach rules before setting out.",
+    "photo": "visits/marsa-matrouh-1",
+    "caption": "Matrouh lagoon views",
+    "alt": "The sheltered waterfront at Marsa Matrouh",
+    "priceRuleId": null,
+    "area": true,
+    "experience": true,
+    "anchorId": "marsa-matrouh-1"
+  },
+  {
+    "id": "marsa-matrouh-2",
+    "name": "Rommel Cave Museum",
+    "destinationId": "marsa-matrouh",
+    "coordinates": [
+      27.248434,
+      31.365619
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Marsa_Matruh",
+    "description": "A wartime museum in a coastal cave across the bay from the town centre.",
+    "activity": "Ask about the cave’s wartime history and confirm whether the museum is receiving visitors.",
+    "duration": "1–2 hours",
+    "advice": "Check seasonal hours, admission and private beach rules before setting out.",
+    "photo": "visits/marsa-matrouh-2",
+    "caption": "Rommel Cave Museum",
+    "alt": "Relief carving at the Rommel Cave entrance",
+    "priceRuleId": null,
+    "specific": true
+  },
+  {
+    "id": "marsa-matrouh-idea-2",
+    "name": "Coastal history discussion",
+    "destinationId": "marsa-matrouh",
+    "coordinates": [
+      27.248434,
+      31.365619
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Marsa_Matruh",
+    "description": "Ask a historian how Matrouh’s harbour shaped the wartime supply routes.",
+    "activity": "Ask a historian how Matrouh’s harbour shaped the wartime supply routes.",
+    "duration": "45–60 minutes",
+    "advice": "Check seasonal hours, admission and private beach rules before setting out.",
+    "photo": "visits/marsa-matrouh-2",
+    "caption": "Rommel Cave Museum",
+    "alt": "Relief carving at the Rommel Cave entrance",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "marsa-matrouh-2",
+    "area": true
+  },
+  {
+    "id": "el-alamein-1",
+    "name": "Commonwealth War Cemetery",
+    "destinationId": "el-alamein",
+    "coordinates": [
+      28.9467,
+      30.837222
+    ],
+    "source": "https://en.wikivoyage.org/wiki/El_Alamein",
+    "description": "A place of remembrance for Commonwealth troops who died in the region.",
+    "activity": "Read the names and regimental details in the memorial grounds in silence.",
+    "duration": "1–2 hours",
+    "advice": "Check seasonal hours, admission and private beach rules before setting out.",
+    "photo": "visits/el-alamein-1",
+    "caption": "Commonwealth War Cemetery",
+    "alt": "The central path through the Commonwealth cemetery",
+    "priceRuleId": "el-alamein-1",
+    "specific": true
+  },
+  {
+    "id": "el-alamein-idea-1",
+    "name": "Remembrance walk",
+    "destinationId": "el-alamein",
+    "coordinates": [
+      28.9467,
+      30.837222
+    ],
+    "source": "https://en.wikivoyage.org/wiki/El_Alamein",
+    "description": "Allow a quiet pause to reflect on the distances between the soldiers’ home countries.",
+    "activity": "Allow a quiet pause to reflect on the distances between the soldiers’ home countries.",
+    "duration": "45–60 minutes",
+    "advice": "Check seasonal hours, admission and private beach rules before setting out.",
+    "photo": "visits/el-alamein-1",
+    "caption": "Commonwealth War Cemetery",
+    "alt": "The central path through the Commonwealth cemetery",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "el-alamein-1",
+    "area": true
+  },
+  {
+    "id": "el-alamein-2",
+    "name": "El Alamein Military Museum",
+    "destinationId": "el-alamein",
+    "coordinates": [
+      28.943164,
+      30.841369
+    ],
+    "source": "https://en.wikivoyage.org/wiki/El_Alamein",
+    "description": "A collection documenting the North African campaigns of the Second World War.",
+    "activity": "Use the historical displays to place the battles in the wider geography of the coast.",
+    "duration": "1–2 hours",
+    "advice": "Check seasonal hours, admission and private beach rules before setting out.",
+    "photo": "visits/el-alamein-2",
+    "caption": "El Alamein Military Museum",
+    "alt": "Entrance to the military museum at El Alamein",
+    "priceRuleId": "el-alamein-2",
+    "specific": true
+  },
+  {
+    "id": "el-alamein-idea-2",
+    "name": "Oral history session",
+    "destinationId": "el-alamein",
+    "coordinates": [
+      28.95,
+      30.833
+    ],
+    "source": "https://en.wikipedia.org/wiki/El_Alamein",
+    "description": "Ask a guide how the war affected families on the coast.",
+    "activity": "Ask a guide how the war affected families on the coast.",
+    "duration": "45–60 minutes",
+    "advice": "Check seasonal hours, admission and private beach rules before setting out.",
+    "photo": "atlas/el-alamein",
+    "caption": "El Alamein · regional view",
+    "alt": "El Alamein · regional view",
+    "priceRuleId": null,
+    "experience": true,
+    "area": true
+  },
+  {
+    "id": "bahariya-1",
+    "name": "Bawiti",
+    "destinationId": "bahariya",
+    "coordinates": [
+      28.86936,
+      28.34827
+    ],
+    "source": "https://www.geonames.org/361394/",
+    "geoId": 361394,
+    "description": "The principal town of Bahariya stands among orchards and springs.",
+    "activity": "Explore the oasis town with a resident and ask about the local date harvest.",
+    "duration": "1–2 hours",
+    "advice": "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route.",
+    "photo": "visits/bahariya-1",
+    "caption": "Bawiti",
+    "alt": "Horse carts in Bawiti",
+    "priceRuleId": null,
+    "specific": true
+  },
+  {
+    "id": "bahariya-idea-1",
+    "name": "Bahariya date tasting",
+    "destinationId": "bahariya",
+    "coordinates": [
+      28.86936,
+      28.34827
+    ],
+    "source": "https://www.geonames.org/361394/",
+    "description": "Ask a grower about differences between dried and fresh dates.",
+    "activity": "Ask a grower about differences between dried and fresh dates.",
+    "duration": "45–60 minutes",
+    "advice": "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route.",
+    "photo": "visits/bahariya-1",
+    "caption": "Bawiti",
+    "alt": "Horse carts in Bawiti",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "bahariya-1",
+    "area": true,
+    "geoId": 361394
+  },
+  {
+    "id": "bahariya-2",
+    "name": "Ain el Siwi",
+    "destinationId": "bahariya",
+    "coordinates": [
+      28.87391,
+      28.40714
+    ],
+    "source": "https://www.geonames.org/347857/",
+    "geoId": 347857,
+    "description": "One of the springs northeast of Bawiti, marked here as a landscape feature.",
+    "activity": "Ask a guide how springs support cultivation and which farmland can be visited.",
+    "duration": "1–2 hours",
+    "advice": "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route.",
+    "photo": "visits/bahariya-2",
+    "caption": "Regional view · Bahariya Oasis",
+    "alt": "Mosque in Bawiti",
+    "priceRuleId": null
+  },
+  {
+    "id": "bahariya-idea-2",
+    "name": "Irrigation field notes",
+    "destinationId": "bahariya",
+    "coordinates": [
+      28.87391,
+      28.40714
+    ],
+    "source": "https://www.geonames.org/347857/",
+    "description": "Draw a simple diagram of an irrigation channel with a farmer’s permission.",
+    "activity": "Draw a simple diagram of an irrigation channel with a farmer’s permission.",
+    "duration": "45–60 minutes",
+    "advice": "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route.",
+    "photo": "atlas/bahariya",
+    "caption": "Bahariya Oasis · regional view",
+    "alt": "Bahariya Oasis · regional view",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "bahariya-2",
+    "area": true,
+    "geoId": 347857
+  },
+  {
+    "id": "farafra-1",
+    "name": "Badr Museum",
+    "destinationId": "farafra",
+    "coordinates": [
+      27.968354,
+      27.062154
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Farafra",
+    "description": "An artist’s courtyard brings together sculpture and the everyday life of the oasis.",
+    "activity": "Look for sculptures made from materials found in the desert around Farafra.",
+    "duration": "1–2 hours",
+    "advice": "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route.",
+    "photo": "visits/farafra-1",
+    "caption": "Badr Museum",
+    "alt": "Painted decoration at Badr’s house in Farafra",
+    "priceRuleId": "farafra-1",
+    "specific": true
+  },
+  {
+    "id": "farafra-idea-1",
+    "name": "Desert sculpture sketchbook",
+    "destinationId": "farafra",
+    "coordinates": [
+      27.968354,
+      27.062154
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Farafra",
+    "description": "Choose one sculpture and study its silhouette on paper where permitted.",
+    "activity": "Choose one sculpture and study its silhouette on paper where permitted.",
+    "duration": "45–60 minutes",
+    "advice": "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route.",
+    "photo": "visits/farafra-1",
+    "caption": "Badr Museum",
+    "alt": "Painted decoration at Badr’s house in Farafra",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "farafra-1",
+    "area": true
+  },
+  {
+    "id": "farafra-2",
+    "name": "Farafra old quarter",
+    "destinationId": "farafra",
+    "coordinates": [
+      27.968667,
+      27.0517
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Farafra",
+    "description": "The older settlement around El Qasr carries traces of earthen building traditions.",
+    "activity": "Notice how closely the earthen walls stand along the old lanes.",
+    "duration": "1–2 hours",
+    "advice": "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route.",
+    "photo": "visits/farafra-2",
+    "caption": "Regional view · Farafra",
+    "alt": "Palm gardens near Ain Gallaw in Farafra",
+    "priceRuleId": "farafra-2"
+  },
+  {
+    "id": "farafra-idea-2",
+    "name": "Earthen building traditions",
+    "destinationId": "farafra",
+    "coordinates": [
+      27.968667,
+      27.0517
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Farafra",
+    "description": "Ask a resident how older homes stay cool in summer.",
+    "activity": "Ask a resident how older homes stay cool in summer.",
+    "duration": "45–60 minutes",
+    "advice": "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route.",
+    "photo": "atlas/farafra",
+    "caption": "Farafra · regional view",
+    "alt": "Farafra · regional view",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "farafra-2",
+    "area": true
+  },
+  {
+    "id": "white-desert-1",
+    "name": "El Chiyam chalk formations",
+    "destinationId": "white-desert",
+    "coordinates": [
+      28.1721,
+      27.347367
+    ],
+    "source": "https://de.wikivoyage.org/wiki/Weiße_Wüste",
+    "description": "A group of tent-like forms in the chalk landscape of the national park.",
+    "activity": "Study the slender bases of the rock towers from a designated stop without touching them.",
+    "duration": "1–2 hours",
+    "advice": "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route.",
+    "photo": "visits/white-desert-1",
+    "caption": "Regional view · White Desert",
+    "alt": "White Desert formations near Farafra",
+    "priceRuleId": null,
+    "area": true
+  },
+  {
+    "id": "white-desert-idea-1",
+    "name": "White Desert photography",
+    "destinationId": "white-desert",
+    "coordinates": [
+      28.1721,
+      27.347367
+    ],
+    "source": "https://de.wikivoyage.org/wiki/Weiße_Wüste",
+    "description": "Frame a single chalk formation against clear sky from a permitted stop.",
+    "activity": "Frame a single chalk formation against clear sky from a permitted stop.",
+    "duration": "45–60 minutes",
+    "advice": "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route.",
+    "photo": "home/u24",
+    "caption": "White Desert · regional view",
+    "alt": "White Desert · regional view",
+    "priceRuleId": null,
+    "area": true,
+    "experience": true,
+    "anchorId": "white-desert-1"
+  },
+  {
+    "id": "white-desert-2",
+    "name": "Mushroom Rock shadows",
+    "destinationId": "white-desert",
+    "coordinates": [
+      28.171,
+      27.356067
+    ],
+    "source": "https://de.wikivoyage.org/wiki/Weiße_Wüste",
+    "description": "A broad chalk cap balances above a narrow base shaped by erosion.",
+    "activity": "At a guide-approved stop sketch how the shadows change across the white ground.",
+    "duration": "1–2 hours",
+    "advice": "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route.",
+    "photo": "visits/white-desert-2",
+    "caption": "Mushroom Rock shadows",
+    "alt": "The broad cap of Mushroom Rock at sunset",
+    "priceRuleId": null,
+    "area": true,
+    "specific": true
+  },
+  {
+    "id": "white-desert-idea-2",
+    "name": "Erosion field lesson",
+    "destinationId": "white-desert",
+    "coordinates": [
+      28.171,
+      27.356067
+    ],
+    "source": "https://de.wikivoyage.org/wiki/Weiße_Wüste",
+    "description": "Ask a naturalist why erosion narrows the base of some formations.",
+    "activity": "Ask a naturalist why erosion narrows the base of some formations.",
+    "duration": "45–60 minutes",
+    "advice": "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route.",
+    "photo": "visits/white-desert-2",
+    "caption": "Mushroom Rock shadows",
+    "alt": "The broad cap of Mushroom Rock at sunset",
+    "priceRuleId": null,
+    "area": true,
+    "experience": true,
+    "anchorId": "white-desert-2"
+  },
+  {
+    "id": "dakhla-1",
+    "name": "Mut",
+    "destinationId": "dakhla",
+    "coordinates": [
+      28.983333,
+      25.4875
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Dakhla_Oasis",
+    "description": "Dakhla’s main town is a hub for journeys between the oasis villages.",
+    "activity": "Start in the oasis capital and trace the transition from town streets to cultivated plots.",
+    "duration": "1–2 hours",
+    "advice": "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route.",
+    "photo": "visits/dakhla-1",
+    "caption": "Mut",
+    "alt": "Earthen houses of old Mut",
+    "priceRuleId": null,
+    "specific": true
+  },
+  {
+    "id": "dakhla-idea-1",
+    "name": "Mut market morning",
+    "destinationId": "dakhla",
+    "coordinates": [
+      28.983333,
+      25.4875
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Dakhla_Oasis",
+    "description": "Ask sellers which produce comes from the surrounding oasis farms.",
+    "activity": "Ask sellers which produce comes from the surrounding oasis farms.",
+    "duration": "45–60 minutes",
+    "advice": "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route.",
+    "photo": "visits/dakhla-1",
+    "caption": "Mut",
+    "alt": "Earthen houses of old Mut",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "dakhla-1",
+    "area": true
+  },
+  {
+    "id": "dakhla-2",
+    "name": "Ismant",
+    "destinationId": "dakhla",
+    "coordinates": [
+      29.0678,
+      25.5269
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Dakhla_Oasis",
+    "description": "A village east of Mut near the archaeological landscape of ancient Kellis.",
+    "activity": "Ask a guide about village life and the ancient settlements of the eastern oasis.",
+    "duration": "1–2 hours",
+    "advice": "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route.",
+    "photo": "visits/dakhla-2",
+    "caption": "Ismant",
+    "alt": "Sunlight on an alley in Ismant",
+    "priceRuleId": null,
+    "specific": true
+  },
+  {
+    "id": "dakhla-idea-2",
+    "name": "Palm canopy study",
+    "destinationId": "dakhla",
+    "coordinates": [
+      29.0678,
+      25.5269
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Dakhla_Oasis",
+    "description": "With a host, observe the plants growing in the shade of palms.",
+    "activity": "With a host, observe the plants growing in the shade of palms.",
+    "duration": "45–60 minutes",
+    "advice": "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route.",
+    "photo": "visits/dakhla-2",
+    "caption": "Ismant",
+    "alt": "Sunlight on an alley in Ismant",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "dakhla-2",
+    "area": true
+  },
+  {
+    "id": "kharga-1",
+    "name": "Temple of Hibis",
+    "destinationId": "kharga",
+    "coordinates": [
+      30.55611,
+      25.47694
+    ],
+    "source": "https://en.wikipedia.org/wiki/Temple_of_Hibis",
+    "description": "A sandstone sanctuary dedicated to Amun in the northern part of Kharga.",
+    "activity": "Look for the layers of decoration around the sanctuary of Amun.",
+    "duration": "1–2 hours",
+    "advice": "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route.",
+    "photo": "visits/kharga-1",
+    "caption": "Temple of Hibis",
+    "alt": "The stone gateways of Hibis",
+    "priceRuleId": "kharga-1",
+    "specific": true
+  },
+  {
+    "id": "kharga-idea-1",
+    "name": "Hibis relief reading",
+    "destinationId": "kharga",
+    "coordinates": [
+      30.55611,
+      25.47694
+    ],
+    "source": "https://en.wikipedia.org/wiki/Temple_of_Hibis",
+    "description": "Ask an Egyptologist to identify one ritual scene and its figures.",
+    "activity": "Ask an Egyptologist to identify one ritual scene and its figures.",
+    "duration": "45–60 minutes",
+    "advice": "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route.",
+    "photo": "visits/kharga-1",
+    "caption": "Temple of Hibis",
+    "alt": "The stone gateways of Hibis",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "kharga-1",
+    "area": true
+  },
+  {
+    "id": "kharga-2",
+    "name": "El Bagawat",
+    "destinationId": "kharga",
+    "coordinates": [
+      30.555,
+      25.486
+    ],
+    "source": "https://en.wikipedia.org/wiki/El_Bagawat",
+    "description": "An early Christian burial ground with rows of vaulted chapels.",
+    "activity": "Compare the domes of the mudbrick chapels from the marked visitor paths.",
+    "duration": "1–2 hours",
+    "advice": "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route.",
+    "photo": "field/kharga-2",
+    "caption": "El Bagawat",
+    "alt": "El Bagawat",
+    "priceRuleId": "kharga-2",
+    "specific": true
+  },
+  {
+    "id": "kharga-idea-2",
+    "name": "Desert masonry study",
+    "destinationId": "kharga",
+    "coordinates": [
+      30.555,
+      25.486
+    ],
+    "source": "https://en.wikipedia.org/wiki/El_Bagawat",
+    "description": "Observe how builders used brick to span openings without disturbing the structures.",
+    "activity": "Observe how builders used brick to span openings without disturbing the structures.",
+    "duration": "45–60 minutes",
+    "advice": "Arrange a licensed local guide and check current permits and road access. Never use these overview points as a desert route.",
+    "photo": "field/kharga-2",
+    "caption": "El Bagawat",
+    "alt": "El Bagawat",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "kharga-2",
+    "area": true
+  },
+  {
+    "id": "aswan-1",
+    "name": "Elephantine Island",
+    "destinationId": "aswan",
+    "coordinates": [
+      32.89,
+      24.09
+    ],
+    "source": "https://en.wikipedia.org/wiki/Elephantine",
+    "description": "An inhabited Nile island with archaeological remains near its southern end.",
+    "activity": "Look across the channels from the island and ask about its ancient river settlement.",
+    "duration": "1–2 hours",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "field/aswan-1",
+    "caption": "Elephantine Island",
+    "alt": "Elephantine Island",
+    "priceRuleId": "aswan-1",
+    "specific": true
+  },
+  {
+    "id": "aswan-idea-1",
+    "name": "Nubian hospitality",
+    "destinationId": "aswan",
+    "coordinates": [
+      32.89,
+      24.09
+    ],
+    "source": "https://en.wikipedia.org/wiki/Elephantine",
+    "description": "Arrange tea with a willing island host and ask about local vocabulary.",
+    "activity": "Arrange tea with a willing island host and ask about local vocabulary.",
+    "duration": "45–60 minutes",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "field/aswan-1",
+    "caption": "Elephantine Island",
+    "alt": "Elephantine Island",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "aswan-1",
+    "area": true
+  },
+  {
+    "id": "aswan-2",
+    "name": "Philae temples",
+    "destinationId": "aswan",
+    "coordinates": [
+      32.88944,
+      24.02083
+    ],
+    "source": "https://en.wikipedia.org/wiki/Philae",
+    "description": "The sanctuary of Isis was reassembled on Agilkia Island.",
+    "activity": "Plan the boat transfer separately and trace the courtyards dedicated to Isis.",
+    "duration": "1–2 hours",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "field/aswan-2",
+    "caption": "Philae temples",
+    "alt": "Philae temples",
+    "priceRuleId": "aswan-2",
+    "specific": true
+  },
+  {
+    "id": "aswan-idea-2",
+    "name": "Island rescue story",
+    "destinationId": "aswan",
+    "coordinates": [
+      32.88944,
+      24.02083
+    ],
+    "source": "https://en.wikipedia.org/wiki/Philae",
+    "description": "Ask how the temples were dismantled and rebuilt on Agilkia.",
+    "activity": "Ask how the temples were dismantled and rebuilt on Agilkia.",
+    "duration": "45–60 minutes",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "field/aswan-2",
+    "caption": "Philae temples",
+    "alt": "Philae temples",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "aswan-2",
+    "area": true
+  },
+  {
+    "id": "abu-simbel-1",
+    "name": "Great Temple of Ramesses II",
+    "destinationId": "abu-simbel",
+    "coordinates": [
+      31.625556,
+      22.336944
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Abu_Simbel",
+    "description": "Four colossal figures flank the rock-cut entrance above Lake Nasser.",
+    "activity": "Compare the four seated figures and the smaller carvings at their feet.",
+    "duration": "1–2 hours",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "visits/abu-simbel-1",
+    "caption": "Great Temple of Ramesses II",
+    "alt": "Colossi at the Great Temple of Abu Simbel",
+    "priceRuleId": "abu-simbel-1",
+    "specific": true
+  },
+  {
+    "id": "abu-simbel-idea-1",
+    "name": "Sun alignment discussion",
+    "destinationId": "abu-simbel",
+    "coordinates": [
+      31.625556,
+      22.336944
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Abu_Simbel",
+    "description": "Ask how light reaches the sanctuary at particular times of year.",
+    "activity": "Ask how light reaches the sanctuary at particular times of year.",
+    "duration": "45–60 minutes",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "visits/abu-simbel-idea-1",
+    "caption": "Carved baboons on the temple façade",
+    "alt": "Carved baboons on the temple façade",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "abu-simbel-1",
+    "area": true
+  },
+  {
+    "id": "abu-simbel-2",
+    "name": "Temple of Hathor and Nefertari",
+    "destinationId": "abu-simbel",
+    "coordinates": [
+      31.626824,
+      22.337594
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Abu_Simbel",
+    "description": "The smaller sanctuary at Abu Simbel honours Hathor and Queen Nefertari.",
+    "activity": "Notice the scale of Nefertari’s standing figures beside the king.",
+    "duration": "1–2 hours",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "visits/abu-simbel-2",
+    "caption": "Temple of Hathor and Nefertari",
+    "alt": "The smaller temple façade at Abu Simbel",
+    "priceRuleId": "abu-simbel-2",
+    "specific": true
+  },
+  {
+    "id": "abu-simbel-idea-2",
+    "name": "Royal portrait study",
+    "destinationId": "abu-simbel",
+    "coordinates": [
+      31.626824,
+      22.337594
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Abu_Simbel",
+    "description": "Compare crowns and symbols in the smaller temple with a guide.",
+    "activity": "Compare crowns and symbols in the smaller temple with a guide.",
+    "duration": "45–60 minutes",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "visits/abu-simbel-2",
+    "caption": "Temple of Hathor and Nefertari",
+    "alt": "The smaller temple façade at Abu Simbel",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "abu-simbel-2",
+    "area": true
+  },
+  {
+    "id": "qena-1",
+    "name": "Dendera temple complex",
+    "destinationId": "qena",
+    "coordinates": [
+      32.67028,
+      26.14167
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dendera_Temple_complex",
+    "description": "The temple of Hathor is the centrepiece of this sanctuary across the Nile from Qena.",
+    "activity": "Find the faces of Hathor on the column capitals and look up at the astronomical decoration.",
+    "duration": "1–2 hours",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "field/qena-1",
+    "caption": "Dendera temple complex",
+    "alt": "Dendera temple complex",
+    "priceRuleId": null,
+    "specific": true
+  },
+  {
+    "id": "qena-idea-1",
+    "name": "Dendera sky motifs",
+    "destinationId": "qena",
+    "coordinates": [
+      32.67028,
+      26.14167
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dendera_Temple_complex",
+    "description": "Pick out recurring stars and celestial symbols above the columns.",
+    "activity": "Pick out recurring stars and celestial symbols above the columns.",
+    "duration": "45–60 minutes",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "field/qena-1",
+    "caption": "Dendera temple complex",
+    "alt": "Dendera temple complex",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "qena-1",
+    "area": true
+  },
+  {
+    "id": "qena-2",
+    "name": "Qena river bend",
+    "destinationId": "qena",
+    "coordinates": [
+      32.72722,
+      26.17
+    ],
+    "source": "https://en.wikipedia.org/wiki/Qena",
+    "description": "The river turns westwards near Qena before resuming its northward journey.",
+    "activity": "Follow the river’s unusual change of direction on a map from the city waterfront.",
+    "duration": "1–2 hours",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "visits/qena-2",
+    "caption": "Qena river bend",
+    "alt": "Looking across the Nile from Qena Corniche",
+    "priceRuleId": null,
+    "area": true,
+    "specific": true
+  },
+  {
+    "id": "qena-idea-2",
+    "name": "Qena pottery traditions",
+    "destinationId": "qena",
+    "coordinates": [
+      32.72722,
+      26.17
+    ],
+    "source": "https://en.wikipedia.org/wiki/Qena",
+    "description": "Ask a local seller how porous clay water jars are made.",
+    "activity": "Ask a local seller how porous clay water jars are made.",
+    "duration": "45–60 minutes",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "atlas/qena",
+    "caption": "Qena · regional view",
+    "alt": "Qena · regional view",
+    "priceRuleId": null,
+    "area": true,
+    "experience": true
+  },
+  {
+    "id": "minya-1",
+    "name": "Minya Corniche",
+    "destinationId": "minya",
+    "coordinates": [
+      30.75756,
+      28.10191
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Minya",
+    "description": "A long riverside promenade along the western bank of the Nile.",
+    "activity": "Take an evening stroll and watch the colour leave the eastern cliffs.",
+    "duration": "1–2 hours",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "visits/minya-1",
+    "caption": "Minya Corniche",
+    "alt": "The tree-lined Minya Corniche",
+    "priceRuleId": null,
+    "specific": true
+  },
+  {
+    "id": "minya-idea-1",
+    "name": "East bank watercolour",
+    "destinationId": "minya",
+    "coordinates": [
+      30.75756,
+      28.10191
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Minya",
+    "description": "Try a quick watercolour of the reflected cliffs from the promenade.",
+    "activity": "Try a quick watercolour of the reflected cliffs from the promenade.",
+    "duration": "45–60 minutes",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "visits/minya-1",
+    "caption": "Minya Corniche",
+    "alt": "The tree-lined Minya Corniche",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "minya-1",
+    "area": true
+  },
+  {
+    "id": "minya-2",
+    "name": "Al Fouly Mosque",
+    "destinationId": "minya",
+    "coordinates": [
+      30.7618,
+      28.09608
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Minya",
+    "description": "A landmark mosque close to Minya’s riverside promenade.",
+    "activity": "Study the riverside skyline around the mosque, respecting worshippers’ privacy.",
+    "duration": "1–2 hours",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "visits/minya-2",
+    "caption": "Al Fouly Mosque",
+    "alt": "The dome and minaret of Al Fouly Mosque",
+    "priceRuleId": null,
+    "specific": true
+  },
+  {
+    "id": "minya-idea-2",
+    "name": "Minya street history",
+    "destinationId": "minya",
+    "coordinates": [
+      30.76046194,
+      28.08794833
+    ],
+    "source": "https://en.wikipedia.org/wiki/Minya,_Egypt",
+    "description": "Ask a guide about the names of the streets near the river.",
+    "activity": "Ask a guide about the names of the streets near the river.",
+    "duration": "45–60 minutes",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "atlas/minya",
+    "caption": "Minya · regional view",
+    "alt": "Minya · regional view",
+    "priceRuleId": null,
+    "experience": true,
+    "area": true
+  },
+  {
+    "id": "sohag-1",
+    "name": "White Monastery",
+    "destinationId": "sohag",
+    "coordinates": [
+      31.645694,
+      26.534761
+    ],
+    "source": "https://en.wikipedia.org/wiki/White_Monastery",
+    "description": "A monastic church with pale limestone walls in the desert margin west of Sohag.",
+    "activity": "Examine the large pale stone blocks around the church exterior.",
+    "duration": "1–2 hours",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "field/sohag-1",
+    "caption": "White Monastery",
+    "alt": "White Monastery",
+    "priceRuleId": "sohag-1",
+    "specific": true
+  },
+  {
+    "id": "sohag-idea-1",
+    "name": "Coptic architectural vocabulary",
+    "destinationId": "sohag",
+    "coordinates": [
+      31.645694,
+      26.534761
+    ],
+    "source": "https://en.wikipedia.org/wiki/White_Monastery",
+    "description": "Learn to identify the nave and sanctuary with a local specialist.",
+    "activity": "Learn to identify the nave and sanctuary with a local specialist.",
+    "duration": "45–60 minutes",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "field/sohag-1",
+    "caption": "White Monastery",
+    "alt": "White Monastery",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "sohag-1",
+    "area": true
+  },
+  {
+    "id": "sohag-2",
+    "name": "Red Monastery",
+    "destinationId": "sohag",
+    "coordinates": [
+      31.619686,
+      26.554931
+    ],
+    "source": "https://en.wikipedia.org/wiki/Red_Monastery",
+    "description": "A brick monastery known for painted interiors and richly coloured architectural details.",
+    "activity": "Ask which parts of the painted church interior are open to visitors.",
+    "duration": "1–2 hours",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "field/sohag-2",
+    "caption": "Red Monastery",
+    "alt": "Red Monastery",
+    "priceRuleId": "sohag-2",
+    "specific": true
+  },
+  {
+    "id": "sohag-idea-2",
+    "name": "Painted pattern study",
+    "destinationId": "sohag",
+    "coordinates": [
+      31.619686,
+      26.554931
+    ],
+    "source": "https://en.wikipedia.org/wiki/Red_Monastery",
+    "description": "Follow a repeated painted motif with your eyes without using flash.",
+    "activity": "Follow a repeated painted motif with your eyes without using flash.",
+    "duration": "45–60 minutes",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "field/sohag-2",
+    "caption": "Red Monastery",
+    "alt": "Red Monastery",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "sohag-2",
+    "area": true
+  },
+  {
+    "id": "assiut-1",
+    "name": "Alexan Pasha Palace",
+    "destinationId": "assiut",
+    "coordinates": [
+      31.192068,
+      27.189115
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Asyut",
+    "description": "An ornate mansion near the Nile in the eastern part of Assiut.",
+    "activity": "Study the palace façade from a public street and check whether interior access is available.",
+    "duration": "1–2 hours",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "visits/assiut-1",
+    "caption": "Alexan Pasha Palace",
+    "alt": "The entrance to Alexan Pasha Palace",
+    "priceRuleId": null,
+    "specific": true
+  },
+  {
+    "id": "assiut-idea-1",
+    "name": "Assiut textile stories",
+    "destinationId": "assiut",
+    "coordinates": [
+      31.167,
+      27.183
+    ],
+    "source": "https://en.wikipedia.org/wiki/Asyut",
+    "description": "Ask a local craft seller about the metal thread used in telli fabrics.",
+    "activity": "Ask a local craft seller about the metal thread used in telli fabrics.",
+    "duration": "45–60 minutes",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "atlas/assiut",
+    "caption": "Assiut · regional view",
+    "alt": "Assiut · regional view",
+    "priceRuleId": null,
+    "experience": true,
+    "area": true
+  },
+  {
+    "id": "assiut-2",
+    "name": "Al Wasta Island views",
+    "destinationId": "assiut",
+    "coordinates": [
+      31.23187,
+      27.16912
+    ],
+    "source": "https://www.geonames.org/346312/",
+    "geoId": 346312,
+    "description": "An island in the river east of the city. The point marks the island rather than a landing.",
+    "activity": "Look towards the island from the mainland and compare the two riverbanks.",
+    "duration": "1–2 hours",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "visits/assiut-2",
+    "caption": "Regional view · Assiut",
+    "alt": "A market lane in Assiut",
+    "priceRuleId": null
+  },
+  {
+    "id": "assiut-idea-2",
+    "name": "Nile island birdwatch",
+    "destinationId": "assiut",
+    "coordinates": [
+      31.23187,
+      27.16912
+    ],
+    "source": "https://www.geonames.org/346312/",
+    "description": "Bring binoculars to a permitted riverside stop to look for wading birds.",
+    "activity": "Bring binoculars to a permitted riverside stop to look for wading birds.",
+    "duration": "45–60 minutes",
+    "advice": "Check visiting hours and ticket coverage. Arrange any boat or road transfers separately.",
+    "photo": "atlas/assiut",
+    "caption": "Assiut · regional view",
+    "alt": "Assiut · regional view",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "assiut-2",
+    "area": true,
+    "geoId": 346312
+  },
+  {
+    "id": "cairo-1",
+    "name": "Khan el-Khalili",
+    "destinationId": "cairo-city",
+    "coordinates": [
+      31.26222,
+      30.0475
+    ],
+    "source": "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+    "description": "A network of market lanes in the historic commercial heart of Cairo.",
+    "activity": "Ask a craft seller about the difference between pierced and engraved metalwork.",
+    "duration": "1–2 hours",
+    "advice": "Check current entry rules and separate tickets. Allow time for traffic between stops.",
+    "photo": "home/u49",
+    "caption": "Khan el-Khalili",
+    "alt": "Khan el-Khalili",
+    "priceRuleId": "cairo-1",
+    "specific": true
+  },
+  {
+    "id": "cairo-idea-1",
+    "name": "Market tea pause",
+    "destinationId": "cairo-city",
+    "coordinates": [
+      31.26222,
+      30.0475
+    ],
+    "source": "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+    "description": "Stop at a café and listen to the changing sounds of the lanes.",
+    "activity": "Stop at a café and listen to the changing sounds of the lanes.",
+    "duration": "45–60 minutes",
+    "advice": "Check current entry rules and separate tickets. Allow time for traffic between stops.",
+    "photo": "home/u49",
+    "caption": "Khan el-Khalili",
+    "alt": "Khan el-Khalili",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "cairo-1",
+    "area": true
+  },
+  {
+    "id": "cairo-2",
+    "name": "Mosque of Ibn Tulun",
+    "destinationId": "cairo-city",
+    "coordinates": [
+      31.24944,
+      30.02889
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+    "description": "A wide courtyard and arcades define this ninth-century mosque.",
+    "activity": "Follow the repeated arches around the courtyard outside prayer times.",
+    "duration": "1–2 hours",
+    "advice": "Check current entry rules and separate tickets. Allow time for traffic between stops.",
+    "photo": "field/cairo-2",
+    "caption": "Mosque of Ibn Tulun",
+    "alt": "Mosque of Ibn Tulun",
+    "priceRuleId": "cairo-2",
+    "specific": true
+  },
+  {
+    "id": "cairo-idea-2",
+    "name": "Geometric sketchbook",
+    "destinationId": "cairo-city",
+    "coordinates": [
+      31.24944,
+      30.02889
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+    "description": "Sketch a detail from the stucco decoration with permission.",
+    "activity": "Sketch a detail from the stucco decoration with permission.",
+    "duration": "45–60 minutes",
+    "advice": "Check current entry rules and separate tickets. Allow time for traffic between stops.",
+    "photo": "field/cairo-2",
+    "caption": "Mosque of Ibn Tulun",
+    "alt": "Mosque of Ibn Tulun",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "cairo-2",
+    "area": true
+  },
+  {
+    "id": "giza-1",
+    "name": "Great Pyramid of Khufu",
+    "destinationId": "giza",
+    "coordinates": [
+      31.13417,
+      29.97917
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+    "description": "The largest of the three principal pyramids on the Giza plateau.",
+    "activity": "Compare the size of the lower stone courses from the permitted viewing area.",
+    "duration": "1–2 hours",
+    "advice": "Check current entry rules and separate tickets. Allow time for traffic between stops.",
+    "photo": "field/giza-1",
+    "caption": "Great Pyramid of Khufu",
+    "alt": "Great Pyramid of Khufu",
+    "priceRuleId": "giza-1",
+    "specific": true
+  },
+  {
+    "id": "giza-idea-1",
+    "name": "Plateau geology",
+    "destinationId": "giza",
+    "coordinates": [
+      31.13417,
+      29.97917
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+    "description": "Ask about the different origins of the building and casing stones.",
+    "activity": "Ask about the different origins of the building and casing stones.",
+    "duration": "45–60 minutes",
+    "advice": "Check current entry rules and separate tickets. Allow time for traffic between stops.",
+    "photo": "field/giza-1",
+    "caption": "Great Pyramid of Khufu",
+    "alt": "Great Pyramid of Khufu",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "giza-1",
+    "area": true
+  },
+  {
+    "id": "giza-2",
+    "name": "Great Sphinx",
+    "destinationId": "giza",
+    "coordinates": [
+      31.13758,
+      29.97526
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+    "description": "A monumental limestone figure beside the valley temples of the plateau.",
+    "activity": "Trace the transition from the limestone bedrock to the carved lion’s body.",
+    "duration": "1–2 hours",
+    "advice": "Check current entry rules and separate tickets. Allow time for traffic between stops.",
+    "photo": "atlas/giza",
+    "caption": "Great Sphinx",
+    "alt": "Great Sphinx",
+    "priceRuleId": "giza-2",
+    "specific": true
+  },
+  {
+    "id": "giza-idea-2",
+    "name": "Sphinx conservation",
+    "destinationId": "giza",
+    "coordinates": [
+      31.13758,
+      29.97526
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+    "description": "Discuss the effects of wind and past restoration on the monument.",
+    "activity": "Discuss the effects of wind and past restoration on the monument.",
+    "duration": "45–60 minutes",
+    "advice": "Check current entry rules and separate tickets. Allow time for traffic between stops.",
+    "photo": "atlas/giza",
+    "caption": "Great Sphinx",
+    "alt": "Great Sphinx",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "giza-2",
+    "area": true
+  },
+  {
+    "id": "saqqara-1",
+    "name": "Step Pyramid of Djoser",
+    "destinationId": "saqqara",
+    "coordinates": [
+      31.2167,
+      29.8711
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser",
+    "description": "A stepped stone monument within a vast ceremonial enclosure.",
+    "activity": "Count the stepped levels and compare their silhouette with the enclosure walls.",
+    "duration": "1–2 hours",
+    "advice": "Check current entry rules and separate tickets. Allow time for traffic between stops.",
+    "photo": "atlas/saqqara",
+    "caption": "Step Pyramid of Djoser",
+    "alt": "Step Pyramid of Djoser",
+    "priceRuleId": "saqqara-1",
+    "specific": true
+  },
+  {
+    "id": "saqqara-idea-1",
+    "name": "Djoser courtyard study",
+    "destinationId": "saqqara",
+    "coordinates": [
+      31.2167,
+      29.8711
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser",
+    "description": "Ask how the festival courts were used in the royal complex.",
+    "activity": "Ask how the festival courts were used in the royal complex.",
+    "duration": "45–60 minutes",
+    "advice": "Check current entry rules and separate tickets. Allow time for traffic between stops.",
+    "photo": "atlas/saqqara",
+    "caption": "Step Pyramid of Djoser",
+    "alt": "Step Pyramid of Djoser",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "saqqara-1",
+    "area": true
+  },
+  {
+    "id": "saqqara-2",
+    "name": "Pyramid of Unas",
+    "destinationId": "saqqara",
+    "coordinates": [
+      31.21472,
+      29.86833
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pyramid_of_Unas",
+    "description": "A pyramid known for the early religious texts inscribed inside its chambers.",
+    "activity": "Ask about the Pyramid Texts and confirm whether the chambers are open.",
+    "duration": "1–2 hours",
+    "advice": "Check current entry rules and separate tickets. Allow time for traffic between stops.",
+    "photo": "field/saqqara-2",
+    "caption": "Pyramid of Unas",
+    "alt": "Pyramid of Unas",
+    "priceRuleId": "saqqara-2",
+    "specific": true
+  },
+  {
+    "id": "saqqara-idea-2",
+    "name": "Unas inscription reading",
+    "destinationId": "saqqara",
+    "coordinates": [
+      31.21472,
+      29.86833
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pyramid_of_Unas",
+    "description": "Ask a guide to explain a short passage using a reproduction.",
+    "activity": "Ask a guide to explain a short passage using a reproduction.",
+    "duration": "45–60 minutes",
+    "advice": "Check current entry rules and separate tickets. Allow time for traffic between stops.",
+    "photo": "field/saqqara-2",
+    "caption": "Pyramid of Unas",
+    "alt": "Pyramid of Unas",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "saqqara-2",
+    "area": true
+  },
+  {
+    "id": "dahshur-1",
+    "name": "Bent Pyramid",
+    "destinationId": "dahshur",
+    "coordinates": [
+      31.20917,
+      29.79028
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bent_Pyramid",
+    "description": "The upper faces rise at a gentler angle than the lower sections.",
+    "activity": "Find the point where the angle changes and look for surviving casing stones.",
+    "duration": "1–2 hours",
+    "advice": "Check current entry rules and separate tickets. Allow time for traffic between stops.",
+    "photo": "visits/dahshur-1",
+    "caption": "Bent Pyramid",
+    "alt": "Change of slope on the Bent Pyramid",
+    "priceRuleId": "dahshur-1",
+    "specific": true
+  },
+  {
+    "id": "dahshur-idea-1",
+    "name": "Angles of Sneferu",
+    "destinationId": "dahshur",
+    "coordinates": [
+      31.20917,
+      29.79028
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bent_Pyramid",
+    "description": "Draw the profile of the Bent Pyramid from a designated viewpoint.",
+    "activity": "Draw the profile of the Bent Pyramid from a designated viewpoint.",
+    "duration": "45–60 minutes",
+    "advice": "Check current entry rules and separate tickets. Allow time for traffic between stops.",
+    "photo": "visits/dahshur-1",
+    "caption": "Bent Pyramid",
+    "alt": "Change of slope on the Bent Pyramid",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "dahshur-1",
+    "area": true
+  },
+  {
+    "id": "dahshur-2",
+    "name": "Red Pyramid",
+    "destinationId": "dahshur",
+    "coordinates": [
+      31.20583,
+      29.80833
+    ],
+    "source": "https://en.wikipedia.org/wiki/Red_Pyramid",
+    "description": "A broad triangular profile built of reddish limestone north of the Bent Pyramid.",
+    "activity": "Compare the continuous slope and the reddish stone with the neighbouring Bent Pyramid.",
+    "duration": "1–2 hours",
+    "advice": "Check current entry rules and separate tickets. Allow time for traffic between stops.",
+    "photo": "field/dahshur-2",
+    "caption": "Red Pyramid",
+    "alt": "Red Pyramid",
+    "priceRuleId": "dahshur-2",
+    "specific": true
+  },
+  {
+    "id": "dahshur-idea-2",
+    "name": "Stone and light",
+    "destinationId": "dahshur",
+    "coordinates": [
+      31.20583,
+      29.80833
+    ],
+    "source": "https://en.wikipedia.org/wiki/Red_Pyramid",
+    "description": "Watch the colour of the exposed blocks change in angled light.",
+    "activity": "Watch the colour of the exposed blocks change in angled light.",
+    "duration": "45–60 minutes",
+    "advice": "Check current entry rules and separate tickets. Allow time for traffic between stops.",
+    "photo": "field/dahshur-2",
+    "caption": "Red Pyramid",
+    "alt": "Red Pyramid",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "dahshur-2",
+    "area": true
+  },
+  {
+    "id": "tunis-village-1",
+    "name": "Tunis pottery studios",
+    "destinationId": "tunis-village",
+    "coordinates": [
+      30.49194,
+      29.39722
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tunis,_Faiyum_Governorate",
+    "description": "Small studios across the village make and decorate ceramics by hand.",
+    "activity": "Ask a potter about the glazes on display and arrange a lesson directly with a participating studio.",
+    "duration": "1–2 hours",
+    "advice": "Confirm studio visits or reserve permits ahead. Follow local guides and keep to designated areas.",
+    "photo": "visits/tunis-village-1",
+    "caption": "Tunis pottery studios",
+    "alt": "Shaping clay at the wheel in Tunis Village",
+    "priceRuleId": null,
+    "area": true,
+    "specific": true
+  },
+  {
+    "id": "tunis-village-idea-1",
+    "name": "Clay workshop",
+    "destinationId": "tunis-village",
+    "coordinates": [
+      30.49194,
+      29.39722
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tunis,_Faiyum_Governorate",
+    "description": "Arrange a hands-on clay session and ask about firing and collection times.",
+    "activity": "Arrange a hands-on clay session and ask about firing and collection times.",
+    "duration": "45–60 minutes",
+    "advice": "Confirm studio visits or reserve permits ahead. Follow local guides and keep to designated areas.",
+    "photo": "visits/tunis-village-idea-1",
+    "caption": "Hands shaping pottery in Tunis Village",
+    "alt": "Hands shaping pottery in Tunis Village",
+    "priceRuleId": null,
+    "area": true,
+    "experience": true,
+    "anchorId": "tunis-village-1"
+  },
+  {
+    "id": "tunis-village-2",
+    "name": "Caricature Museum",
+    "destinationId": "tunis-village",
+    "coordinates": [
+      30.48917,
+      29.39889
+    ],
+    "source": "https://de.wikivoyage.org/wiki/Tūnis_(Faiyūm)",
+    "description": "A collection of satirical drawing at the Fayoum Art Center.",
+    "activity": "Look at the way a few lines capture a public figure or a familiar scene from everyday life.",
+    "duration": "1–2 hours",
+    "advice": "Confirm studio visits or reserve permits ahead. Follow local guides and keep to designated areas.",
+    "photo": "visits/tunis-village-2",
+    "caption": "Regional view · Tunis Village",
+    "alt": "Pottery workshop entrance in Tunis Village",
+    "priceRuleId": null
+  },
+  {
+    "id": "tunis-village-idea-2",
+    "name": "Visual storytelling",
+    "destinationId": "tunis-village",
+    "coordinates": [
+      30.48917,
+      29.39889
+    ],
+    "source": "https://de.wikivoyage.org/wiki/Tūnis_(Faiyūm)",
+    "description": "Try drawing an everyday village scene in a few expressive strokes.",
+    "activity": "Try drawing an everyday village scene in a few expressive strokes.",
+    "duration": "45–60 minutes",
+    "advice": "Confirm studio visits or reserve permits ahead. Follow local guides and keep to designated areas.",
+    "photo": "visits/tunis-village-idea-2",
+    "caption": "Painted walls and traffic in Tunis Village",
+    "alt": "Painted walls and traffic in Tunis Village",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "tunis-village-2",
+    "area": true
+  },
+  {
+    "id": "wadi-el-rayan-1",
+    "name": "Wadi El Rayan waterfalls",
+    "destinationId": "wadi-el-rayan",
+    "coordinates": [
+      30.422416,
+      29.214925
+    ],
+    "source": "https://de.wikivoyage.org/wiki/Wādī_er-Raiyān",
+    "description": "Water passes over a rocky ledge on its way from the upper lake to the lower one.",
+    "activity": "Listen to water flowing between the lakes from the designated viewing area.",
+    "duration": "1–2 hours",
+    "advice": "Confirm studio visits or reserve permits ahead. Follow local guides and keep to designated areas.",
+    "photo": "visits/wadi-el-rayan-1",
+    "caption": "Wadi El Rayan waterfalls",
+    "alt": "Water pouring over the falls at Wadi El Rayan",
+    "priceRuleId": "wadi-el-rayan-1",
+    "specific": true
+  },
+  {
+    "id": "wadi-el-rayan-idea-1",
+    "name": "Lake birdwatch",
+    "destinationId": "wadi-el-rayan",
+    "coordinates": [
+      30.422416,
+      29.214925
+    ],
+    "source": "https://de.wikivoyage.org/wiki/Wādī_er-Raiyān",
+    "description": "Bring binoculars and observe from designated areas away from nesting sites.",
+    "activity": "Bring binoculars and observe from designated areas away from nesting sites.",
+    "duration": "45–60 minutes",
+    "advice": "Confirm studio visits or reserve permits ahead. Follow local guides and keep to designated areas.",
+    "photo": "visits/wadi-el-rayan-idea-1",
+    "caption": "Boats on the southern lake at Wadi El Rayan",
+    "alt": "Boats on the southern lake at Wadi El Rayan",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "wadi-el-rayan-1",
+    "area": true
+  },
+  {
+    "id": "wadi-el-rayan-2",
+    "name": "Jabal El Medawara",
+    "destinationId": "wadi-el-rayan",
+    "coordinates": [
+      30.360827,
+      29.188834
+    ],
+    "source": "https://de.wikivoyage.org/wiki/Wādī_er-Raiyān",
+    "description": "A rounded hill rising above the lakes of the protected area.",
+    "activity": "Ask a reserve guide to point out the rounded layers of the hill above the lake.",
+    "duration": "1–2 hours",
+    "advice": "Confirm studio visits or reserve permits ahead. Follow local guides and keep to designated areas.",
+    "photo": "visits/wadi-el-rayan-2",
+    "caption": "Jabal El Medawara",
+    "alt": "Jabal El Medawara against the lakes of Wadi El Rayan",
+    "priceRuleId": "wadi-el-rayan-2",
+    "specific": true
+  },
+  {
+    "id": "wadi-el-rayan-idea-2",
+    "name": "Fayoum landscape sketch",
+    "destinationId": "wadi-el-rayan",
+    "coordinates": [
+      30.360827,
+      29.188834
+    ],
+    "source": "https://de.wikivoyage.org/wiki/Wādī_er-Raiyān",
+    "description": "Use the lake horizon as a reference for the stepped profile of the hill.",
+    "activity": "Use the lake horizon as a reference for the stepped profile of the hill.",
+    "duration": "45–60 minutes",
+    "advice": "Confirm studio visits or reserve permits ahead. Follow local guides and keep to designated areas.",
+    "photo": "visits/wadi-el-rayan-2",
+    "caption": "Jabal El Medawara",
+    "alt": "Jabal El Medawara against the lakes of Wadi El Rayan",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "wadi-el-rayan-2",
+    "area": true
+  },
+  {
+    "id": "wadi-el-hitan-1",
+    "name": "Fossil whale trail",
+    "destinationId": "wadi-el-hitan",
+    "coordinates": [
+      30.04389,
+      29.27083
+    ],
+    "source": "https://www.geonames.org/6942139/",
+    "description": "Ancient whale skeletons lie exposed along the protected valley’s visitor circuit.",
+    "activity": "Follow the designated path and look for the relationship between vertebrae and flippers in the exposed skeletons.",
+    "duration": "1–2 hours",
+    "advice": "Confirm guided access with the reserve. Stay on marked paths and leave fossils untouched.",
+    "photo": "atlas/wadi-el-hitan",
+    "caption": "Fossil whale trail",
+    "alt": "Fossil whale trail",
+    "priceRuleId": "wadi-el-hitan-1",
+    "area": true,
+    "geoId": 6942139,
+    "specific": true
+  },
+  {
+    "id": "wadi-el-hitan-idea-1",
+    "name": "Whale evolution discussion",
+    "destinationId": "wadi-el-hitan",
+    "coordinates": [
+      30.04389,
+      29.27083
+    ],
+    "source": "https://www.geonames.org/6942139/",
+    "description": "Ask an interpreter why the hind limbs of ancient whales matter.",
+    "activity": "Ask an interpreter why the hind limbs of ancient whales matter.",
+    "duration": "45–60 minutes",
+    "advice": "Confirm guided access with the reserve. Stay on marked paths and leave fossils untouched.",
+    "photo": "atlas/wadi-el-hitan",
+    "caption": "Fossil whale trail",
+    "alt": "Fossil whale trail",
+    "priceRuleId": null,
+    "area": true,
+    "experience": true,
+    "anchorId": "wadi-el-hitan-1",
+    "geoId": 6942139
+  },
+  {
+    "id": "wadi-el-hitan-2",
+    "name": "Ancient sea interpretation",
+    "destinationId": "wadi-el-hitan",
+    "coordinates": [
+      30.02303,
+      29.26406
+    ],
+    "source": "https://www.openstreetmap.org/node/927749497",
+    "description": "Interpretive displays connect the rock layers to a vanished marine environment.",
+    "activity": "Use the site interpretation panels to identify evidence of a shoreline in today’s desert.",
+    "duration": "1–2 hours",
+    "advice": "Confirm guided access with the reserve. Stay on marked paths and leave fossils untouched.",
+    "photo": "visits/wadi-el-hitan-2",
+    "caption": "Regional view · Wadi El Hitan",
+    "alt": "Fossil remains at Wadi El Hitan",
+    "priceRuleId": null,
+    "area": true
+  },
+  {
+    "id": "wadi-el-hitan-idea-2",
+    "name": "Fossil field notebook",
+    "destinationId": "wadi-el-hitan",
+    "coordinates": [
+      30.02303,
+      29.26406
+    ],
+    "source": "https://www.openstreetmap.org/node/927749497",
+    "description": "Make a visual record of fossil shapes on paper, leaving all finds untouched.",
+    "activity": "Make a visual record of fossil shapes on paper, leaving all finds untouched.",
+    "duration": "45–60 minutes",
+    "advice": "Confirm guided access with the reserve. Stay on marked paths and leave fossils untouched.",
+    "photo": "atlas/wadi-el-hitan",
+    "caption": "Wadi El Hitan · regional view",
+    "alt": "Wadi El Hitan · regional view",
+    "priceRuleId": null,
+    "area": true,
+    "experience": true,
+    "anchorId": "wadi-el-hitan-2"
+  },
+  {
+    "id": "rosetta-1",
+    "name": "Amasyali House",
+    "destinationId": "rosetta",
+    "coordinates": [
+      30.42,
+      31.4024
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Rosetta",
+    "description": "An Ottoman-era merchant house with decorative woodwork and patterned brick.",
+    "activity": "Look for the wooden screens that filter daylight into the rooms.",
+    "duration": "1–2 hours",
+    "advice": "Confirm local access and ask before photographing people, workshops or places of worship.",
+    "photo": "visits/rosetta-1",
+    "caption": "Amasyali House",
+    "alt": "Brickwork and wooden screens at Amasyali House",
+    "priceRuleId": "rosetta-1",
+    "specific": true
+  },
+  {
+    "id": "rosetta-idea-1",
+    "name": "Rashid brick patterns",
+    "destinationId": "rosetta",
+    "coordinates": [
+      30.42,
+      31.4024
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Rosetta",
+    "description": "Sketch a repeating brick pattern from a historic façade.",
+    "activity": "Sketch a repeating brick pattern from a historic façade.",
+    "duration": "45–60 minutes",
+    "advice": "Confirm local access and ask before photographing people, workshops or places of worship.",
+    "photo": "visits/rosetta-idea-1",
+    "caption": "Brickwork at Amasyali House",
+    "alt": "Brickwork at Amasyali House",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "rosetta-1",
+    "area": true
+  },
+  {
+    "id": "rosetta-2",
+    "name": "Fort Julien",
+    "destinationId": "rosetta",
+    "coordinates": [
+      30.38944,
+      31.43972
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fort_Julien",
+    "description": "The riverside fort where the Rosetta Stone was found in 1799.",
+    "activity": "Learn about the discovery of the Rosetta Stone at this fort north of town.",
+    "duration": "1–2 hours",
+    "advice": "Confirm local access and ask before photographing people, workshops or places of worship.",
+    "photo": "field/rosetta-2",
+    "caption": "Fort Julien",
+    "alt": "Fort Julien",
+    "priceRuleId": "rosetta-2",
+    "specific": true
+  },
+  {
+    "id": "rosetta-idea-2",
+    "name": "Three scripts of Rosetta",
+    "destinationId": "rosetta",
+    "coordinates": [
+      30.38944,
+      31.43972
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fort_Julien",
+    "description": "Compare the scripts on a reproduction of the stone with a guide.",
+    "activity": "Compare the scripts on a reproduction of the stone with a guide.",
+    "duration": "45–60 minutes",
+    "advice": "Confirm local access and ask before photographing people, workshops or places of worship.",
+    "photo": "field/rosetta-2",
+    "caption": "Fort Julien",
+    "alt": "Fort Julien",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "rosetta-2",
+    "area": true
+  },
+  {
+    "id": "damietta-1",
+    "name": "Damietta furniture workshops",
+    "destinationId": "damietta",
+    "coordinates": [
+      31.82139,
+      31.41667
+    ],
+    "source": "https://en.wikipedia.org/wiki/Damietta",
+    "description": "Furniture making is an important part of the city’s craft economy.",
+    "activity": "Arrange a visit with a furniture maker to learn how joints and decorative details are finished.",
+    "duration": "1–2 hours",
+    "advice": "Confirm local access and ask before photographing people, workshops or places of worship.",
+    "photo": "visits/damietta-1",
+    "caption": "Damietta furniture workshops",
+    "alt": "A wood veneer workshop in Damietta",
+    "priceRuleId": null,
+    "area": true,
+    "specific": true
+  },
+  {
+    "id": "damietta-idea-1",
+    "name": "Damietta sweets",
+    "destinationId": "damietta",
+    "coordinates": [
+      31.82139,
+      31.41667
+    ],
+    "source": "https://en.wikipedia.org/wiki/Damietta",
+    "description": "Ask a confectioner about the layers of a local meshabbek.",
+    "activity": "Ask a confectioner about the layers of a local meshabbek.",
+    "duration": "45–60 minutes",
+    "advice": "Confirm local access and ask before photographing people, workshops or places of worship.",
+    "photo": "atlas/damietta",
+    "caption": "Damietta · regional view",
+    "alt": "Damietta · regional view",
+    "priceRuleId": null,
+    "area": true,
+    "experience": true
+  },
+  {
+    "id": "damietta-2",
+    "name": "Ras El Bar",
+    "destinationId": "damietta",
+    "coordinates": [
+      31.82556,
+      31.5125
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ras_El_Bar",
+    "description": "The Damietta branch meets the Mediterranean at the tip of this coastal town.",
+    "activity": "Watch the mouth of the Nile from a public promenade where the river reaches the sea.",
+    "duration": "1–2 hours",
+    "advice": "Confirm local access and ask before photographing people, workshops or places of worship.",
+    "photo": "field/damietta-2",
+    "caption": "Ras El Bar",
+    "alt": "Ras El Bar",
+    "priceRuleId": null,
+    "specific": true
+  },
+  {
+    "id": "damietta-idea-2",
+    "name": "Two waters walk",
+    "destinationId": "damietta",
+    "coordinates": [
+      31.82556,
+      31.5125
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ras_El_Bar",
+    "description": "Listen to the change from river sounds to surf on the public walk.",
+    "activity": "Listen to the change from river sounds to surf on the public walk.",
+    "duration": "45–60 minutes",
+    "advice": "Confirm local access and ask before photographing people, workshops or places of worship.",
+    "photo": "field/damietta-2",
+    "caption": "Ras El Bar",
+    "alt": "Ras El Bar",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "damietta-2",
+    "area": true
+  },
+  {
+    "id": "burullus-1",
+    "name": "Borg El Burullus",
+    "destinationId": "burullus",
+    "coordinates": [
+      30.9893,
+      31.582792
+    ],
+    "source": "https://de.wikivoyage.org/wiki/Burullus-See",
+    "description": "A fishing settlement on the narrow coastal strip north of the lake.",
+    "activity": "Ask about the local fishing tradition and look for the colours of the wooden boats.",
+    "duration": "1–2 hours",
+    "advice": "Confirm local access and ask before photographing people, workshops or places of worship.",
+    "photo": "visits/burullus-1",
+    "caption": "Borg El Burullus",
+    "alt": "People on the shore at Borg El Burullus",
+    "priceRuleId": null,
+    "specific": true
+  },
+  {
+    "id": "burullus-idea-1",
+    "name": "Boat painting stories",
+    "destinationId": "burullus",
+    "coordinates": [
+      30.9893,
+      31.582792
+    ],
+    "source": "https://de.wikivoyage.org/wiki/Burullus-See",
+    "description": "Ask a boat owner about the colours and names used on fishing boats.",
+    "activity": "Ask a boat owner about the colours and names used on fishing boats.",
+    "duration": "45–60 minutes",
+    "advice": "Confirm local access and ask before photographing people, workshops or places of worship.",
+    "photo": "visits/burullus-idea-1",
+    "caption": "Fishing boats on Lake Burullus",
+    "alt": "Fishing boats on Lake Burullus",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "burullus-1",
+    "area": true
+  },
+  {
+    "id": "burullus-2",
+    "name": "Burullus inlet",
+    "destinationId": "burullus",
+    "coordinates": [
+      30.971751,
+      31.580627
+    ],
+    "source": "https://de.wikivoyage.org/wiki/Burullus-See",
+    "description": "The opening through the sand barrier connects the lagoon to the Mediterranean.",
+    "activity": "From an authorised shore viewpoint, trace the channel between the lagoon and the open sea.",
+    "duration": "1–2 hours",
+    "advice": "Confirm local access and ask before photographing people, workshops or places of worship.",
+    "photo": "visits/burullus-2",
+    "caption": "Regional view · Burullus",
+    "alt": "A sail on Lake Burullus",
+    "priceRuleId": null
+  },
+  {
+    "id": "burullus-idea-2",
+    "name": "Lagoon birds",
+    "destinationId": "burullus",
+    "coordinates": [
+      30.971751,
+      31.580627
+    ],
+    "source": "https://de.wikivoyage.org/wiki/Burullus-See",
+    "description": "Watch waterbirds from a permitted mainland stop without approaching the reeds.",
+    "activity": "Watch waterbirds from a permitted mainland stop without approaching the reeds.",
+    "duration": "45–60 minutes",
+    "advice": "Confirm local access and ask before photographing people, workshops or places of worship.",
+    "photo": "atlas/burullus",
+    "caption": "Burullus · regional view",
+    "alt": "Burullus · regional view",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "burullus-2",
+    "area": true
+  },
+  {
+    "id": "port-said-1",
+    "name": "Port Said lighthouse",
+    "destinationId": "port-said",
+    "coordinates": [
+      32.31167,
+      31.26389
+    ],
+    "source": "https://en.wikipedia.org/wiki/Port_Said_Lighthouse",
+    "description": "A nineteenth-century lighthouse in the old port district.",
+    "activity": "Look up at the historic tower from a public street and consider its role in early canal navigation.",
+    "duration": "1–2 hours",
+    "advice": "Use public areas only. Confirm access and photography rules locally and avoid restricted port facilities.",
+    "photo": "visits/port-said-1",
+    "caption": "Port Said lighthouse",
+    "alt": "The lighthouse rising above Port Said",
+    "priceRuleId": null,
+    "specific": true
+  },
+  {
+    "id": "port-said-idea-1",
+    "name": "Canal city heritage",
+    "destinationId": "port-said",
+    "coordinates": [
+      32.31167,
+      31.26389
+    ],
+    "source": "https://en.wikipedia.org/wiki/Port_Said_Lighthouse",
+    "description": "Ask about the concrete construction of the historic lighthouse.",
+    "activity": "Ask about the concrete construction of the historic lighthouse.",
+    "duration": "45–60 minutes",
+    "advice": "Use public areas only. Confirm access and photography rules locally and avoid restricted port facilities.",
+    "photo": "visits/port-said-1",
+    "caption": "Port Said lighthouse",
+    "alt": "The lighthouse rising above Port Said",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "port-said-1",
+    "area": true
+  },
+  {
+    "id": "port-said-2",
+    "name": "Port Said balcony walk",
+    "destinationId": "port-said",
+    "coordinates": [
+      32.30611,
+      31.2625
+    ],
+    "source": "https://en.wikipedia.org/wiki/Port_Said",
+    "description": "Older residential blocks retain timber galleries overlooking the streets.",
+    "activity": "Follow the changes in timber detailing along the older residential streets.",
+    "duration": "1–2 hours",
+    "advice": "Use public areas only. Confirm access and photography rules locally and avoid restricted port facilities.",
+    "photo": "visits/port-said-2",
+    "caption": "Port Said balcony walk",
+    "alt": "Timber balconies and shutters in Port Said",
+    "priceRuleId": null,
+    "area": true,
+    "specific": true
+  },
+  {
+    "id": "port-said-idea-2",
+    "name": "Port Said music",
+    "destinationId": "port-said",
+    "coordinates": [
+      32.30611,
+      31.2625
+    ],
+    "source": "https://en.wikipedia.org/wiki/Port_Said",
+    "description": "Ask a local cultural centre about public performances of the simsimiyya.",
+    "activity": "Ask a local cultural centre about public performances of the simsimiyya.",
+    "duration": "45–60 minutes",
+    "advice": "Use public areas only. Confirm access and photography rules locally and avoid restricted port facilities.",
+    "photo": "atlas/port-said",
+    "caption": "Port Said · regional view",
+    "alt": "Port Said · regional view",
+    "priceRuleId": null,
+    "area": true,
+    "experience": true
+  },
+  {
+    "id": "ismailia-1",
+    "name": "Ismailia Archaeological Museum",
+    "destinationId": "ismailia",
+    "coordinates": [
+      32.283642,
+      30.592987
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Ismailia",
+    "description": "A regional collection brings together finds from several periods of Egyptian history.",
+    "activity": "Ask which objects in the collection were found in the canal region.",
+    "duration": "1–2 hours",
+    "advice": "Use public areas only. Confirm access and photography rules locally and avoid restricted port facilities.",
+    "photo": "field/ismailia-1",
+    "caption": "Ismailia Archaeological Museum",
+    "alt": "Ismailia Archaeological Museum",
+    "priceRuleId": "ismailia-1",
+    "specific": true
+  },
+  {
+    "id": "ismailia-idea-1",
+    "name": "Museum object journal",
+    "destinationId": "ismailia",
+    "coordinates": [
+      32.283642,
+      30.592987
+    ],
+    "source": "https://en.wikivoyage.org/wiki/Ismailia",
+    "description": "Choose one object and record its material and original use.",
+    "activity": "Choose one object and record its material and original use.",
+    "duration": "45–60 minutes",
+    "advice": "Use public areas only. Confirm access and photography rules locally and avoid restricted port facilities.",
+    "photo": "field/ismailia-1",
+    "caption": "Ismailia Archaeological Museum",
+    "alt": "Ismailia Archaeological Museum",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "ismailia-1",
+    "area": true
+  },
+  {
+    "id": "ismailia-2",
+    "name": "Lake Timsah",
+    "destinationId": "ismailia",
+    "coordinates": [
+      32.28333,
+      30.56667
+    ],
+    "source": "https://en.wikipedia.org/wiki/Lake_Timsah",
+    "description": "A lake on the Suez Canal along Ismailia’s southern edge.",
+    "activity": "Choose a public lakeside viewpoint to watch the changing light on the water.",
+    "duration": "1–2 hours",
+    "advice": "Use public areas only. Confirm access and photography rules locally and avoid restricted port facilities.",
+    "photo": "visits/ismailia-2",
+    "caption": "Lake Timsah",
+    "alt": "Historical aerial photograph of Lake Timsah",
+    "priceRuleId": "ismailia-2",
+    "specific": true
+  },
+  {
+    "id": "ismailia-idea-2",
+    "name": "Ismailia garden pause",
+    "destinationId": "ismailia",
+    "coordinates": [
+      32.267,
+      30.583
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ismailia",
+    "description": "Ask about open gardens near the lake for an afternoon in the shade.",
+    "activity": "Ask about open gardens near the lake for an afternoon in the shade.",
+    "duration": "45–60 minutes",
+    "advice": "Use public areas only. Confirm access and photography rules locally and avoid restricted port facilities.",
+    "photo": "atlas/ismailia",
+    "caption": "Ismailia · regional view",
+    "alt": "Ismailia · regional view",
+    "priceRuleId": null,
+    "experience": true,
+    "area": true
+  },
+  {
+    "id": "suez-city-1",
+    "name": "Suez Bay views",
+    "destinationId": "suez-city",
+    "coordinates": [
+      32.53528,
+      29.89861
+    ],
+    "source": "https://www.geonames.org/350468/",
+    "geoId": 350468,
+    "description": "The bay forms a wide natural approach to the southern end of the canal.",
+    "activity": "Identify the curve of the bay from an accessible stretch of public waterfront.",
+    "duration": "1–2 hours",
+    "advice": "Use public areas only. Confirm access and photography rules locally and avoid restricted port facilities.",
+    "photo": "visits/suez-city-1",
+    "caption": "Suez Bay views",
+    "alt": "The city of Suez and its bay from above",
+    "priceRuleId": null,
+    "specific": true
+  },
+  {
+    "id": "suez-city-idea-1",
+    "name": "Gulf geography",
+    "destinationId": "suez-city",
+    "coordinates": [
+      32.53528,
+      29.89861
+    ],
+    "source": "https://www.geonames.org/350468/",
+    "description": "Use a regional map to trace how the Gulf of Suez joins the Red Sea.",
+    "activity": "Use a regional map to trace how the Gulf of Suez joins the Red Sea.",
+    "duration": "45–60 minutes",
+    "advice": "Use public areas only. Confirm access and photography rules locally and avoid restricted port facilities.",
+    "photo": "visits/suez-city-1",
+    "caption": "Suez Bay views",
+    "alt": "The city of Suez and its bay from above",
+    "priceRuleId": null,
+    "experience": true,
+    "anchorId": "suez-city-1",
+    "area": true,
+    "geoId": 350468
+  },
+  {
+    "id": "suez-city-2",
+    "name": "Suez food traditions",
+    "destinationId": "suez-city",
+    "coordinates": [
+      32.55,
+      29.967
+    ],
+    "source": "https://en.wikipedia.org/wiki/Suez",
+    "description": "The city’s kitchens share a close relationship with the fisheries of the gulf.",
+    "activity": "Ask a local cook about the fish of the gulf and the seasonings used along the canal.",
+    "duration": "1–2 hours",
+    "advice": "Use public areas only. Confirm access and photography rules locally and avoid restricted port facilities.",
+    "photo": "visits/suez-city-2",
+    "caption": "Regional view · Suez",
+    "alt": "The Gulf of Suez from above",
+    "priceRuleId": null,
+    "area": true
+  },
+  {
+    "id": "suez-city-idea-2",
+    "name": "Suez table",
+    "destinationId": "suez-city",
+    "coordinates": [
+      32.55,
+      29.967
+    ],
+    "source": "https://en.wikipedia.org/wiki/Suez",
+    "description": "Ask about the accompaniments served with a local fish meal.",
+    "activity": "Ask about the accompaniments served with a local fish meal.",
+    "duration": "45–60 minutes",
+    "advice": "Use public areas only. Confirm access and photography rules locally and avoid restricted port facilities.",
+    "photo": "atlas/suez-city",
+    "caption": "Suez · regional view",
+    "alt": "Suez · regional view",
+    "priceRuleId": null,
+    "area": true,
+    "experience": true,
+    "anchorId": "suez-city-2"
+  },
+  {
+    "id": "ain-sokhna-1",
+    "name": "Gulf shoreline pause",
+    "destinationId": "ain-sokhna",
+    "coordinates": [
+      32.3167,
+      29.6
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ain_Sokhna",
+    "description": "A resort shoreline set between the escarpment and the Gulf of Suez.",
+    "activity": "Plan a quiet morning by the water with a beach operator who confirms day access.",
+    "duration": "1–2 hours",
+    "advice": "Use public areas only. Confirm access and photography rules locally and avoid restricted port facilities.",
+    "photo": "visits/ain-sokhna-1",
+    "caption": "Gulf shoreline pause",
+    "alt": "The coast at Ain Sokhna",
+    "priceRuleId": null,
+    "area": true,
+    "specific": true
+  },
+  {
+    "id": "ain-sokhna-idea-1",
+    "name": "Seaside reading",
+    "destinationId": "ain-sokhna",
+    "coordinates": [
+      32.3167,
+      29.6
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ain_Sokhna",
+    "description": "Set aside a shaded hour for a book at an accessible beach.",
+    "activity": "Set aside a shaded hour for a book at an accessible beach.",
+    "duration": "45–60 minutes",
+    "advice": "Use public areas only. Confirm access and photography rules locally and avoid restricted port facilities.",
+    "photo": "visits/ain-sokhna-1",
+    "caption": "Gulf shoreline pause",
+    "alt": "The coast at Ain Sokhna",
+    "priceRuleId": null,
+    "area": true,
+    "experience": true,
+    "anchorId": "ain-sokhna-1"
+  },
+  {
+    "id": "ain-sokhna-2",
+    "name": "Ain Sokhna spring area",
+    "destinationId": "ain-sokhna",
+    "coordinates": [
+      32.33333,
+      29.58778
+    ],
+    "source": "https://www.geonames.org/347784/",
+    "geoId": 347784,
+    "description": "A natural spring associated with the town’s name. No bathing access is assumed.",
+    "activity": "Ask a local guide about the hot spring behind the town’s name and whether the area is accessible.",
+    "duration": "1–2 hours",
+    "advice": "Use public areas only. Confirm access and photography rules locally and avoid restricted port facilities.",
+    "photo": "visits/ain-sokhna-2",
+    "caption": "Regional view · Ain Sokhna",
+    "alt": "The mountains and resort coast of Ain Sokhna",
+    "priceRuleId": null
+  },
+  {
+    "id": "ain-sokhna-idea-2",
+    "name": "Escarpment colours",
+    "destinationId": "ain-sokhna",
+    "coordinates": [
+      32.3167,
+      29.6
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ain_Sokhna",
+    "description": "From the resort area study the changing shadows along the mountain ridge.",
+    "activity": "From the resort area study the changing shadows along the mountain ridge.",
+    "duration": "45–60 minutes",
+    "advice": "Use public areas only. Confirm access and photography rules locally and avoid restricted port facilities.",
+    "photo": "atlas/ain-sokhna",
+    "caption": "Ain Sokhna · regional view",
+    "alt": "Ain Sokhna · regional view",
+    "priceRuleId": null,
+    "experience": true,
+    "area": true
+  }
+]

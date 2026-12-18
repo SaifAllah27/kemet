@@ -1,0 +1,209 @@
+[
+  {
+    "id": "dahab",
+    "slug": "reef-and-ridge",
+    "name": "Reef to ridge",
+    "nameAr": "بين البحر والجبل",
+    "description": "Read the blues along the shore north of Dahab, then trade the waterline for a guided morning among the rocks of Wadi Qnai.",
+    "descriptionAr": "تأمّل تدرّج الأزرق على الشاطئ شمال دهب، ثم اقضِ صباحًا بين صخور وادي قني برفقة دليل.",
+    "attractionIds": [
+      "blue-hole",
+      "wadi-qnai"
+    ],
+    "days": 2,
+    "stay": "comfort",
+    "transport": true,
+    "style": "Coast walkers and first-time visitors",
+    "image": "visits/journey-dahab"
+  },
+  {
+    "id": "siwa",
+    "slug": "oasis-light",
+    "name": "The last light of Siwa",
+    "nameAr": "آخر ضوء في سيوة",
+    "description": "Look out from Aghurmi over the palms. Save an evening for the changing light over Lake Siwa, with time in between to slow down.",
+    "descriptionAr": "انظر من أغورمي إلى بساتين النخيل، وخصّص أمسية لضوء الغروب المتبدّل على بحيرة سيوة. وبينهما، خذ وقتك.",
+    "attractionIds": [
+      "amun",
+      "lake-siwa"
+    ],
+    "days": 3,
+    "stay": "simple",
+    "transport": false,
+    "style": "Slow travel and sunset photography",
+    "image": "visits/journey-siwa"
+  },
+  {
+    "id": "luxor",
+    "slug": "the-processional-way",
+    "name": "In the steps of Opet",
+    "nameAr": "على خطى موكب الأوبت",
+    "description": "Give the morning to the columns of Karnak. After a long pause, pick up the story of the procession in the courts of Luxor Temple.",
+    "descriptionAr": "امنح أعمدة الكرنك صباحك. وبعد استراحة طويلة، تابع قصة الموكب في أفنية معبد الأقصر.",
+    "attractionIds": [
+      "karnak",
+      "luxor-temple"
+    ],
+    "days": 1,
+    "stay": "none",
+    "transport": true,
+    "style": "Ancient history and temple architecture",
+    "image": "luxor-960"
+  },
+  {
+    "slug": "sinai-shores",
+    "id": "sinai-shores",
+    "name": "Bays of Sinai",
+    "nameAr": "خلجان سيناء",
+    "description": "Start with the lights of Naama Bay and finish with a quiet afternoon on the Tarabin shore.",
+    "descriptionAr": "ابدأ بأضواء خليج نعمة واختتم رحلتك بعصر هادئ على ساحل الترابين.",
+    "days": 3,
+    "attractionIds": [
+      "sharm-el-sheikh-1",
+      "nuweiba-1"
+    ],
+    "stay": "simple",
+    "transport": true,
+    "style": "Unhurried beach days",
+    "image": "field/sharm-el-sheikh-1"
+  },
+  {
+    "slug": "lagoon-to-reef",
+    "id": "lagoon-to-reef",
+    "name": "Lagoon to reef",
+    "nameAr": "من البحيرة إلى الشعاب",
+    "description": "Pair the sheltered marina at El Gouna with a licensed island outing from Hurghada.",
+    "descriptionAr": "اجمع بين مرسى الجونة الهادئ ورحلة مع جهة مرخّصة من الغردقة إلى الجزر.",
+    "days": 3,
+    "attractionIds": [
+      "el-gouna-1",
+      "hurghada-1"
+    ],
+    "stay": "simple",
+    "transport": true,
+    "style": "Island scenery and marine life",
+    "image": "field/hurghada-1"
+  },
+  {
+    "slug": "alexandria-harbour",
+    "id": "alexandria-harbour",
+    "name": "On the Eastern Harbour",
+    "nameAr": "على الميناء الشرقي",
+    "description": "Read the scripts on the library walls before following the Corniche to Qaitbay.",
+    "descriptionAr": "اقرأ كتابات جدران المكتبة ثم اتبع الكورنيش إلى قلعة قايتباي.",
+    "days": 1,
+    "attractionIds": [
+      "alexandria-1",
+      "alexandria-2"
+    ],
+    "stay": "none",
+    "transport": true,
+    "style": "Architecture and city walks",
+    "image": "field/alexandria-1"
+  },
+  {
+    "slug": "oasis-art",
+    "id": "oasis-art",
+    "name": "The sculptor and the wind",
+    "nameAr": "النحّات والريح",
+    "description": "Discover Farafra through the hands of a local artist, then look for the work of wind in the White Desert with a guide.",
+    "descriptionAr": "اكتشف الفرافرة بعيون فنان محلي ثم شاهد مع دليل ما نحتته الريح في الصحراء البيضاء.",
+    "days": 3,
+    "attractionIds": [
+      "farafra-1",
+      "white-desert-1"
+    ],
+    "stay": "simple",
+    "transport": true,
+    "style": "Sculpture and desert geology",
+    "image": "atlas/farafra"
+  },
+  {
+    "slug": "nubian-temples",
+    "id": "nubian-temples",
+    "name": "Islands and colossi",
+    "nameAr": "جزر وتماثيل عملاقة",
+    "description": "Begin on the water at Philae. Give the temples of Abu Simbel a separate day south of Aswan.",
+    "descriptionAr": "ابدأ من مياه فيلة وخصّص يومًا مستقلًا لمعبدي أبو سمبل جنوب أسوان.",
+    "days": 3,
+    "attractionIds": [
+      "aswan-2",
+      "abu-simbel-1",
+      "abu-simbel-2"
+    ],
+    "stay": "simple",
+    "transport": true,
+    "style": "Nubian history and river travel",
+    "image": "field/aswan-2"
+  },
+  {
+    "slug": "pyramid-lines",
+    "id": "pyramid-lines",
+    "name": "A changing silhouette",
+    "nameAr": "أفق يتغيّر",
+    "description": "Compare the stepped profile at Saqqara with the experiments of Sneferu at Dahshur.",
+    "descriptionAr": "قارن درجات هرم سقارة بتجارب سنفرو المعمارية في دهشور.",
+    "days": 2,
+    "attractionIds": [
+      "saqqara-1",
+      "dahshur-1",
+      "dahshur-2"
+    ],
+    "stay": "simple",
+    "transport": true,
+    "style": "Archaeology and early engineering",
+    "image": "field/dahshur"
+  },
+  {
+    "slug": "fayoum-clay",
+    "id": "fayoum-clay",
+    "name": "Clay and ancient seas",
+    "nameAr": "الطين والبحار القديمة",
+    "description": "Meet a potter in Tunis by arrangement before a guided visit to the fossil valley.",
+    "descriptionAr": "نسّق لقاءً مع خزّاف في تونس قبل زيارة وادي الحيتان بصحبة دليل.",
+    "days": 2,
+    "attractionIds": [
+      "tunis-village-1",
+      "wadi-el-hitan-1"
+    ],
+    "stay": "simple",
+    "transport": true,
+    "style": "Craft and natural history",
+    "image": "visits/journey-fayoum-clay"
+  },
+  {
+    "slug": "delta-houses",
+    "id": "delta-houses",
+    "name": "Windows of Rashid",
+    "nameAr": "نوافذ رشيد",
+    "description": "Look through the timber screens of the old town and follow the river towards Fort Julien.",
+    "descriptionAr": "تأمّل مشربيات البلدة القديمة واتبع النهر نحو قلعة رشيد.",
+    "days": 1,
+    "attractionIds": [
+      "rosetta-1",
+      "rosetta-2"
+    ],
+    "stay": "none",
+    "transport": true,
+    "style": "Historic houses and design",
+    "image": "field/rosetta-2"
+  },
+  {
+    "slug": "canal-cities",
+    "id": "canal-cities",
+    "name": "Two canal cities",
+    "nameAr": "مدينتان على القناة",
+    "description": "Follow the architectural history of Port Said with a day among Ismailia’s antiquities and lake views.",
+    "descriptionAr": "بعد جولة في عمارة بورسعيد اقضِ يومًا بين آثار الإسماعيلية وإطلالات بحيرتها.",
+    "days": 2,
+    "attractionIds": [
+      "port-said-1",
+      "ismailia-1",
+      "ismailia-2"
+    ],
+    "stay": "simple",
+    "transport": true,
+    "style": "Maritime history and urban heritage",
+    "image": "field/ismailia-1"
+  }
+]

@@ -1,0 +1,42 @@
+@font-face{font-family:Naskh;src:url('/fonts/naskh.woff2');font-weight:400 700;font-display:swap}
+@font-face{font-family:Plex;src:url('/fonts/plex-400.woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Plex;src:url('/fonts/plex-500.woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Plex;src:url('/fonts/plex-600.woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Plex;src:url('/fonts/plex-700.woff2');font-weight:700;font-display:swap}
+.language {display:inline-flex;gap:.26rem;align-items:center;font:600 .74rem 'Manrope Variable',sans-serif;padding-inline:.18rem}
+.language [aria-current=true]{text-decoration:underline;text-underline-offset:.35em;font-weight:800}
+html[lang=ar] {--body:Plex,'Manrope Variable',sans-serif;--display:Naskh,serif}
+html[lang=ar] body *:not(.brand) {letter-spacing:normal!important}
+html[lang=ar] :is(h1,h2,h3,.hero-line,.scene-location strong,.row-text strong,.pin span,.feature h3,.small) {line-height:1.45!important;font-style:normal}
+html[lang=ar] em{font-style:normal}
+html[lang=ar] .brand {font-family:'Fraunces Variable',serif;margin-right:0;margin-inline-end:auto}
+html[lang=ar] .close{float:left}
+html[lang=ar] .action svg,html[lang=ar] .direction {scale:-1 1}
+html[lang=ar] :is(.place-row,.sight-button,.search-sight,.interests a,.tools input) {text-align:start}
+html[lang=ar] .place-row span,html[lang=ar] .interests a span:last-child {margin-left:0;margin-inline-start:auto}
+html[lang=ar] .place-row span {margin-right:0;margin-inline-start:0}
+html[lang=ar] .scene-location,html[lang=ar] .sheet-size {margin-right:0;margin-inline-end:auto}
+html[lang=ar] dialog.sight-dialog {margin-inline:0 auto}
+html[lang=ar] .guide .place-kicker::before,html[lang=ar] .place-link {margin-right:0;margin-inline-end:.85rem}
+html[lang=ar] .chapter-controls button {scale:-1 1}
+html[lang=ar] .arrival::before {background:linear-gradient(180deg,#0b1718ad,transparent 35%,transparent 65%,#081818c5),linear-gradient(270deg,#101817c9,#10181763 49%,transparent 90%)}
+html[lang=ar] .trip-intro::before {background:linear-gradient(270deg,#091d1bdd,#10171225)}
+html[lang=ar] .trip-intro>svg {right:auto;left:3%}
+html[lang=ar] .pin:not(.label,.country) span {font-size:1rem}
+html[lang=ar] .canvas,html[lang=ar] .local-canvas,html[lang=ar] .outline-map {direction:ltr}
+html[lang=ar] .pin span,html[lang=ar] .outline-map button {direction:rtl}
+html[lang=ar] .pin.country {font-size:1.6rem}
+html[lang=ar] .traces {transform:none}
+@media(width<58rem){.bar{gap:.35rem}.bar .language{font-size:.7rem;gap:.15rem}.bar .brand{font-size:1.15rem;letter-spacing:.08em}}
+@media(width<25rem){.bar{gap:0;justify-content:space-between}.bar .brand{font-size:.94rem;letter-spacing:.03em}.bar .trip{gap:.22rem;font-size:.78rem}.bar .trip span{width:1.25rem;line-height:1.25rem}.bar .language{font-size:.64rem}.bar .toggle{font-size:.78rem}}
+@media(width<44rem){html[lang=ar] .hero-copy h1{font-size:14vw}html[lang=ar] .chapter-meter{right:auto;left:0}html[lang=ar] .chapter-controls{gap:.6rem}}
+
+html[lang=ar] .hero-copy h1 .hero-line{line-height:1.14!important;padding-bottom:.18em;margin-bottom:-.15em}
+html[lang=ar] .journeys h1,html[lang=ar] .guide-cover h1{line-height:1.23!important}
+html[lang=ar] .sight-bar{gap:1rem}
+html[lang=ar] .trail:has(:only-child){float:left}
+html[lang=ar] .trail:has(:only-child) button::before{margin-right:0;margin-inline-end:.4rem}
+html[lang=ar] .sheet small{font-size:.78rem}
+html[lang=ar] .maplibregl-ctrl-scale{direction:ltr}
+@media(width>=60rem){html[lang=ar] .explorer:not(.listing) .credits{right:auto;left:50%;transform:translateX(-50%)}}
+@media(width<44rem){html[lang=ar] .hero-copy p{max-width:21ch}html[lang=ar] .hero-copy h1{font-size:13vw}}

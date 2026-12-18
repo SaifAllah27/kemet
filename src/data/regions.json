@@ -1,0 +1,38 @@
+[
+  {
+    "id": "sinai",
+    "name": "Sinai"
+  },
+  {
+    "id": "red-sea",
+    "name": "Red Sea & Eastern Desert"
+  },
+  {
+    "id": "mediterranean",
+    "name": "Mediterranean"
+  },
+  {
+    "id": "western-desert",
+    "name": "Western Desert"
+  },
+  {
+    "id": "nile",
+    "name": "Nile Valley & Upper Egypt"
+  },
+  {
+    "id": "cairo",
+    "name": "Greater Cairo"
+  },
+  {
+    "id": "fayoum",
+    "name": "Fayoum"
+  },
+  {
+    "id": "delta",
+    "name": "Nile Delta"
+  },
+  {
+    "id": "suez",
+    "name": "Suez Canal & Gulf of Suez"
+  }
+]

@@ -1,0 +1,259 @@
+{
+  "currency": "EGP",
+  "illustrative": true,
+  "occupancy": 2,
+  "transportPerDay": 500,
+  "rooms": {
+    "simple": 850,
+    "comfort": 1600,
+    "premium": 3000
+  },
+  "rules": [
+    {
+      "id": "blue-hole",
+      "amount": 350,
+      "unit": "person",
+      "source": "Illustrative visit allowance"
+    },
+    {
+      "id": "amun",
+      "amount": 200,
+      "unit": "person",
+      "source": "Illustrative visit allowance"
+    },
+    {
+      "id": "karnak",
+      "amount": 650,
+      "unit": "person",
+      "source": "Illustrative visit allowance"
+    },
+    {
+      "id": "wadi-qnai",
+      "amount": 1400,
+      "unit": "shared",
+      "source": "Illustrative visit allowance"
+    },
+    {
+      "id": "luxor-temple",
+      "amount": 500,
+      "unit": "person",
+      "source": "Illustrative visit allowance"
+    },
+    {
+      "id": "sharm-el-sheikh-1",
+      "unit": "person",
+      "amount": 650,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "sharm-el-sheikh-2",
+      "unit": "person",
+      "amount": 650,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "saint-catherine-1",
+      "unit": "person",
+      "amount": 650,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "saint-catherine-2",
+      "unit": "person",
+      "amount": 650,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "hurghada-1",
+      "unit": "person",
+      "amount": 650,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "hurghada-2",
+      "unit": "person",
+      "amount": 650,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "alexandria-1",
+      "unit": "person",
+      "amount": 350,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "alexandria-2",
+      "unit": "person",
+      "amount": 350,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "el-alamein-1",
+      "unit": "person",
+      "amount": 350,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "el-alamein-2",
+      "unit": "person",
+      "amount": 350,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "farafra-1",
+      "unit": "person",
+      "amount": 350,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "farafra-2",
+      "unit": "person",
+      "amount": 350,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "kharga-1",
+      "unit": "person",
+      "amount": 350,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "kharga-2",
+      "unit": "person",
+      "amount": 350,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "aswan-1",
+      "unit": "person",
+      "amount": 650,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "aswan-2",
+      "unit": "person",
+      "amount": 650,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "abu-simbel-1",
+      "unit": "person",
+      "amount": 650,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "abu-simbel-2",
+      "unit": "person",
+      "amount": 650,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "sohag-1",
+      "unit": "person",
+      "amount": 350,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "sohag-2",
+      "unit": "person",
+      "amount": 350,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "cairo-1",
+      "unit": "person",
+      "amount": 350,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "cairo-2",
+      "unit": "person",
+      "amount": 350,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "giza-1",
+      "unit": "person",
+      "amount": 650,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "giza-2",
+      "unit": "person",
+      "amount": 650,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "saqqara-1",
+      "unit": "person",
+      "amount": 350,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "saqqara-2",
+      "unit": "person",
+      "amount": 350,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "dahshur-1",
+      "unit": "person",
+      "amount": 350,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "dahshur-2",
+      "unit": "person",
+      "amount": 350,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "wadi-el-rayan-1",
+      "unit": "person",
+      "amount": 350,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "wadi-el-rayan-2",
+      "unit": "person",
+      "amount": 350,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "wadi-el-hitan-1",
+      "unit": "person",
+      "amount": 650,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "wadi-el-hitan-2",
+      "unit": "person",
+      "amount": 650,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "rosetta-1",
+      "unit": "person",
+      "amount": 350,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "rosetta-2",
+      "unit": "person",
+      "amount": 350,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "ismailia-1",
+      "unit": "person",
+      "amount": 350,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    },
+    {
+      "id": "ismailia-2",
+      "unit": "person",
+      "amount": 350,
+      "source": "Illustrative visit allowance, not a ticket quote"
+    }
+  ]
+}

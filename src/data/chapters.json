@@ -1,0 +1,56 @@
+{
+  "red-sea": {
+    "key": "hurghada",
+    "number": "04",
+    "title": "Red Sea",
+    "category": "Reefs",
+    "copy": "From the lagoons of El Gouna to the inlets of Marsa Alam.",
+    "alt": "Hurghada · regional view",
+    "image": "home/u10"
+  },
+  "mediterranean": {
+    "key": "alexandria",
+    "number": "05",
+    "title": "Mediterranean",
+    "category": "Seaside",
+    "copy": "Follow the harbour at Alexandria west to the beaches of Matrouh.",
+    "alt": "Alexandria · regional view",
+    "image": "home/u00"
+  },
+  "cairo": {
+    "key": "cairo-city",
+    "number": "06",
+    "title": "Greater Cairo",
+    "category": "Monuments",
+    "copy": "Trace a line from the old market to the pyramids of Dahshur.",
+    "alt": "Cairo · regional view",
+    "image": "home/u40"
+  },
+  "fayoum": {
+    "key": "tunis-village",
+    "number": "07",
+    "title": "Fayoum",
+    "category": "Reserves",
+    "copy": "Pottery studios overlook a lake. Farther out, whales lie in stone.",
+    "alt": "Tunis Village · regional view",
+    "image": "atlas/tunis-village"
+  },
+  "delta": {
+    "key": "rosetta",
+    "number": "08",
+    "title": "Nile Delta",
+    "category": "Crafts",
+    "copy": "Fishing boats and brick houses between two river mouths.",
+    "alt": "Rosetta · regional view",
+    "image": "atlas/rosetta"
+  },
+  "suez": {
+    "key": "port-said",
+    "number": "09",
+    "title": "Suez Canal",
+    "category": "Waterways",
+    "copy": "Four towns link the Mediterranean to the Gulf of Suez.",
+    "alt": "Port Said · regional view",
+    "image": "atlas/port-said"
+  }
+}

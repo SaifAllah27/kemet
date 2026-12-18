@@ -1,0 +1,92 @@
+import {preview} from 'vite'
+import {chromium} from 'playwright-core'
+import assert from 'node:assert/strict'
+import towns from '../src/data/destinations.json' with {type:'json'}
+import journeys from '../src/data/packages.json' with {type:'json'}
+import ar from '../src/i18n/ar.json' with {type:'json'}
+const server=await preview({preview:{host:'127.0.0.1',port:4260}})
+const browser=await chromium.launch({channel:'msedge',args:['--use-angle=swiftshader','--enable-unsafe-swiftshader']})
+try{
+ const page=await browser.newPage({reducedMotion:'reduce'})
+ const errors=[]
+ page.on('pageerror',e=>{console.log(e.message);errors.push(e.message)})
+ page.on('console',e=>{if(e.type()==='error')errors.push(e.text())})
+ const url=server.resolvedUrls.local[0]
+ const go=async path=>{await page.goto(url+path);await page.waitForSelector('main h1')}
+ const click=s=>page.locator(s).first().click()
+ const check=async()=>assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),page.url())
+ const shot=name=>page.screenshot({path:'node_modules/geo06/'+name+'.png'})
+ const escape=()=>page.keyboard.press('Escape')
+ page.setDefaultTimeout(40000)
+ await go('')
+ assert.equal(await page.locator('.regions button').count(),9)
+ await click('.regions button:last-child')
+ assert.equal(await page.getAttribute('.atlas-story .action','href'),'/explore?place=suez')
+ await page.locator('.atlas-story').scrollIntoViewIfNeeded()
+ await page.waitForTimeout(500)
+ await shot('home')
+ await click('.beyond .text-link')
+ await page.waitForSelector('.guide')
+ assert(page.url().endsWith('/rosetta'))
+ await go('destinations')
+ assert.equal(await page.locator('.directory-entry').count(),towns.length)
+ await click('.bar .language')
+ await page.fill('.place-filters input','تونس')
+ await page.waitForSelector('.directory-entry a[href="/destinations/tunis-village"]')
+ await click('.directory-entry h2 a')
+ await page.waitForSelector('.guide')
+ await click('.activity button')
+ await click('.save-stop button')
+ await escape()
+ await click('.trip')
+ assert.equal(await page.locator('.kept').count(),1)
+ await escape()
+ console.log('home, bilingual directory and experience saving passed')
+ await go('explore')
+ await page.waitForSelector('.pin.region')
+ await page.waitForTimeout(550)
+ await shot('atlas')
+ assert.equal(await page.locator('.pin.region').count(),9)
+ for(const region of [...new Set(towns.map(t=>t.regionId))]){
+   await go('explore?place='+region)
+   const expected=towns.filter(t=>t.regionId===region)
+   await page.waitForSelector('.pin.town')
+   assert.equal(await page.locator('.pin.town').count(),expected.length)
+   await check()
+   console.log(region,expected.length)
+ }
+ await click('.place-row')
+ await page.waitForSelector('.pin.site')
+ await click('.place-row')
+ await click('.preview .search-sight')
+ await page.waitForSelector('.sight-dialog[open]')
+ await escape()
+ await go('journeys')
+ assert.equal(await page.locator('article').count(),journeys.length)
+ await click('a[href="/journeys/canal-cities"]')
+ await click('.route-lead .action')
+ await click('.decision button')
+ assert.equal(await page.locator('.kept').count(),4)
+ await escape()
+ await page.setViewportSize({width:390,height:844})
+ await go('explore')
+ await page.waitForSelector('.pin.region')
+ await page.waitForTimeout(400)
+ await shot('narrow')
+ for(const slug of ['sharm-el-sheikh','el-gouna','north-coast','white-desert','abu-simbel','cairo','wadi-el-hitan','burullus','port-said']){
+   await go('destinations/'+slug)
+   assert.equal(await page.innerText('.guide h1'),ar[towns.find(t=>t.slug===slug).name])
+   await page.locator('.guide-cover img').evaluate(i=>i.decode())
+   await check()
+   if(slug==='burullus'){
+     await click('.guide-story a')
+     await page.waitForSelector('.local-pin')
+     assert.equal(await page.locator('.local-pin').count(),2)
+     await click('.local-pin')
+     await page.waitForSelector('.sight-dialog[open]')
+     await escape()
+   }
+ }
+ assert.deepEqual(errors,[])
+ console.log('national integration passed')
+}finally{await browser.close();await server.close()}

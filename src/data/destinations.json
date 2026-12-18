@@ -1,0 +1,619 @@
+[
+  {
+    "id": "dahab",
+    "slug": "dahab",
+    "name": "Dahab",
+    "regionId": "sinai",
+    "tags": [
+      "Coast"
+    ],
+    "coordinates": [
+      34.49505,
+      28.48208
+    ],
+    "geoId": 358245,
+    "description": "A town on the Gulf of Aqaba, between the Sinai mountains and the sea."
+  },
+  {
+    "id": "siwa",
+    "slug": "siwa",
+    "name": "Siwa",
+    "regionId": "western-desert",
+    "tags": [
+      "Oasis"
+    ],
+    "coordinates": [
+      25.51965,
+      29.2032
+    ],
+    "geoId": 347863,
+    "description": "An oasis settlement in the Western Desert, west of the temple at Aghurmi."
+  },
+  {
+    "id": "luxor",
+    "slug": "luxor",
+    "name": "Luxor",
+    "regionId": "nile",
+    "tags": [
+      "Heritage"
+    ],
+    "coordinates": [
+      32.6421,
+      25.69893
+    ],
+    "geoId": 360502,
+    "description": "On the east bank of the Nile, the city stretches north toward the temples of Karnak."
+  },
+  {
+    "id": "sharm-el-sheikh",
+    "slug": "sharm-el-sheikh",
+    "name": "Sharm El Sheikh",
+    "regionId": "sinai",
+    "tags": [
+      "Coast"
+    ],
+    "coordinates": [
+      34.3275,
+      27.915
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sharm_El_Sheikh",
+    "description": "The bays of southern Sinai face a sea edged with coral, with Ras Muhammad beyond the resort strip."
+  },
+  {
+    "id": "nuweiba",
+    "slug": "nuweiba",
+    "name": "Nuweiba",
+    "regionId": "sinai",
+    "tags": [
+      "Coast"
+    ],
+    "coordinates": [
+      34.667,
+      29.033
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nuweiba",
+    "description": "An open stretch of the Gulf of Aqaba separates the steep slopes of Sinai from the mountains across the water."
+  },
+  {
+    "id": "taba",
+    "slug": "taba",
+    "name": "Taba",
+    "regionId": "sinai",
+    "tags": [
+      "Coast"
+    ],
+    "coordinates": [
+      34.89444,
+      29.49167
+    ],
+    "source": "https://en.wikipedia.org/wiki/Taba,_Egypt",
+    "description": "At the northern end of the Gulf of Aqaba, headlands break the coastline into small bays."
+  },
+  {
+    "id": "saint-catherine",
+    "slug": "saint-catherine",
+    "name": "Saint Catherine",
+    "regionId": "sinai",
+    "tags": [
+      "Coast"
+    ],
+    "coordinates": [
+      33.933,
+      28.55
+    ],
+    "source": "https://en.wikipedia.org/wiki/Saint_Catherine,_Egypt",
+    "description": "Granite ridges surround a high settlement where pilgrimage and mountain life meet."
+  },
+  {
+    "id": "hurghada",
+    "slug": "hurghada",
+    "name": "Hurghada",
+    "regionId": "red-sea",
+    "tags": [
+      "Reefs"
+    ],
+    "coordinates": [
+      33.81167,
+      27.25778
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hurghada",
+    "description": "The Red Sea islands off Hurghada sit beyond a waterfront of marinas and working neighbourhoods."
+  },
+  {
+    "id": "el-gouna",
+    "slug": "el-gouna",
+    "name": "El Gouna",
+    "regionId": "red-sea",
+    "tags": [
+      "Reefs"
+    ],
+    "coordinates": [
+      33.67917,
+      27.385
+    ],
+    "source": "https://en.wikipedia.org/wiki/El_Gouna",
+    "description": "Lagoons, bridges and sheltered moorings give this stretch of the Red Sea a second shoreline."
+  },
+  {
+    "id": "marsa-alam",
+    "slug": "marsa-alam",
+    "name": "Marsa Alam",
+    "regionId": "red-sea",
+    "tags": [
+      "Reefs"
+    ],
+    "coordinates": [
+      34.89005,
+      25.06305
+    ],
+    "source": "https://www.geonames.org/352736/",
+    "description": "Here the Eastern Desert reaches the Red Sea in a sequence of rocky inlets and sandy margins.",
+    "geoId": 352736
+  },
+  {
+    "id": "safaga",
+    "slug": "safaga",
+    "name": "Safaga",
+    "regionId": "red-sea",
+    "tags": [
+      "Reefs"
+    ],
+    "coordinates": [
+      33.93667,
+      26.7575
+    ],
+    "source": "https://en.wikipedia.org/wiki/Safaga",
+    "description": "Islands and reefs interrupt the horizon along this port town’s stretch of the Red Sea."
+  },
+  {
+    "id": "el-quseir",
+    "slug": "el-quseir",
+    "name": "El Quseir",
+    "regionId": "red-sea",
+    "tags": [
+      "Reefs"
+    ],
+    "coordinates": [
+      34.28111,
+      26.10389
+    ],
+    "source": "https://en.wikipedia.org/wiki/El_Qoseir",
+    "description": "Long before the beach hotels, caravans crossed the Eastern Desert to reach this port."
+  },
+  {
+    "id": "alexandria",
+    "slug": "alexandria",
+    "name": "Alexandria",
+    "regionId": "mediterranean",
+    "tags": [
+      "Seaside"
+    ],
+    "coordinates": [
+      29.8925,
+      31.1975
+    ],
+    "source": "https://en.wikipedia.org/wiki/Alexandria",
+    "description": "A sweeping waterfront connects modern reading rooms with the harbour once watched over by the Pharos."
+  },
+  {
+    "id": "north-coast",
+    "slug": "north-coast",
+    "name": "North Coast (Sahel)",
+    "regionId": "mediterranean",
+    "tags": [
+      "Seaside"
+    ],
+    "coordinates": [
+      29.05,
+      30.817
+    ],
+    "source": "https://en.wikipedia.org/wiki/Marina,_Egypt",
+    "description": "Marina is our starting point for the long Mediterranean coast west of Alexandria."
+  },
+  {
+    "id": "marsa-matrouh",
+    "slug": "marsa-matrouh",
+    "name": "Marsa Matrouh",
+    "regionId": "mediterranean",
+    "tags": [
+      "Seaside"
+    ],
+    "coordinates": [
+      27.217,
+      31.333
+    ],
+    "source": "https://en.wikipedia.org/wiki/Marsa_Matruh",
+    "description": "A sheltered lagoon softens the Mediterranean swell along the city’s pale shoreline."
+  },
+  {
+    "id": "el-alamein",
+    "slug": "el-alamein",
+    "name": "El Alamein",
+    "regionId": "mediterranean",
+    "tags": [
+      "Seaside"
+    ],
+    "coordinates": [
+      28.95,
+      30.833
+    ],
+    "source": "https://en.wikipedia.org/wiki/El_Alamein",
+    "description": "Memorials set back from the Mediterranean preserve the stories of the desert campaigns of the Second World War."
+  },
+  {
+    "id": "bahariya",
+    "slug": "bahariya",
+    "name": "Bahariya Oasis",
+    "regionId": "western-desert",
+    "tags": [
+      "Oasis"
+    ],
+    "coordinates": [
+      28.862389,
+      28.3514889
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bahariya_Oasis",
+    "description": "Dark hills rise from the cultivated floor of the Bahariya depression around Bawiti."
+  },
+  {
+    "id": "farafra",
+    "slug": "farafra",
+    "name": "Farafra",
+    "regionId": "western-desert",
+    "tags": [
+      "Oasis"
+    ],
+    "coordinates": [
+      27.97,
+      27.05833
+    ],
+    "source": "https://en.wikipedia.org/wiki/Farafra,_Egypt",
+    "description": "A compact oasis town brings the scale of the Western Desert down to courtyards, wells and gardens."
+  },
+  {
+    "id": "white-desert",
+    "slug": "white-desert",
+    "name": "White Desert",
+    "regionId": "western-desert",
+    "tags": [
+      "Oasis"
+    ],
+    "coordinates": [
+      28.2004417,
+      27.2773361
+    ],
+    "source": "https://en.wikipedia.org/wiki/White_Desert_National_Park",
+    "description": "Wind and sand have carved pale chalk into an open landscape of columns and broad caps."
+  },
+  {
+    "id": "dakhla",
+    "slug": "dakhla",
+    "name": "Dakhla Oasis",
+    "regionId": "western-desert",
+    "tags": [
+      "Oasis"
+    ],
+    "coordinates": [
+      28.979222,
+      25.491556
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dakhla_Oasis",
+    "description": "The towns of Dakhla lie in a green ribbon below the desert escarpment."
+  },
+  {
+    "id": "kharga",
+    "slug": "kharga",
+    "name": "Kharga Oasis",
+    "regionId": "western-desert",
+    "tags": [
+      "Oasis"
+    ],
+    "coordinates": [
+      30.54,
+      25.44889
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kharga_Oasis",
+    "description": "A temple and a hillside cemetery tell very different chapters of the history of the Western Desert."
+  },
+  {
+    "id": "aswan",
+    "slug": "aswan",
+    "name": "Aswan",
+    "regionId": "nile",
+    "tags": [
+      "Heritage"
+    ],
+    "coordinates": [
+      32.89972,
+      24.08889
+    ],
+    "source": "https://en.wikipedia.org/wiki/Aswan",
+    "description": "Granite outcrops divide the river into channels around the islands of Aswan."
+  },
+  {
+    "id": "abu-simbel",
+    "slug": "abu-simbel",
+    "name": "Abu Simbel",
+    "regionId": "nile",
+    "tags": [
+      "Heritage"
+    ],
+    "coordinates": [
+      31.62556,
+      22.33694
+    ],
+    "source": "https://en.wikipedia.org/wiki/Abu_Simbel",
+    "description": "Two rock temples stand above Lake Nasser after an international effort to move them clear of the rising water."
+  },
+  {
+    "id": "qena",
+    "slug": "qena",
+    "name": "Qena",
+    "regionId": "nile",
+    "tags": [
+      "Heritage"
+    ],
+    "coordinates": [
+      32.72722,
+      26.17
+    ],
+    "source": "https://en.wikipedia.org/wiki/Qena",
+    "description": "Across the great bend of the Nile from Qena lies the temple precinct of Dendera."
+  },
+  {
+    "id": "minya",
+    "slug": "minya",
+    "name": "Minya",
+    "regionId": "nile",
+    "tags": [
+      "Heritage"
+    ],
+    "coordinates": [
+      30.76046194,
+      28.08794833
+    ],
+    "source": "https://en.wikipedia.org/wiki/Minya,_Egypt",
+    "description": "The Nile opens a long sightline from the town to the limestone slopes on the opposite bank."
+  },
+  {
+    "id": "sohag",
+    "slug": "sohag",
+    "name": "Sohag",
+    "regionId": "nile",
+    "tags": [
+      "Heritage"
+    ],
+    "coordinates": [
+      31.69688861,
+      26.5575528
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sohag",
+    "description": "West of Sohag, two monasteries take their familiar names from the colours of their masonry."
+  },
+  {
+    "id": "assiut",
+    "slug": "assiut",
+    "name": "Assiut",
+    "regionId": "nile",
+    "tags": [
+      "Heritage"
+    ],
+    "coordinates": [
+      31.167,
+      27.183
+    ],
+    "source": "https://en.wikipedia.org/wiki/Asyut",
+    "description": "A busy Upper Egyptian city stretches from the railway district towards the river and its islands."
+  },
+  {
+    "id": "cairo-city",
+    "slug": "cairo",
+    "name": "Cairo",
+    "regionId": "cairo",
+    "tags": [
+      "Monuments"
+    ],
+    "coordinates": [
+      31.23583,
+      30.04444
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cairo",
+    "description": "The rhythm of historic Cairo shifts from the calls of the market to the quiet symmetry of a mosque courtyard."
+  },
+  {
+    "id": "giza",
+    "slug": "giza",
+    "name": "Giza",
+    "regionId": "cairo",
+    "tags": [
+      "Monuments"
+    ],
+    "coordinates": [
+      31.2118,
+      29.987
+    ],
+    "source": "https://en.wikipedia.org/wiki/Giza",
+    "description": "At the desert edge, the plateau gives the monuments a scale that disappears in close photographs."
+  },
+  {
+    "id": "saqqara",
+    "slug": "saqqara",
+    "name": "Saqqara",
+    "regionId": "cairo",
+    "tags": [
+      "Monuments"
+    ],
+    "coordinates": [
+      31.21639,
+      29.87111
+    ],
+    "source": "https://en.wikipedia.org/wiki/Saqqara",
+    "description": "The necropolis of Memphis preserves experiments in stone building across generations of pyramid construction."
+  },
+  {
+    "id": "dahshur",
+    "slug": "dahshur",
+    "name": "Dahshur",
+    "regionId": "cairo",
+    "tags": [
+      "Monuments"
+    ],
+    "coordinates": [
+      31.20806,
+      29.80639
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dahshur",
+    "description": "Two pyramids of Sneferu reveal how a change in slope transformed the royal skyline."
+  },
+  {
+    "id": "tunis-village",
+    "slug": "tunis-village",
+    "name": "Tunis Village",
+    "regionId": "fayoum",
+    "tags": [
+      "Reserves"
+    ],
+    "coordinates": [
+      30.49194,
+      29.39722
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tunis,_Faiyum_Governorate",
+    "description": "Above Lake Qarun, small galleries and pottery studios bring artists and visitors into the lanes of Tunis."
+  },
+  {
+    "id": "wadi-el-rayan",
+    "slug": "wadi-el-rayan",
+    "name": "Wadi El Rayan",
+    "regionId": "fayoum",
+    "tags": [
+      "Reserves"
+    ],
+    "coordinates": [
+      30.3925,
+      29.14778
+    ],
+    "source": "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
+    "description": "Two lakes at different levels bring a surprising sound to the desert of Fayoum."
+  },
+  {
+    "id": "wadi-el-hitan",
+    "slug": "wadi-el-hitan",
+    "name": "Wadi El Hitan",
+    "regionId": "fayoum",
+    "tags": [
+      "Reserves"
+    ],
+    "coordinates": [
+      30.04389,
+      29.27083
+    ],
+    "source": "https://www.geonames.org/6942139/",
+    "description": "Fossil whales in this desert valley tell the story of mammals adapting to life in the sea.",
+    "geoId": 6942139
+  },
+  {
+    "id": "rosetta",
+    "slug": "rosetta",
+    "name": "Rosetta",
+    "regionId": "delta",
+    "tags": [
+      "Crafts"
+    ],
+    "coordinates": [
+      30.41639,
+      31.40444
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rosetta",
+    "description": "Patterned brickwork and carved timber mark the houses of Rashid on the western branch of the Nile."
+  },
+  {
+    "id": "damietta",
+    "slug": "damietta",
+    "name": "Damietta",
+    "regionId": "delta",
+    "tags": [
+      "Crafts"
+    ],
+    "coordinates": [
+      31.82139,
+      31.41667
+    ],
+    "source": "https://en.wikipedia.org/wiki/Damietta",
+    "description": "The eastern branch of the Nile runs past Damietta towards its meeting with the Mediterranean."
+  },
+  {
+    "id": "burullus",
+    "slug": "burullus",
+    "name": "Burullus",
+    "regionId": "delta",
+    "tags": [
+      "Crafts"
+    ],
+    "coordinates": [
+      30.867,
+      31.483
+    ],
+    "source": "https://en.wikipedia.org/wiki/Lake_Burullus",
+    "description": "A narrow strip of land separates the lagoon from the Mediterranean along the northern Delta."
+  },
+  {
+    "id": "port-said",
+    "slug": "port-said",
+    "name": "Port Said",
+    "regionId": "suez",
+    "tags": [
+      "Waterways"
+    ],
+    "coordinates": [
+      32.30611,
+      31.2625
+    ],
+    "source": "https://en.wikipedia.org/wiki/Port_Said",
+    "description": "At the Mediterranean end of the canal, shaded balconies look down on streets shaped by maritime trade."
+  },
+  {
+    "id": "ismailia",
+    "slug": "ismailia",
+    "name": "Ismailia",
+    "regionId": "suez",
+    "tags": [
+      "Waterways"
+    ],
+    "coordinates": [
+      32.267,
+      30.583
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ismailia",
+    "description": "The city meets Lake Timsah where the canal opens into a broader stretch of water."
+  },
+  {
+    "id": "suez-city",
+    "slug": "suez-city",
+    "name": "Suez",
+    "regionId": "suez",
+    "tags": [
+      "Waterways"
+    ],
+    "coordinates": [
+      32.55,
+      29.967
+    ],
+    "source": "https://en.wikipedia.org/wiki/Suez",
+    "description": "The southern canal city faces the wide bay at the head of the Gulf of Suez."
+  },
+  {
+    "id": "ain-sokhna",
+    "slug": "ain-sokhna",
+    "name": "Ain Sokhna",
+    "regionId": "suez",
+    "tags": [
+      "Waterways"
+    ],
+    "coordinates": [
+      32.3167,
+      29.6
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ain_Sokhna",
+    "description": "The desert escarpment stands close to the western shore of the Gulf of Suez."
+  }
+]

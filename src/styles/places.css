@@ -1,0 +1,88 @@
+.directory { padding-block:var(--section); color:var(--teal) }
+.place-kicker { font:800 .73rem/1.6 var(--body); text-transform:uppercase; letter-spacing:.15em }
+.local-grid { display:grid; grid-template-columns:53% 42%; gap:5%; align-items:start; padding:1.25rem 0 }
+.local-frame { min-height:340px; background:#d6ccb8 }
+.guide .local-caption { font-size:.9rem; margin:.5rem 0; max-width:65ch }
+.local-canvas { outline:1px solid #174b4840 }
+.local-view small a { min-height:30px; text-decoration:underline }
+.local-view { position:relative }
+.local-canvas { height:clamp(340px,43vh,530px) }
+.local-view small { position:absolute; bottom:0; right:0; background:var(--paper); padding:.3rem .6rem; font-size:.68rem }
+.local-view .maplibregl-ctrl button { width:44px; height:44px }
+.local-pin { background:var(--teal); color:var(--paper); width:44px; height:44px; border:2px solid var(--paper); border-radius:50%; font:700 1rem var(--body) }
+.local-pin::after { content:''; position:absolute; top:calc(50% - var(--stem)); width:6px; height:6px; margin-top:-3px; background:var(--teal); border-radius:50%; z-index:-1 }
+.local-pin:focus-visible { outline-color:#743819 }
+.sight-button { width:100%; display:grid; grid-template-columns:31% 1fr auto; align-items:center; gap:1rem; text-align:left; padding:1.3rem 0; border-top:1px solid var(--sand) }
+.sight-button strong { display:block; font:450 clamp(1.4rem,2.2vw,2.35rem)/1.15 var(--display); color:var(--teal); margin-top:.4rem }
+.sight-button small { font-size:.76rem }
+.sight-image { aspect-ratio:1.16 }
+.sight-button:hover img { transform:scale(1.07) }
+@media(width<58rem){ .local-grid { grid-template-columns:100%; gap:1.5rem } }
+.guide { color:var(--charcoal); overflow:clip }
+.guide-cover { isolation:isolate; position:relative; overflow:hidden; display:flex; align-items:end; min-height:clamp(420px,76svh,860px); color:var(--paper); background:var(--charcoal); padding:4rem 0 }
+.guide-cover picture,.guide-cover::before { position:absolute; inset:0; z-index:-2 }
+.guide-cover img { width:100%; height:100%; object-fit:cover }
+.guide-cover::before { content:''; z-index:-1; background:linear-gradient(0deg,#091615bc,transparent 80%),linear-gradient(100deg,#10191755,transparent 70%) }
+.guide-cover a { position:absolute; top:2rem; font-size:.88rem; padding:.7rem 1rem; background:var(--paper);color:var(--teal) }
+.guide-cover h1 { overflow:hidden; line-height:1.23; font-size:clamp(5.4rem,13vw,13rem); color:var(--paper) }
+.guide-cover h1 span { display:block }
+.guide-cover small { display:inline-block; letter-spacing:.13em }
+.guide .place-kicker::before { content:''; display:inline-block; width:2.5rem; height:3px; background:var(--local); vertical-align:middle; margin-right:.9rem }
+.guide-story,.field-notes { display:grid; grid-template-columns:46% 45%; gap:9%; padding-block:var(--section); align-items:center }
+.guide h2 { color:var(--teal) }
+.guide h3 { font:460 clamp(1.5rem,2.4vw,2.4rem) var(--display); margin:0 0 1rem }
+.guide .story-photo { aspect-ratio:1; margin:0 }
+.guide-discover { background:var(--limestone); padding-block:var(--section); scroll-margin-top:var(--header) }
+.field-notes { align-items:start }
+.field-notes aside { padding:clamp(1.4rem,3.5vw,3.8rem); border-top:4px solid var(--local); background:var(--limestone) }
+.field-notes aside p,.activity p { font-size:1rem; margin: .35rem 0 1.25rem }
+.activity { border-top:1px solid var(--sand); padding:1.5rem 0 0 }
+.guide-trip { background:var(--teal); color:var(--paper); padding-block:var(--section) }
+.guide-trip h2 { color:inherit }
+.guide-trip :focus-visible { outline-color:var(--paper) }
+.related { padding-block:var(--section) }
+.related>div:last-of-type { display:grid; grid-template-columns:1fr 1fr; gap:2rem; padding:1rem 0 2rem }
+.related>div a { display:grid; gap:1rem; justify-content:stretch; font:450 2rem var(--display) }
+.related .place-photo { aspect-ratio:2 }
+@media(width<48rem){
+  .guide-story,.field-notes,.related>div:last-of-type { grid-template-columns:100%; gap:1.75rem }
+  .guide-cover { min-height:64svh; padding-block:2.5rem }
+  .guide-cover h1 { font-size:19vw }
+  .guide .story-photo { aspect-ratio:1.24 }
+}
+.directory h1 { margin:.7rem 0 2.4rem; font-size:clamp(2.8rem,9vw,7.6rem) }
+.place-filters { display:grid; grid-template-columns:1.25fr 1fr 1fr auto; gap:1.25rem; align-items:center; border-block:1px solid var(--sand); padding:1rem 0 }
+.place-filters input,.place-filters select { min-width:0; background:transparent; margin:0; padding:.65rem .5rem; border:0; color:inherit; font:600 1rem var(--body); min-height:46px }
+.place-filters select { border-left:1px solid var(--sand) }
+.directory > p { font-size:.9rem; max-width:none }
+.place-link,.place-filters button { font-size:.9rem; font-weight:750; text-decoration:underline; text-underline-offset:.34em; margin-right:1.3rem }
+.directory-entry { display:grid; grid-template-columns:55% 38%; gap:7%; align-items:center; padding-block:2rem var(--section) }
+.directory-entry:nth-of-type(even) { grid-template-columns:40% 49%; padding-left:7% }
+.directory-entry:nth-of-type(even) .place-photo { grid-column:2; grid-row:1; aspect-ratio:1.1 }
+.place-photo { display:block; width:100%; aspect-ratio:1.5; overflow:hidden }
+.place-photo img { width:100%;height:100%;display:block;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.3,1) }
+.place-photo:is(:hover,:focus-visible) img { transform:scale(1.045) }
+.directory-entry h2,.guide h2 { font:420 clamp(2.4rem,5.4vw,5.7rem)/1.06 var(--display); letter-spacing:-.04em; margin:1rem 0 }
+.directory-entry p,.guide p { font-size:var(--lead); max-width:43ch }
+@media(width<52rem) {
+  .place-filters { grid-template-columns:repeat(2,minmax(0,1fr)); gap:.4rem }
+  .place-filters input { grid-column:1/-1; border-bottom:1px solid var(--sand) }
+  .place-filters select { font-size:.85rem; padding-inline:0; border:0; width:100% }
+  .place-filters button { justify-self:start }
+  .directory { padding-top:2rem }
+  .directory h1 { margin-bottom:1.2rem }
+  .place-filters { padding:.4rem 0 }
+  .directory > p { margin:.9rem 0 }
+  .directory-entry,.directory-entry:nth-of-type(even) { display:flex; flex-direction:column; align-items:start; padding:1rem 0 3rem; gap:1.5rem }
+  .directory-entry:nth-of-type(even) .place-photo { aspect-ratio:1.5 }
+}
+
+.directory .collection-note{max-width:56ch;color:var(--teal);margin-block:1rem 2rem}
+.guide-index{display:flex;flex-direction:column;justify-content:center;height:100%;background:var(--teal);color:var(--paper);padding:5%;gap:1rem}
+.guide-index button{justify-content:start;border-top:1px solid #ffffff65;font:440 clamp(1.15rem,2vw,2.35rem) var(--display);text-align:start}
+.guide-cover h1{font-size:clamp(3rem,9vw,10rem);max-width:14ch}
+.directory-entry:nth-of-type(4n+3) .place-photo{aspect-ratio:1.2}
+@media(max-width:700px){.guide-cover h1{font-size:14vw}.story-photo:has(.guide-index){aspect-ratio:auto}.guide-index{min-height:16rem}}
+
+/* Keep MapLibre control layers below sticky page navigation. */
+.local-view { isolation:isolate }

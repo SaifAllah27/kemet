@@ -1,0 +1,27 @@
+dialog.sight-dialog { position:fixed; margin:0 0 0 auto; padding:0; height:100dvh; max-height:100dvh; width:min(32rem,100%); max-width:100%; color:var(--charcoal); overscroll-behavior:contain }
+.sight-dialog::backdrop { background:#091d1ccc }
+.sight-bar { position:sticky; top:0; display:flex; justify-content:end; align-items:center; padding:.25rem 1.3rem; z-index:1; background:var(--paper); font-size:.9rem; font-weight:750 }
+.sheet-size { display:none; margin-right:auto }
+.sight-dialog figure { margin:0; position:relative }
+.sight-dialog img { width:100%; height:clamp(155px,29dvh,310px); object-fit:cover; display:block }
+.sight-dialog figcaption { position:absolute; bottom:0; left:0; padding:.3rem .85rem; font-size:.75rem; background:var(--paper) }
+.sight-copy { padding:clamp(1.2rem,4vw,2.6rem); padding-bottom:calc(2rem + env(safe-area-inset-bottom)) }
+.sight-copy h2 { color:var(--teal); font:450 2.5rem/1.05 var(--display); margin:.8rem 0 }
+.sight-copy h3 { font:700 1rem var(--body); margin:1.25rem 0 .25rem }
+.sight-copy p { font-size:1rem; margin:.6rem 0; max-width:none }
+.sight-copy a { color:var(--teal); text-decoration:underline; margin-top:1rem }
+@media(max-width:700px){
+  dialog.sight-dialog { height:74dvh; margin:auto 0 0; width:100%; transition:height .26s ease }
+  dialog.sight-dialog[data-expanded=true] { height:96dvh }
+  .sheet-size { display:flex }
+}
+.search-sight { display:flex; width:100%; justify-content:start; text-align:left; border-bottom:1px solid var(--limestone); text-decoration:underline; text-underline-offset:.2em }
+
+dialog.sight-dialog::backdrop{background:#0a211f45}
+.sight-copy .stop-meta{font-size:.86rem;justify-content:space-between}
+.sight-copy h2{font-size:clamp(1.9rem,4vw,3rem);text-wrap:balance}
+.sight-copy p{line-height:1.65}
+.linked-ideas{display:flex;align-items:center;justify-content:space-between;gap:.75rem;margin:1rem 0;border-block:1px solid var(--sand);font-size:.9rem}
+.linked-ideas button,.back-parent{color:var(--teal);text-decoration:underline}
+.sight-dialog .save-stop{padding-inline:clamp(1.2rem,4vw,2.6rem)}
+@media(max-width:700px){.sight-dialog img{height:22svh}.sight-dialog[data-expanded=true] img{height:30svh}}

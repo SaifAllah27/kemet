@@ -1,0 +1,1692 @@
+[
+  {
+    "title": "Dahab coastline",
+    "url": "https://unsplash.com/photos/brown-mountain-near-blue-sea-under-blue-sky-during-daytime-zfeY8HkSAOE",
+    "author": "Raimond Klavins",
+    "asset": "home/u60",
+    "uses": []
+  },
+  {
+    "title": "Hurghada",
+    "url": "https://unsplash.com/photos/a-birds-eye-view-of-an-island-in-the-middle-of-the-ocean-JQJ2MTtL_TU",
+    "author": "Bahaa Mourad",
+    "asset": "home/u10",
+    "uses": []
+  },
+  {
+    "title": "Alexandria harbour",
+    "url": "https://unsplash.com/photos/a-group-of-boats-floating-on-top-of-a-body-of-water-cD4Ix4i1HZ8",
+    "author": "abdullah ali",
+    "asset": "home/u00",
+    "uses": [
+      "alexandria:cover"
+    ]
+  },
+  {
+    "title": "White Desert",
+    "url": "https://unsplash.com/photos/a-group-of-people-standing-next-to-two-trucks-z3qo_f3B7Mo",
+    "author": "Ahmed Azab",
+    "asset": "home/u24",
+    "uses": [
+      "white-desert-idea-1:context",
+      "white-desert:cover"
+    ]
+  },
+  {
+    "title": "Luxor balloons",
+    "url": "https://unsplash.com/photos/a-bunch-of-hot-air-balloons-flying-in-the-sky-v4HHLOyNK0k",
+    "author": "Joe deSousa",
+    "asset": "home/u37",
+    "uses": [
+      "luxor:cover"
+    ]
+  },
+  {
+    "title": "Cairo mosques",
+    "url": "https://unsplash.com/photos/mosque-of-rifai-and-sultan-hassan-cairo-pwMbtwA9LRc",
+    "author": "Omar Elsharawy",
+    "asset": "home/u40",
+    "uses": [
+      "cairo-city:cover"
+    ]
+  },
+  {
+    "title": "Kitesurfing in Dahab",
+    "url": "https://unsplash.com/photos/person-in-black-shirt-standing-on-sea-shore-during-daytime-Qf4voqC8oQY",
+    "author": "Raimond Klavins",
+    "asset": "home/u61",
+    "uses": [
+      "dahab:cover"
+    ]
+  },
+  {
+    "title": "Hurghada reef",
+    "url": "https://unsplash.com/photos/a-school-of-small-orange-fish-swims-near-coral-wJ-MkrNj2NI",
+    "author": "OLIVER SCHWANEBERG",
+    "asset": "home/u13",
+    "uses": []
+  },
+  {
+    "title": "Khan el-Khalili",
+    "url": "https://unsplash.com/photos/a-narrow-alley-way-with-a-lot-of-items-on-display-MB2eoqiNKiw",
+    "author": "Thales Botelho de Sousa",
+    "asset": "home/u49",
+    "uses": [
+      "cairo-1:site",
+      "cairo-idea-1:context"
+    ]
+  },
+  {
+    "title": "Alexandria coast",
+    "url": "https://unsplash.com/photos/city-skyline-along-the-ocean-with-a-man-fishing-RjA78wedFcY",
+    "author": "Fatih Beki",
+    "asset": "home/u08",
+    "uses": []
+  },
+  {
+    "title": "Cairo felucca",
+    "url": "https://unsplash.com/photos/felucca-on-nile-river-in-cairo-59RY-ykUIAg",
+    "author": "Hatem Ramadan",
+    "asset": "home/u44",
+    "uses": []
+  },
+  {
+    "title": "Siwa window",
+    "url": "https://unsplash.com/photos/a-view-of-a-village-through-a-hole-in-a-rock-wall-g1TjXJ2vFsg",
+    "author": "Rawan Yasser",
+    "asset": "home/u53",
+    "uses": [
+      "siwa:cover"
+    ]
+  },
+  {
+    "title": "Mount Sinai hikers",
+    "url": "https://commons.wikimedia.org/wiki/File:Hiking_on_Mount_Sinai.jpg",
+    "author": "Florian Prischl",
+    "license": "by-sa/3.0",
+    "asset": "home/03",
+    "uses": []
+  },
+  {
+    "title": "Mount Sinai sunrise",
+    "url": "https://commons.wikimedia.org/wiki/File:Sunrise_from_the_top_of_Mount_Sinai.jpg",
+    "author": "Abdozaghloul",
+    "license": "by-sa/4.0",
+    "asset": "home/00",
+    "uses": []
+  },
+  {
+    "title": "Siwa Oasis",
+    "url": "https://commons.wikimedia.org/wiki/File:Siwa_Oasis,_Sahara_Desert,_Libyan_Desert,_Egypt.jpg",
+    "author": "Vyacheslav Argenberg",
+    "license": "by/4.0",
+    "asset": "siwa-960",
+    "uses": []
+  },
+  {
+    "title": "Karnak, Luxor",
+    "url": "https://commons.wikimedia.org/wiki/File:Columns_at_Hypostyle_hall_of_Karnak_Temple_in_Luxor_Egypt.jpg",
+    "author": "Tim Adams",
+    "license": "by/3.0",
+    "asset": "luxor-960",
+    "uses": [
+      "karnak:site",
+      "luxor:journey"
+    ]
+  },
+  {
+    "title": "Luxor Temple",
+    "url": "https://unsplash.com/photos/palm-tree-stands-before-ancient-egyptian-temple-entrance-6mJk9uV_fHI",
+    "author": "Thomas K",
+    "asset": "u31",
+    "uses": [
+      "luxor-temple:site"
+    ]
+  },
+  {
+    "title": "Siwa salt lakes",
+    "url": "https://unsplash.com/photos/a-body-of-water-with-rocks-and-a-beach-in-the-background-vpWV_lTAnp8",
+    "author": "Mo willy",
+    "asset": "u50",
+    "uses": []
+  },
+  {
+    "title": "تنوع الاسماك والشعاب بمحمية رأس محمد.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:%D8%AA%D9%86%D9%88%D8%B9_%D8%A7%D9%84%D8%A7%D8%B3%D9%85%D8%A7%D9%83_%D9%88%D8%A7%D9%84%D8%B4%D8%B9%D8%A7%D8%A8_%D8%A8%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%B1%D8%A3%D8%B3_%D9%85%D8%AD%D9%85%D8%AF.jpg",
+    "license": "by-sa/4.0",
+    "author": "Heshamsamir",
+    "asset": "atlas/sharm-el-sheikh",
+    "uses": [
+      "sharm-el-sheikh-2:site",
+      "sharm-el-sheikh-idea-2:context"
+    ]
+  },
+  {
+    "title": "Sunset in the bosom of the mountain in nueiba.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sunset_in_the_bosom_of_the_mountain_in_nueiba.jpg",
+    "license": "by-sa/3.0",
+    "author": "Ahmedherz",
+    "asset": "atlas/nuweiba",
+    "uses": []
+  },
+  {
+    "title": "Fiord Bay Bay Taba.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Fiord_Bay_Bay_Taba.jpg",
+    "license": "by-sa/4.0",
+    "author": "Ahmedherz",
+    "asset": "atlas/taba",
+    "uses": [
+      "taba:cover"
+    ]
+  },
+  {
+    "title": "Katharinenkloster Sinai BW 2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Katharinenkloster_Sinai_BW_2.jpg",
+    "license": "by-sa/3.0",
+    "author": "Berthold Werner",
+    "asset": "atlas/saint-catherine",
+    "uses": [
+      "saint-catherine:cover"
+    ]
+  },
+  {
+    "title": "El Gouna Abu Tig R15.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:El_Gouna_Abu_Tig_R15.jpg",
+    "license": "by-sa/4.0",
+    "author": "Marc Ryckaert",
+    "asset": "atlas/el-gouna",
+    "uses": [
+      "el-gouna-1:site",
+      "el-gouna-idea-1:context"
+    ]
+  },
+  {
+    "title": "Carnelia Beach, Marsa Alam (2232052889).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Carnelia_Beach%2C_Marsa_Alam_%282232052889%29.jpg",
+    "license": "by/2.0",
+    "author": "Andrew A. Shenouda from Riyadh, Saudi Arabia",
+    "asset": "atlas/marsa-alam",
+    "uses": [
+      "marsa-alam:cover"
+    ]
+  },
+  {
+    "title": "Safaga - panoramio (2).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Safaga_-_panoramio_%282%29.jpg",
+    "license": "by-sa/3.0",
+    "author": "romek61",
+    "asset": "atlas/safaga",
+    "uses": []
+  },
+  {
+    "title": "Al-Qusair 13 April 2008 - 002.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Al-Qusair_13_April_2008_-_002.jpg",
+    "license": "by-sa/3.0",
+    "author": "J. Hutsch",
+    "asset": "atlas/el-quseir",
+    "uses": [
+      "el-quseir:cover"
+    ]
+  },
+  {
+    "title": "Porto Marina 4.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Porto_Marina_4.JPG",
+    "license": "by-sa/3.0",
+    "author": "Amr fayez / TheEgyptian",
+    "asset": "atlas/north-coast",
+    "uses": []
+  },
+  {
+    "title": "كيلوبترا.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:%D9%83%D9%8A%D9%84%D9%88%D8%A8%D8%AA%D8%B1%D8%A7.jpg",
+    "license": "by-sa/4.0",
+    "author": "Mohamedusrii",
+    "asset": "atlas/marsa-matrouh",
+    "uses": []
+  },
+  {
+    "title": "El Alamein Deutsches Kriegsgraeberdenkmal.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:El_Alamein_Deutsches_Kriegsgraeberdenkmal.jpg",
+    "license": "by-sa/3.0",
+    "author": "Made by Dominik Knippel (Niedernberg)",
+    "asset": "atlas/el-alamein",
+    "uses": [
+      "el-alamein-idea-2:context",
+      "el-alamein:cover"
+    ]
+  },
+  {
+    "title": "Bahariya-oasis.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Bahariya-oasis.jpg",
+    "license": "by-sa/2.5",
+    "author": "Nomo michael hoefner / http://www.zwo5.de",
+    "asset": "atlas/bahariya",
+    "uses": [
+      "bahariya-idea-2:context",
+      "bahariya:cover"
+    ]
+  },
+  {
+    "title": "FarafraBadr2ndCourt.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:FarafraBadr2ndCourt.jpg",
+    "license": "by-sa/3.0",
+    "author": "Roland Unger",
+    "asset": "atlas/farafra",
+    "uses": [
+      "farafra-idea-2:context",
+      "farafra:cover",
+      "oasis-art:journey"
+    ]
+  },
+  {
+    "title": "Dakhla Oasis view (May 2007).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Dakhla_Oasis_view_%28May_2007%29.jpg",
+    "license": "by/2.0",
+    "author": "Vyacheslav Argenberg",
+    "asset": "atlas/dakhla",
+    "uses": [
+      "dakhla:cover"
+    ]
+  },
+  {
+    "title": "Temple of Hibis.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Temple_of_Hibis.jpg",
+    "license": "by-sa/3.0",
+    "author": "ASartan",
+    "asset": "atlas/kharga",
+    "uses": [
+      "kharga:cover"
+    ]
+  },
+  {
+    "title": "Panoramic view of Aswan, Egypt.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Aswan%2C_Egypt.jpg",
+    "license": "by/4.0",
+    "author": "Vyacheslav Argenberg",
+    "asset": "atlas/aswan",
+    "uses": [
+      "aswan:cover"
+    ]
+  },
+  {
+    "title": "Ramsis, Aswan Governorate, Egypt - panoramio.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ramsis%2C_Aswan_Governorate%2C_Egypt_-_panoramio.jpg",
+    "license": "by/3.0",
+    "author": "youssef_alam",
+    "asset": "atlas/abu-simbel",
+    "uses": [
+      "abu-simbel:cover"
+    ]
+  },
+  {
+    "title": "Qena mosque.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Qena_mosque.jpg",
+    "license": "by-sa/3.0",
+    "author": "Michiel1972",
+    "asset": "atlas/qena",
+    "uses": [
+      "qena-idea-2:context",
+      "qena:cover"
+    ]
+  },
+  {
+    "title": "نهر النيل بمينة المنيا شتاءا.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D9%84_%D8%A8%D9%85%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D8%A7_%D8%B4%D8%AA%D8%A7%D8%A1%D8%A7.JPG",
+    "license": "by-sa/3.0",
+    "author": "مصطفي ابوبكر",
+    "asset": "atlas/minya",
+    "uses": [
+      "minya-idea-2:context",
+      "minya:cover"
+    ]
+  },
+  {
+    "title": "SohagGaziratZuhur.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:SohagGaziratZuhur.jpg",
+    "license": "by-sa/3.0",
+    "author": "Roland Unger",
+    "asset": "atlas/sohag",
+    "uses": []
+  },
+  {
+    "title": "Assiut university new.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Assiut_university_new.jpg",
+    "license": "by-sa/4.0",
+    "author": "Me 7679",
+    "asset": "atlas/assiut",
+    "uses": [
+      "assiut-idea-1:context",
+      "assiut-idea-2:context",
+      "assiut:cover"
+    ]
+  },
+  {
+    "title": "Great Sphinx of Giza May 2015.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_of_Giza_May_2015.JPG",
+    "license": "by-sa/3.0",
+    "author": "MusikAnimal",
+    "asset": "atlas/giza",
+    "uses": [
+      "giza-2:site",
+      "giza-idea-2:context"
+    ]
+  },
+  {
+    "title": "Saqqara pyramid ver 2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Saqqara_pyramid_ver_2.jpg",
+    "license": "by-sa/3.0",
+    "author": "Charles J. Sharp",
+    "asset": "atlas/saqqara",
+    "uses": [
+      "saqqara-1:site",
+      "saqqara-idea-1:context"
+    ]
+  },
+  {
+    "title": "Bent Pyramid (I love Naples).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Bent_Pyramid_%28I_love_Naples%29.jpg",
+    "license": "by/2.0",
+    "author": "Kristina from Magdeburg, Germany",
+    "asset": "atlas/dahshur",
+    "uses": [
+      "dahshur:cover"
+    ]
+  },
+  {
+    "title": "Tunis village , photo by Hatem Moushir 1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Tunis_village_,_photo_by_Hatem_Moushir_1.jpg",
+    "license": "by-sa/4.0",
+    "author": "Hatem Moushir",
+    "asset": "atlas/tunis-village",
+    "uses": [
+      "tunis-village:cover"
+    ]
+  },
+  {
+    "title": "Wadi El-Rayyan, Fayoum, Egypt (3).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Wadi_El-Rayyan%2C_Fayoum%2C_Egypt_%283%29.jpg",
+    "license": "by-sa/4.0",
+    "author": "Mohamed Ouda",
+    "asset": "atlas/wadi-el-rayan",
+    "uses": [
+      "wadi-el-rayan:cover"
+    ]
+  },
+  {
+    "title": "The whales fossils at Wadi El-Hitan, Egypt 2017.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:The_whales_fossils_at_Wadi_El-Hitan%2C_Egypt_2017.jpg",
+    "license": "by-sa/4.0",
+    "author": "AhmedMosaad",
+    "asset": "atlas/wadi-el-hitan",
+    "uses": [
+      "wadi-el-hitan-1:site",
+      "wadi-el-hitan-idea-1:context",
+      "wadi-el-hitan-idea-2:context"
+    ]
+  },
+  {
+    "title": "RashidNorth.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:RashidNorth.jpg",
+    "license": "by-sa/3.0",
+    "author": "Roland Unger",
+    "asset": "atlas/rosetta",
+    "uses": [
+      "rosetta:cover"
+    ]
+  },
+  {
+    "title": "مسجد البحر منارة عروس الدلتا دمياط.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D9%85%D9%86%D8%A7%D8%B1%D8%A9_%D8%B9%D8%B1%D9%88%D8%B3_%D8%A7%D9%84%D8%AF%D9%84%D8%AA%D8%A7_%D8%AF%D9%85%D9%8A%D8%A7%D8%B7.jpg",
+    "license": "by-sa/4.0",
+    "author": "Ayman Muhammad Elshahat",
+    "asset": "atlas/damietta",
+    "uses": [
+      "damietta-idea-1:context",
+      "damietta:cover"
+    ]
+  },
+  {
+    "title": "Borollos lake.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Borollos_lake.jpg",
+    "license": "by-sa/4.0",
+    "author": "Mona Hassan Abo-Abda",
+    "asset": "atlas/burullus",
+    "uses": [
+      "burullus-idea-2:context",
+      "burullus:cover"
+    ]
+  },
+  {
+    "title": "Port said egypt (6).JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Port_said_egypt_%286%29.JPG",
+    "license": "by-sa/3.0",
+    "author": "Mohamed kamal 1984",
+    "asset": "atlas/port-said",
+    "uses": [
+      "port-said-idea-2:context",
+      "port-said:cover"
+    ]
+  },
+  {
+    "title": "EG-suez-13-bg-ismailia.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:EG-suez-13-bg-ismailia.jpg",
+    "license": "by-sa/4.0",
+    "author": "Balou46",
+    "asset": "atlas/ismailia",
+    "uses": [
+      "ismailia-idea-2:context",
+      "ismailia:cover"
+    ]
+  },
+  {
+    "title": "CITY OF SUEZ, EGYPT.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:CITY_OF_SUEZ%2C_EGYPT.jpg",
+    "license": "by-sa/3.0",
+    "author": "Jerrye & Roy Klotz, MD",
+    "asset": "atlas/suez-city",
+    "uses": [
+      "suez-city-idea-2:context",
+      "suez-city:cover"
+    ]
+  },
+  {
+    "title": "Ain sokhna porto.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ain_sokhna_porto.jpg",
+    "license": "by-sa/3.0",
+    "author": "Ahmadpontymageed",
+    "asset": "atlas/ain-sokhna",
+    "uses": [
+      "ain-sokhna-idea-2:context",
+      "ain-sokhna:cover"
+    ]
+  },
+  {
+    "title": "Naama Bay R01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Naama_Bay_R01.jpg",
+    "license": "by/3.0",
+    "author": "Marc Ryckaert",
+    "asset": "field/sharm-el-sheikh-1",
+    "uses": [
+      "sharm-el-sheikh-1:site",
+      "sharm-el-sheikh-idea-1:context",
+      "sinai-shores:journey"
+    ]
+  },
+  {
+    "title": "Mount Sinai from the southwest.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Mount_Sinai_from_the_southwest.jpg",
+    "license": "by-sa/4.0",
+    "author": "Gerd Eichmann",
+    "asset": "field/saint-catherine-2",
+    "uses": [
+      "saint-catherine-2:site",
+      "saint-catherine-idea-2:context"
+    ]
+  },
+  {
+    "title": "Giftun Island Egypte - panoramio (5).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Giftun_Island_Egypte_-_panoramio_%285%29.jpg",
+    "license": "by/3.0",
+    "author": "E v Schoonhoven",
+    "asset": "field/hurghada-1",
+    "uses": [
+      "hurghada-1:site",
+      "hurghada-idea-1:context",
+      "lagoon-to-reef:journey"
+    ]
+  },
+  {
+    "title": "Morning at Hurghada Marina.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Morning_at_Hurghada_Marina.JPG",
+    "license": "by-sa/3.0",
+    "author": "Alexander Vasenin",
+    "asset": "field/hurghada-2",
+    "uses": [
+      "hurghada-2:site",
+      "hurghada-idea-2:context"
+    ]
+  },
+  {
+    "title": "Alexandrina Library in Alexandria, Egypt. 03.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Alexandrina_Library_in_Alexandria%2C_Egypt._03.jpg",
+    "license": "by-sa/4.0",
+    "author": "Azniv Stepanian",
+    "asset": "field/alexandria-1",
+    "uses": [
+      "alexandria-1:site",
+      "alexandria-idea-1:context",
+      "alexandria-harbour:journey"
+    ]
+  },
+  {
+    "title": "قلعة قايتباي من الجو.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A_%D9%85%D9%86_%D8%A7%D9%84%D8%AC%D9%88.jpg",
+    "license": "by-sa/4.0",
+    "author": "Hmkree",
+    "asset": "field/alexandria-2",
+    "uses": [
+      "alexandria-2:site",
+      "alexandria-idea-2:context"
+    ]
+  },
+  {
+    "title": "Bagawat.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Bagawat.jpg",
+    "license": "by-sa/2.0",
+    "author": "Kabaeh49 at German Wikipedia",
+    "asset": "field/kharga-2",
+    "uses": [
+      "kharga-2:site",
+      "kharga-idea-2:context"
+    ]
+  },
+  {
+    "title": "Philae temple.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Philae_temple.jpg",
+    "license": "PD",
+    "author": "PtitBen at English Wikipedia",
+    "asset": "field/aswan-2",
+    "uses": [
+      "aswan-2:site",
+      "aswan-idea-2:context",
+      "nubian-temples:journey"
+    ]
+  },
+  {
+    "title": "Elephantine by Zureks.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Elephantine_by_Zureks.jpg",
+    "license": "by-sa/3.0",
+    "author": "Zureks",
+    "asset": "field/aswan-1",
+    "uses": [
+      "aswan-1:site",
+      "aswan-idea-1:context"
+    ]
+  },
+  {
+    "title": "Emperor Trajan, Dendera.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Emperor_Trajan%2C_Dendera.jpg",
+    "license": "by-sa/2.0",
+    "author": "Aidan McRae Thomson",
+    "asset": "field/qena-1",
+    "uses": [
+      "qena-1:site",
+      "qena-idea-1:context"
+    ]
+  },
+  {
+    "title": "WhiteMonasteryCourtEast.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:WhiteMonasteryCourtEast.jpg",
+    "license": "by-sa/3.0",
+    "author": "Roland Unger",
+    "asset": "field/sohag-1",
+    "uses": [
+      "sohag-1:site",
+      "sohag-idea-1:context"
+    ]
+  },
+  {
+    "title": "RedMonasteryCourt.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:RedMonasteryCourt.jpg",
+    "license": "by-sa/3.0",
+    "author": "Roland Unger",
+    "asset": "field/sohag-2",
+    "uses": [
+      "sohag-2:site",
+      "sohag-idea-2:context"
+    ]
+  },
+  {
+    "title": "Kairo Ibn Tulun Moschee BW 4.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Kairo_Ibn_Tulun_Moschee_BW_4.jpg",
+    "license": "by/3.0",
+    "author": "User:Berthold Werner",
+    "asset": "field/cairo-2",
+    "uses": [
+      "cairo-2:site",
+      "cairo-idea-2:context"
+    ]
+  },
+  {
+    "title": "Great Pyramid of Giza - Pyramid of Khufu.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg",
+    "license": "by-sa/4.0",
+    "author": "Douwe C. van der Zee",
+    "asset": "field/giza-1",
+    "uses": [
+      "giza-1:site",
+      "giza-idea-1:context"
+    ]
+  },
+  {
+    "title": "Unas-Pyramide (Sakkara) 08.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Unas-Pyramide_%28Sakkara%29_08.jpg",
+    "license": "by/3.0",
+    "author": "Olaf Tausch",
+    "asset": "field/saqqara-2",
+    "uses": [
+      "saqqara-2:site",
+      "saqqara-idea-2:context"
+    ]
+  },
+  {
+    "title": "Rote Pyramide (Dahschur) 04.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Rote_Pyramide_%28Dahschur%29_04.jpg",
+    "license": "by/3.0",
+    "author": "Olaf Tausch",
+    "asset": "field/dahshur-2",
+    "uses": [
+      "dahshur-2:site",
+      "dahshur-idea-2:context"
+    ]
+  },
+  {
+    "title": "المعالم الاثرية من رحلة رشيد 5.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%84%D9%85_%D8%A7%D9%84%D8%A7%D8%AB%D8%B1%D9%8A%D8%A9_%D9%85%D9%86_%D8%B1%D8%AD%D9%84%D8%A9_%D8%B1%D8%B4%D9%8A%D8%AF_5.jpg",
+    "license": "by-sa/4.0",
+    "author": "Hossametsh20",
+    "asset": "field/rosetta-2",
+    "uses": [
+      "rosetta-2:site",
+      "rosetta-idea-2:context",
+      "delta-houses:journey"
+    ]
+  },
+  {
+    "title": "Ras El-Bar-3.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ras_El-Bar-3.jpg",
+    "license": "by/2.0",
+    "author": "Arham Md Ali",
+    "asset": "field/damietta-2",
+    "uses": [
+      "damietta-2:site",
+      "damietta-idea-2:context"
+    ]
+  },
+  {
+    "title": "IsmailiaMuseumOutside.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:IsmailiaMuseumOutside.jpg",
+    "license": "by-sa/3.0",
+    "author": "Roland Unger",
+    "asset": "field/ismailia-1",
+    "uses": [
+      "ismailia-1:site",
+      "ismailia-idea-1:context",
+      "canal-cities:journey"
+    ]
+  },
+  {
+    "title": "Castle Taba.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Castle_Taba.jpg",
+    "license": "by-sa/4.0",
+    "author": "Ahmedherz",
+    "asset": "field/taba-1",
+    "uses": [
+      "taba-1:site",
+      "taba-idea-1:context"
+    ]
+  },
+  {
+    "title": "Blue Whole, Dahab.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Blue_Whole%2C_Dahab.jpg",
+    "license": "by-sa/4.0",
+    "author": "Petar Milošević",
+    "asset": "field/blue-hole",
+    "uses": [
+      "blue-hole:site"
+    ]
+  },
+  {
+    "title": "Sharm El Sheikh - panoramio (15).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sharm_El_Sheikh_-_panoramio_%2815%29.jpg",
+    "license": "by/3.0",
+    "author": "Tanya Dedyukhina",
+    "asset": "field/sharm-el-sheikh",
+    "uses": [
+      "sharm-el-sheikh:cover"
+    ]
+  },
+  {
+    "title": "El Gouna , Egypt.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:El_Gouna_%2C_Egypt.jpg",
+    "license": "by-sa/4.0",
+    "author": "Ahmed Eissa 424",
+    "asset": "field/el-gouna",
+    "uses": [
+      "el-gouna:cover"
+    ]
+  },
+  {
+    "title": "Giza Corniche.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Giza_Corniche.jpg",
+    "license": "by/4.0",
+    "author": "Tanya Dedyukhina",
+    "asset": "field/giza",
+    "uses": [
+      "giza:cover"
+    ]
+  },
+  {
+    "title": "Images from Safaga No 1..JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Images_from_Safaga_No_1..JPG",
+    "license": "by-sa/3.0",
+    "author": "Badics",
+    "asset": "field/safaga",
+    "uses": [
+      "safaga:cover"
+    ]
+  },
+  {
+    "title": "Marina egypt haddara.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Marina_egypt_haddara.jpg",
+    "license": "by/3.0",
+    "author": "Haddara",
+    "asset": "field/north-coast",
+    "uses": [
+      "north-coast-idea-2:context",
+      "north-coast:cover"
+    ]
+  },
+  {
+    "title": "20191112 165747jpg.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:20191112_165747jpg.jpg",
+    "license": "by-sa/4.0",
+    "author": "Imannaguib7",
+    "asset": "field/marsa-matrouh",
+    "uses": [
+      "marsa-matrouh:cover"
+    ]
+  },
+  {
+    "title": "Hurghada corniche.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Hurghada_corniche.jpg",
+    "license": "by/4.0",
+    "author": "Michael Botros",
+    "asset": "field/hurghada",
+    "uses": [
+      "hurghada:cover"
+    ]
+  },
+  {
+    "title": "SohagNasrCity.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:SohagNasrCity.jpg",
+    "license": "by-sa/3.0",
+    "author": "Roland Unger",
+    "asset": "field/sohag",
+    "uses": [
+      "sohag:cover"
+    ]
+  },
+  {
+    "title": "Rocks and Water.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Rocks_and_Water.jpg",
+    "license": "by-sa/4.0",
+    "author": "AhmedMosaad",
+    "asset": "field/nuweiba",
+    "uses": [
+      "nuweiba:cover"
+    ]
+  },
+  {
+    "title": "Festung El Quseir Bild 3.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Festung_El_Quseir_Bild_3.JPG",
+    "license": "by-sa/3.0",
+    "author": ":de:User:Magellan",
+    "asset": "field/el-quseir",
+    "uses": []
+  },
+  {
+    "title": "Ummm el-Dabadib, fortress (I).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ummm_el-Dabadib%2C_fortress_%28I%29.jpg",
+    "license": "by/2.0",
+    "author": "isawnyu",
+    "asset": "field/kharga",
+    "uses": []
+  },
+  {
+    "title": "Dahshur - Red Pyramid - Tourist policemen on camel.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Dahshur_-_Red_Pyramid_-_Tourist_policemen_on_camel.JPG",
+    "license": "by-sa/4.0",
+    "author": "Daniel Mayer",
+    "asset": "field/dahshur",
+    "uses": [
+      "pyramid-lines:journey"
+    ]
+  },
+  {
+    "title": "RashidAbbasiMosque.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:RashidAbbasiMosque.jpg",
+    "license": "by-sa/3.0",
+    "author": "Roland Unger",
+    "asset": "field/rosetta",
+    "uses": []
+  },
+  {
+    "title": "قبة المسجد المعينى الاثرى بدمياط.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%A8%D8%A9_%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%85%D8%B9%D9%8A%D9%86%D9%89_%D8%A7%D9%84%D8%A7%D8%AB%D8%B1%D9%89_%D8%A8%D8%AF%D9%85%D9%8A%D8%A7%D8%B7.jpg",
+    "license": "by-sa/4.0",
+    "author": "Mohamed kamal 1984",
+    "asset": "field/damietta",
+    "uses": []
+  },
+  {
+    "title": "IsmailiaChurchMark.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:IsmailiaChurchMark.jpg",
+    "license": "by-sa/3.0",
+    "author": "Roland Unger",
+    "asset": "field/ismailia",
+    "uses": []
+  },
+  {
+    "title": "Akhenaten museum in Minya - Egypt.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Akhenaten_museum_in_Minya_-_Egypt.jpg",
+    "license": "by-sa/4.0",
+    "author": "Amr Hisham S",
+    "asset": "field/minya",
+    "uses": []
+  },
+  {
+    "title": "DeirHagarGateway2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:DeirHagarGateway2.jpg",
+    "license": "by-sa/3.0",
+    "author": "Roland Unger",
+    "asset": "field/dakhla",
+    "uses": []
+  },
+  {
+    "title": "Porto marina resort and spa.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Porto_marina_resort_and_spa.jpg",
+    "license": "by-sa/4.0",
+    "author": "Noornenay",
+    "asset": "field/el-alamein",
+    "uses": []
+  },
+  {
+    "title": "Мечеть Аль-Сахаба.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D1%87%D0%B5%D1%82%D1%8C_%D0%90%D0%BB%D1%8C-%D0%A1%D0%B0%D1%85%D0%B0%D0%B1%D0%B0.jpg",
+    "license": "by/4.0",
+    "author": "74papa",
+    "asset": "field/sharm-mosque",
+    "uses": []
+  },
+  {
+    "title": "Dorudon fossil at Wadi El-Hitan, Egypt, 2014.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Dorudon_fossil_at_Wadi_El-Hitan%2C_Egypt%2C_2014.jpg",
+    "license": "by-sa/3.0",
+    "author": "Mohammed ali Moussa",
+    "asset": "field/wadi-el-hitan",
+    "uses": []
+  },
+  {
+    "title": "Amun 2010.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Amun_2010.jpg",
+    "license": "PD",
+    "author": "Dennis Sumrak (or Uploader Wilfred Klein. See this)",
+    "asset": "visits/amun",
+    "context": "Carved stonework at the Temple of Amun in Siwa",
+    "uses": [
+      "amun:site"
+    ]
+  },
+  {
+    "title": "Siwa, Fatnas Island.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Siwa,_Fatnas_Island.jpg",
+    "license": "by-sa/4.0",
+    "author": "Alyanumbers",
+    "asset": "visits/lake-siwa",
+    "context": "Sunset on Lake Siwa from Fatnas Island",
+    "uses": [
+      "lake-siwa:site"
+    ]
+  },
+  {
+    "title": "Nuweiba Tarabeen.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Nuweiba_Tarabeen.JPG",
+    "license": "by/3.0",
+    "author": "Cairocamels B. Simpson",
+    "asset": "visits/nuweiba-1",
+    "context": "Tarabin’s shore below the Sinai mountains",
+    "uses": [
+      "nuweiba-1:site",
+      "nuweiba-idea-1:context"
+    ]
+  },
+  {
+    "title": "Red sea stony beach taba egypt.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Red_sea_stony_beach_taba_egypt.jpg",
+    "license": "by-sa/3.0",
+    "author": "Romazur",
+    "asset": "visits/taba-2",
+    "context": "Pebbles by the water at Taba",
+    "uses": [
+      "taba-2:site",
+      "taba-idea-2:context"
+    ]
+  },
+  {
+    "title": "El Gouna Tamr Henna R02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:El_Gouna_Tamr_Henna_R02.jpg",
+    "license": "by/3.0",
+    "author": "Marc Ryckaert",
+    "asset": "visits/el-gouna-2",
+    "context": "Palms around Tamr Henna Square",
+    "uses": [
+      "el-gouna-2:site",
+      "el-gouna-idea-2:context"
+    ]
+  },
+  {
+    "title": "MarsaAlamCoast2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:MarsaAlamCoast2.jpg",
+    "license": "by-sa/4.0",
+    "author": "Roland Unger",
+    "asset": "visits/marsa-alam-1",
+    "context": "The waterfront in Marsa Alam town",
+    "uses": [
+      "marsa-alam-1:site",
+      "marsa-alam-idea-1:context"
+    ]
+  },
+  {
+    "title": "Landungspier Soma Bay.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Landungspier_Soma_Bay.JPG",
+    "license": "by-sa/3.0",
+    "author": "Simplex2",
+    "asset": "visits/safaga-2",
+    "context": "A jetty over the shallows of Soma Bay",
+    "uses": [
+      "safaga-2:site",
+      "safaga-idea-2:context"
+    ]
+  },
+  {
+    "title": "Quseir Street R01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Quseir_Street_R01.jpg",
+    "license": "by/3.0",
+    "author": "Marc Ryckaert (MJJR)",
+    "asset": "visits/el-quseir-1",
+    "context": "A shaded street in El Quseir",
+    "uses": [
+      "el-quseir-1:site",
+      "el-quseir-idea-1:context"
+    ]
+  },
+  {
+    "title": "Porto Marina (El Alamein).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Porto_Marina_%28El_Alamein%29.jpg",
+    "license": "by-sa/3.0",
+    "author": "Original uploader was TheEgyptian at en.wikipedia",
+    "asset": "visits/north-coast-1",
+    "context": "Marina harbour and breakwaters",
+    "uses": [
+      "north-coast-1:site"
+    ]
+  },
+  {
+    "title": "Limestone chalets.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Limestone_chalets.JPG",
+    "license": "by-sa/3.0",
+    "author": "Amr Fayez /TheEgyptian",
+    "asset": "visits/north-coast-2",
+    "context": "Limestone chalets in Marina",
+    "uses": [
+      "north-coast-2:site"
+    ]
+  },
+  {
+    "title": "MarsaMatruhBeach1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:MarsaMatruhBeach1.jpg",
+    "license": "by-sa/3.0",
+    "author": "Roland Unger",
+    "asset": "visits/marsa-matrouh-1",
+    "context": "The sheltered waterfront at Marsa Matrouh",
+    "uses": [
+      "marsa-matrouh-1:site",
+      "marsa-matrouh-idea-1:context"
+    ]
+  },
+  {
+    "title": "MarsaMatruhRommelCave.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:MarsaMatruhRommelCave.jpg",
+    "license": "by-sa/3.0",
+    "author": "Roland Unger",
+    "asset": "visits/marsa-matrouh-2",
+    "context": "Relief carving at the Rommel Cave entrance",
+    "uses": [
+      "marsa-matrouh-2:site",
+      "marsa-matrouh-idea-2:context"
+    ]
+  },
+  {
+    "title": "ElAlameinCommonwealthWarCemetery.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:ElAlameinCommonwealthWarCemetery.jpg",
+    "license": "by-sa/3.0",
+    "author": "Ian Rose",
+    "asset": "visits/el-alamein-1",
+    "context": "The central path through the Commonwealth cemetery",
+    "uses": [
+      "el-alamein-1:site",
+      "el-alamein-idea-1:context"
+    ]
+  },
+  {
+    "title": "Museum at El Alamein - Flickr - heatheronhertravels.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Museum_at_El_Alamein_-_Flickr_-_heatheronhertravels.jpg",
+    "license": "by/2.0",
+    "author": "Heather Cowper from Bristol, UK",
+    "asset": "visits/el-alamein-2",
+    "context": "Entrance to the military museum at El Alamein",
+    "uses": [
+      "el-alamein-2:site"
+    ]
+  },
+  {
+    "title": "Bawiti-workaday.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Bawiti-workaday.jpg",
+    "license": "by-sa/2.5",
+    "author": "Nomo michael hoefner / http://www.zwo5.de",
+    "asset": "visits/bahariya-1",
+    "context": "Horse carts in Bawiti",
+    "uses": [
+      "bahariya-1:site",
+      "bahariya-idea-1:context"
+    ]
+  },
+  {
+    "title": "Mushroom Rock at golden hour, White Desert, Egypt.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Mushroom_Rock_at_golden_hour%2C_White_Desert%2C_Egypt.jpg",
+    "license": "by-sa/4.0",
+    "author": "Explore White Desert",
+    "asset": "visits/white-desert-2",
+    "context": "The broad cap of Mushroom Rock at sunset",
+    "uses": [
+      "white-desert-2:site",
+      "white-desert-idea-2:context"
+    ]
+  },
+  {
+    "title": "MutOldTown2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:MutOldTown2.jpg",
+    "license": "by-sa/3.0",
+    "author": "Roland Unger",
+    "asset": "visits/dakhla-1",
+    "context": "Earthen houses of old Mut",
+    "uses": [
+      "dakhla-1:site",
+      "dakhla-idea-1:context"
+    ]
+  },
+  {
+    "title": "IsmantLane.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:IsmantLane.jpg",
+    "license": "by-sa/3.0",
+    "author": "Roland Unger",
+    "asset": "visits/dakhla-2",
+    "context": "Sunlight on an alley in Ismant",
+    "uses": [
+      "dakhla-2:site",
+      "dakhla-idea-2:context"
+    ]
+  },
+  {
+    "title": "Nefertari Temple Abu Simbel May 30 2007.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Nefertari_Temple_Abu_Simbel_May_30_2007.jpg",
+    "license": "PD",
+    "author": "Than217 at English Wikipedia",
+    "asset": "visits/abu-simbel-2",
+    "context": "The smaller temple façade at Abu Simbel",
+    "uses": [
+      "abu-simbel-2:site",
+      "abu-simbel-idea-2:context"
+    ]
+  },
+  {
+    "title": "Qena Corniche.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Qena_Corniche.jpg",
+    "license": "CC0",
+    "author": "Amr F.Nagy",
+    "asset": "visits/qena-2",
+    "context": "Looking across the Nile from Qena Corniche",
+    "uses": [
+      "qena-2:site"
+    ]
+  },
+  {
+    "title": "MinyaCorniche.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:MinyaCorniche.jpg",
+    "license": "by-sa/3.0",
+    "author": "Roland Unger",
+    "asset": "visits/minya-1",
+    "context": "The tree-lined Minya Corniche",
+    "uses": [
+      "minya-1:site",
+      "minya-idea-1:context"
+    ]
+  },
+  {
+    "title": "MinyaFuliOutside.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:MinyaFuliOutside.jpg",
+    "license": "by-sa/3.0",
+    "author": "Roland Unger",
+    "asset": "visits/minya-2",
+    "context": "The dome and minaret of Al Fouly Mosque",
+    "uses": [
+      "minya-2:site"
+    ]
+  },
+  {
+    "title": "قصر ألكسان باشا.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B5%D8%B1_%D8%A3%D9%84%D9%83%D8%B3%D8%A7%D9%86_%D8%A8%D8%A7%D8%B4%D8%A7.jpg",
+    "license": "by-sa/4.0",
+    "author": "Al3alamey",
+    "asset": "visits/assiut-1",
+    "context": "The entrance to Alexan Pasha Palace",
+    "uses": [
+      "assiut-1:site"
+    ]
+  },
+  {
+    "title": "وادى الريان الفيوم.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:%D9%88%D8%A7%D8%AF%D9%89_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86_%D8%A7%D9%84%D9%81%D9%8A%D9%88%D9%85.jpg",
+    "license": "by-sa/4.0",
+    "author": "Rowaydaabdelgwad",
+    "asset": "visits/wadi-el-rayan-1",
+    "context": "Water pouring over the falls at Wadi El Rayan",
+    "uses": [
+      "wadi-el-rayan-1:site"
+    ]
+  },
+  {
+    "title": "Amasyali House, Rosetta, Egypt 01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Amasyali_House%2C_Rosetta%2C_Egypt_01.jpg",
+    "license": "by-sa/4.0",
+    "author": "لا روسا",
+    "asset": "visits/rosetta-1",
+    "context": "Brickwork and wooden screens at Amasyali House",
+    "uses": [
+      "rosetta-1:site"
+    ]
+  },
+  {
+    "title": "Egypt-IMG 0960.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Egypt-IMG_0960.jpg",
+    "license": "by-sa/2.0",
+    "author": "Michael Tyler",
+    "asset": "visits/port-said-1",
+    "context": "The lighthouse rising above Port Said",
+    "uses": [
+      "port-said-1:site",
+      "port-said-idea-1:context"
+    ]
+  },
+  {
+    "title": "A unique house of Port Said.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:A_unique_house_of_Port_Said.JPG",
+    "license": "by-sa/3.0",
+    "author": "TheEgyptian at English Wikipedia",
+    "asset": "visits/port-said-2",
+    "context": "Timber balconies and shutters in Port Said",
+    "uses": [
+      "port-said-2:site"
+    ]
+  },
+  {
+    "title": "Flickr - casillero - Lake Timsah from the air.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_casillero_-_Lake_Timsah_from_the_air.jpg",
+    "license": "by-sa/2.0",
+    "author": "Terry Cliss from Frome, Somerset, United Kingdom",
+    "asset": "visits/ismailia-2",
+    "context": "Historical aerial photograph of Lake Timsah",
+    "uses": [
+      "ismailia-2:site"
+    ]
+  },
+  {
+    "title": "Ain Sokhna by Hatem Moushir 3.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Ain_Sokhna_by_Hatem_Moushir_3.JPG",
+    "license": "by-sa/3.0",
+    "author": "Hatem Moushir",
+    "asset": "visits/ain-sokhna-1",
+    "context": "The coast at Ain Sokhna",
+    "uses": [
+      "ain-sokhna-1:site",
+      "ain-sokhna-idea-1:context"
+    ]
+  },
+  {
+    "title": "HibisComplete.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:HibisComplete.jpg",
+    "license": "by-sa/3.0",
+    "author": "RolandUnger",
+    "asset": "visits/kharga-1",
+    "context": "The stone gateways of Hibis",
+    "uses": [
+      "kharga-1:site",
+      "kharga-idea-1:context"
+    ]
+  },
+  {
+    "title": "Abu Simbel Temple May 30 2007.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_Temple_May_30_2007.jpg",
+    "license": "PD",
+    "author": "Than217 at English Wikipedia",
+    "asset": "visits/abu-simbel-1",
+    "context": "Colossi at the Great Temple of Abu Simbel",
+    "uses": [
+      "abu-simbel-1:site"
+    ]
+  },
+  {
+    "title": "GD-EG-Saqqara004b.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:GD-EG-Saqqara004b.jpg",
+    "license": "by-sa/2.5",
+    "author": "GD-EG-Saqqara004.JPG: Néfermaât derivative work: JMCC1 (talk)",
+    "asset": "visits/dahshur-1",
+    "context": "Change of slope on the Bent Pyramid",
+    "uses": [
+      "dahshur-1:site",
+      "dahshur-idea-1:context"
+    ]
+  },
+  {
+    "title": "St CatherinesPanorama.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:St_CatherinesPanorama.JPG",
+    "license": "CC0",
+    "author": "Egghead06",
+    "asset": "visits/saint-catherine-1",
+    "context": "The monastery enclosure among the granite slopes",
+    "uses": [
+      "saint-catherine-1:site",
+      "saint-catherine-idea-1:context"
+    ]
+  },
+  {
+    "title": "Wadi Hitan (Whale Valley) Panorama.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Wadi_Hitan_%28Whale_Valley%29_Panorama.jpg",
+    "license": "by-sa/2.0",
+    "author": "Tom Horton from Shanghai, China",
+    "asset": "visits/wadi-el-hitan",
+    "context": "The fossil valley and surrounding hills",
+    "uses": [
+      "wadi-el-hitan:cover"
+    ]
+  },
+  {
+    "title": "Saqqara BW 1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Saqqara_BW_1.jpg",
+    "license": "by/3.0",
+    "author": "Berthold Werner",
+    "asset": "visits/saqqara",
+    "context": "Visitors at the stone entrance in Saqqara",
+    "uses": [
+      "saqqara:cover"
+    ]
+  },
+  {
+    "title": "Farafra ,Egypt.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Farafra_%2CEgypt.jpg",
+    "license": "by-sa/4.0",
+    "author": "Ahmedsalahemam",
+    "asset": "visits/white-desert-1",
+    "context": "White Desert formations near Farafra",
+    "uses": [
+      "white-desert-1:context"
+    ]
+  },
+  {
+    "title": "شط برج البرلس محمد شكري الجرنوسي 12.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:%D8%B4%D8%B7_%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D8%B3_%D9%85%D8%AD%D9%85%D8%AF_%D8%B4%D9%83%D8%B1%D9%8A_%D8%A7%D9%84%D8%AC%D8%B1%D9%86%D9%88%D8%B3%D9%8A_12.jpg",
+    "license": "by-sa/4.0",
+    "author": "Mohamed shokry algarnosy",
+    "asset": "visits/burullus-1",
+    "context": "People on the shore at Borg El Burullus",
+    "uses": [
+      "burullus-1:site"
+    ]
+  },
+  {
+    "title": "Boat in Burullus lake.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Boat_in_Burullus_lake.jpg",
+    "license": "by-sa/4.0",
+    "author": "Mohamed Ali Mohsen",
+    "asset": "visits/burullus-2",
+    "context": "A sail on Lake Burullus",
+    "uses": [
+      "burullus-2:context"
+    ]
+  },
+  {
+    "title": "Safaga Red Sea.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Safaga_Red_Sea.jpg",
+    "license": "by-sa/2.0",
+    "author": "sky#walker",
+    "asset": "visits/safaga-1",
+    "context": "Boats off Safaga",
+    "uses": [
+      "safaga-1:context"
+    ]
+  },
+  {
+    "title": "AsyutSuq.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:AsyutSuq.jpg",
+    "license": "by-sa/3.0",
+    "author": "Roland Unger",
+    "asset": "visits/assiut-2",
+    "context": "A market lane in Assiut",
+    "uses": [
+      "assiut-2:context"
+    ]
+  },
+  {
+    "title": "MarsaAlamSuqVegetables.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:MarsaAlamSuqVegetables.jpg",
+    "license": "by-sa/4.0",
+    "author": "Roland Unger",
+    "asset": "visits/marsa-alam-2",
+    "context": "Vegetable stall in Marsa Alam",
+    "uses": [
+      "marsa-alam-2:context"
+    ]
+  },
+  {
+    "title": "Wadi Wishwashi.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Wadi_Wishwashi.jpg",
+    "license": "by-sa/4.0",
+    "author": "Bernadette Simpson",
+    "asset": "visits/nuweiba-2",
+    "context": "The rocky bed of Wadi Wishwashi",
+    "uses": [
+      "nuweiba-2:site"
+    ]
+  },
+  {
+    "title": "BawitiMosque.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:BawitiMosque.jpg",
+    "license": "by-sa/3.0",
+    "author": "Roland Unger",
+    "asset": "visits/bahariya-2",
+    "context": "Mosque in Bawiti",
+    "uses": [
+      "bahariya-2:context"
+    ]
+  },
+  {
+    "title": "Ain Sukhna (12862192904).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ain_Sukhna_%2812862192904%29.jpg",
+    "license": "by/2.0",
+    "author": "Ahmed Helal from Ismailia, Egypt",
+    "asset": "visits/ain-sokhna-2",
+    "context": "The mountains and resort coast of Ain Sokhna",
+    "uses": [
+      "ain-sokhna-2:context"
+    ]
+  },
+  {
+    "title": "Aerial view of city of Suez and Suez Canal.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_city_of_Suez_and_Suez_Canal.jpg",
+    "license": "by-sa/2.5",
+    "author": "Baycrest",
+    "asset": "visits/suez-city-1",
+    "context": "The city of Suez and its bay from above",
+    "uses": [
+      "suez-city-1:site",
+      "suez-city-idea-1:context"
+    ]
+  },
+  {
+    "title": "Wood Veneer worker.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Wood_Veneer_worker.jpg",
+    "license": "by-sa/4.0",
+    "author": "Ihab Mohammed",
+    "asset": "visits/damietta-1",
+    "context": "A wood veneer workshop in Damietta",
+    "uses": [
+      "damietta-1:site"
+    ]
+  },
+  {
+    "title": "Wadi Al-Hitan By Hatem Moushir 3.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Wadi_Al-Hitan_By_Hatem_Moushir_3.JPG",
+    "license": "by-sa/3.0",
+    "author": "Hatem Moushir",
+    "asset": "visits/wadi-el-hitan-2",
+    "context": "Fossil remains at Wadi El Hitan",
+    "uses": [
+      "wadi-el-hitan-2:context"
+    ]
+  },
+  {
+    "title": "Dugong marsa alam egypt 2011.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Dugong_marsa_alam_egypt_2011.jpg",
+    "license": "by-sa/3.0",
+    "author": "Camille Ménard",
+    "asset": "visits/marsa-alam-idea-2",
+    "context": "Dugong in the waters off Marsa Alam",
+    "uses": [
+      "marsa-alam-idea-2:context"
+    ]
+  },
+  {
+    "title": "WadiRaiyanSouthernLakeBoats.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:WadiRaiyanSouthernLakeBoats.jpg",
+    "license": "by-sa/3.0",
+    "author": "Roland Unger",
+    "asset": "visits/wadi-el-rayan-idea-1",
+    "context": "Boats on the southern lake at Wadi El Rayan",
+    "uses": [
+      "wadi-el-rayan-idea-1:context"
+    ]
+  },
+  {
+    "title": "Porto marina 2.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Porto_marina_2.JPG",
+    "license": "by-sa/3.0",
+    "author": "Amr Fayez / TheEgyptian",
+    "asset": "visits/north-coast-idea-1",
+    "context": "Promenade in Porto Marina",
+    "uses": [
+      "north-coast-idea-1:context"
+    ]
+  },
+  {
+    "title": "Amasyali House, Rosetta, Egypt 22.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Amasyali_House%2C_Rosetta%2C_Egypt_22.jpg",
+    "license": "by-sa/4.0",
+    "author": "لا روسا",
+    "asset": "visits/rosetta-idea-1",
+    "context": "Brickwork at Amasyali House",
+    "uses": [
+      "rosetta-idea-1:context"
+    ]
+  },
+  {
+    "title": "Abu Simbel - baboons detail.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_-_baboons_detail.jpg",
+    "license": "PD",
+    "author": "WLU",
+    "asset": "visits/abu-simbel-idea-1",
+    "context": "Carved baboons on the temple façade",
+    "uses": [
+      "abu-simbel-idea-1:context"
+    ]
+  },
+  {
+    "title": "Windsurfing Dahab09.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Windsurfing_Dahab09.JPG",
+    "license": "by-sa/3.0",
+    "author": "Magellan",
+    "asset": "visits/journey-dahab",
+    "context": "Windsurfing at Dahab",
+    "uses": [
+      "dahab:journey"
+    ]
+  },
+  {
+    "title": "FarafraBadrHouseDecoration.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:FarafraBadrHouseDecoration.jpg",
+    "license": "by-sa/3.0",
+    "author": "Roland Unger",
+    "asset": "visits/farafra-1",
+    "context": "Painted decoration at Badr’s house in Farafra",
+    "uses": [
+      "farafra-1:site",
+      "farafra-idea-1:context"
+    ]
+  },
+  {
+    "title": "Wadi Gnai 2020-03-08-10.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Wadi_Gnai_2020-03-08-10.jpg",
+    "license": "by-sa/4.0",
+    "author": "Alexey Komarov",
+    "asset": "visits/wadi-qnai",
+    "context": "Rock walls on the path through Wadi Qnai",
+    "uses": [
+      "wadi-qnai:site"
+    ]
+  },
+  {
+    "title": "Quseir el-Qadim -Myos Hormos الميناء القديم, القصير. 02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Quseir_el-Qadim_-Myos_Hormos_%D8%A7%D9%84%D9%85%D9%8A%D9%86%D8%A7%D8%A1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85,_%D8%A7%D9%84%D9%82%D8%B5%D9%8A%D8%B1._02.jpg",
+    "license": "by-sa/4.0",
+    "author": "Sohilaali869",
+    "asset": "visits/el-quseir-2",
+    "context": "The ancient harbour site of Quseir al-Qadim",
+    "uses": [
+      "el-quseir-2:site",
+      "el-quseir-idea-2:context"
+    ]
+  },
+  {
+    "title": "Pottery training.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Pottery_training.jpg",
+    "license": "by-sa/4.0",
+    "author": "Ahmad Abdulfattah Sorour",
+    "asset": "visits/tunis-village-1",
+    "context": "Shaping clay at the wheel in Tunis Village",
+    "uses": [
+      "tunis-village-1:site"
+    ]
+  },
+  {
+    "title": "Pottery Hands in mud.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Pottery_Hands_in_mud.jpg",
+    "license": "by-sa/4.0",
+    "author": "Ahmed Kassem",
+    "asset": "visits/tunis-village-idea-1",
+    "context": "Hands shaping pottery in Tunis Village",
+    "uses": [
+      "tunis-village-idea-1:context"
+    ]
+  },
+  {
+    "title": "Modawara Mountain, Wadi El-Rayyan, Fayoum, Egypt 1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Modawara_Mountain,_Wadi_El-Rayyan,_Fayoum,_Egypt_1.jpg",
+    "license": "by-sa/4.0",
+    "author": "Ibrahim El-Mezayen",
+    "asset": "visits/wadi-el-rayan-2",
+    "context": "Jabal El Medawara against the lakes of Wadi El Rayan",
+    "uses": [
+      "wadi-el-rayan-2:site",
+      "wadi-el-rayan-idea-2:context"
+    ]
+  },
+  {
+    "title": "احدى ورش صناعة الخزف بقرية تونس ( الفيوم ).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:%D8%A7%D8%AD%D8%AF%D9%89_%D9%88%D8%B1%D8%B4_%D8%B5%D9%86%D8%A7%D8%B9%D8%A9_%D8%A7%D9%84%D8%AE%D8%B2%D9%81_%D8%A8%D9%82%D8%B1%D9%8A%D8%A9_%D8%AA%D9%88%D9%86%D8%B3_(_%D8%A7%D9%84%D9%81%D9%8A%D9%88%D9%85_).jpg",
+    "license": "by-sa/4.0",
+    "author": "Summering2018",
+    "asset": "visits/tunis-village-2",
+    "context": "Pottery workshop entrance in Tunis Village",
+    "uses": [
+      "tunis-village-2:context"
+    ]
+  },
+  {
+    "title": "Eveline Pottery School - Fayyoum.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Eveline_Pottery_School_-_Fayyoum.JPG",
+    "license": "by-sa/3.0",
+    "author": "Mohamed Ahmed Hassan",
+    "asset": "visits/journey-fayoum-clay",
+    "context": "Courtyard of the pottery school in Tunis Village",
+    "uses": [
+      "fayoum-clay:journey"
+    ]
+  },
+  {
+    "title": "Fishers and small island in Lake Burullus - Egypt.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Fishers_and_small_island_in_Lake_Burullus_-_Egypt.jpg",
+    "license": "by-sa/4.0",
+    "author": "Myousry6666",
+    "asset": "visits/burullus-idea-1",
+    "context": "Fishing boats on Lake Burullus",
+    "uses": [
+      "burullus-idea-1:context"
+    ]
+  },
+  {
+    "title": "Camel Nuweibaa 00 (22).JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Camel_Nuweibaa_00_%2822%29.JPG",
+    "license": "by-sa/4.0",
+    "author": "لا روسا",
+    "asset": "visits/nuweiba-idea-2",
+    "context": "A camel in the Nuweiba desert",
+    "uses": [
+      "nuweiba-idea-2:context"
+    ]
+  },
+  {
+    "title": "FarafraAinGallawGardens.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:FarafraAinGallawGardens.jpg",
+    "license": "by-sa/3.0",
+    "author": "Roland Unger",
+    "asset": "visits/farafra-2",
+    "context": "Palm gardens near Ain Gallaw in Farafra",
+    "uses": [
+      "farafra-2:context"
+    ]
+  },
+  {
+    "title": "Golf von Suez 01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Golf_von_Suez_01.jpg",
+    "license": "by-sa/4.0",
+    "author": "HaSt",
+    "asset": "visits/suez-city-2",
+    "context": "The Gulf of Suez from above",
+    "uses": [
+      "suez-city-2:context"
+    ]
+  },
+  {
+    "title": "Snorkeling and diving in the Red Sea Middle Reef near Safaga, Egypt (51223822519).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Snorkeling_and_diving_in_the_Red_Sea_Middle_Reef_near_Safaga,_Egypt_(51223822519).jpg",
+    "license": "by/2.0",
+    "author": "dronepicr",
+    "asset": "visits/safaga-idea-1",
+    "context": "Middle Reef near Safaga",
+    "uses": [
+      "safaga-idea-1:context"
+    ]
+  },
+  {
+    "title": "Fetnas island Siwa.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Fetnas_island_Siwa.jpg",
+    "license": "by-sa/4.0",
+    "author": "Elaaf Selim",
+    "asset": "visits/journey-siwa",
+    "context": "Tea at sunset on Fatnas Island",
+    "uses": [
+      "siwa:journey"
+    ]
+  },
+  {
+    "title": "Tunis village -Fayoum by Hatem Moushir 7.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Tunis_village_-Fayoum_by_Hatem_Moushir_7.JPG",
+    "license": "by-sa/3.0",
+    "author": "Hatem Moushir",
+    "asset": "visits/tunis-village-idea-2",
+    "context": "Painted walls and traffic in Tunis Village",
+    "uses": [
+      "tunis-village-idea-2:context"
+    ]
+  }
+]

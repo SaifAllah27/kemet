@@ -1,0 +1,40 @@
+:root {
+  --limestone: #e5dccb;
+  --sand: #c9b393;
+  --teal: #174b48;
+  --charcoal: #202827;
+  --paper: #f7f5ef;
+
+  --red-aqua: #43a9a7;
+  --red-coral: #d47f6c;
+  --red-seafoam: #b9dfd8;
+  --sinai-stone: #a69a89;
+  --sinai-copper: #b37350;
+  --sinai-sandstone: #d9c9b4;
+  --med-blue: #5187a6;
+  --med-sand: #e0cfad;
+  --med-mist: #c3dbe6;
+  --desert-olive: #78805b;
+  --desert-salt: #eae8dc;
+  --desert-clay: #b58465;
+  --nile-reed: #54765b;
+  --cairo-clay: #a55c45;
+  --fayoum-lake: #397887;
+  --delta-leaf: #667d48;
+  --suez-slate: #49687c;
+
+  --display: 'Fraunces Variable', Georgia, serif;
+  --body: 'Manrope Variable', Arial, sans-serif;
+  --title: clamp(2.5rem, 6.4vw, 6rem);
+  --lead: clamp(1rem, 1.4vw, 1.25rem);
+  --space-1: .5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --gutter: clamp(1rem, 6vw, 7rem);
+  --section: clamp(3rem, 8vw, 9rem);
+  --measure: 82rem;
+  --header: 5.5rem;
+  --radius: .25rem;
+  --quick: 180ms ease-out;
+}

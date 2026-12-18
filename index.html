@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <link rel="icon" href="/brand/favicon.svg">
+  <script>
+    if (location.pathname === '/') {
+      const cover = document.createElement('link')
+      cover.rel = 'preload'
+      cover.as = 'image'
+      cover.fetchPriority = 'high'
+      cover.href = matchMedia('(max-width:700px)').matches ? '/images/home/mobile.webp' : '/images/home/u60.webp'
+      document.head.append(cover)
+    }
+  </script>
+  <title>KEMET — Egypt, beyond the expected.</title>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
